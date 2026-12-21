@@ -1,0 +1,209 @@
+{
+ "label": "Final internal evaluation on a previously evaluated partition",
+ "started": "2026-12-15 13:47:34",
+ "approval": {
+  "approved_by": "first author",
+  "date": "2026-12-15",
+  "plan_sha256": "8afadc67643774bf87d3b09c4e57b3cb88016fc67fd8393a3de63fad3513ac50",
+  "lock_sha256": "d6b9394d5b79554f15f66a2ac71b6be1f2192b28567226a0040795ac2abd0b5c",
+  "covers": "one run of ppn_final.py --final on the historical test partition",
+  "does_not_cover": "any rerun, any change of settings, manuscript edits"
+ },
+ "command": "python ppn_final.py --final",
+ "lock_sha256": "d6b9394d5b79554f15f66a2ac71b6be1f2192b28567226a0040795ac2abd0b5c",
+ "plan_sha256": "8afadc67643774bf87d3b09c4e57b3cb88016fc67fd8393a3de63fad3513ac50",
+ "finished": "2026-12-15 14:36:54",
+ "seconds": 2959.434147119522,
+ "test_participants_in_the_split": 489,
+ "counts": {
+  "participants_with_a_row": 489,
+  "visits": 1097,
+  "eligible_visits": 776,
+  "eligible_participants": 389,
+  "newly_elevated": 109,
+  "eligible_visits_with_earlier_labels": 387,
+  "participants_with_such_a_visit": 254,
+  "newly_elevated_among_visits_with_earlier_labels": 36,
+  "eligible_visits_using_the_shared_model_as_fallback": 389,
+  "visits_with_earlier_labels_of_one_class_only": 387
+ },
+ "checks": {
+  "participants_shared_between_evaluation_and_fitting_tuning_reference": 0,
+  "inputs_available_by_T": {
+   "wearable_window_cells_recomputed_from_months_up_to_T": 29619,
+   "history_block_unchanged_when_months_after_T_are_blanked": true,
+   "questionnaire_columns": 4
+  },
+  "regenerated_models_equal_saved_models": {
+   "jobs": [
+    "WHQ_lr0.1_s1",
+    "WHQ_lr0.1_s2",
+    "WHQ_lr0.1_s3",
+    "WHQ_lr0.1_s4",
+    "WHQ_lr0.1_s5",
+    "WHQ_lr0.3_s1",
+    "WHQ_lr0.3_s2",
+    "WHQ_lr0.3_s3",
+    "WHQ_lr0.3_s4",
+    "WHQ_lr0.3_s5",
+    "WH_lr0.1_s1",
+    "WH_lr0.1_s2",
+    "WH_lr0.1_s3",
+    "WH_lr0.1_s4",
+    "WH_lr0.1_s5",
+    "WH_lr0.3_s1",
+    "WH_lr0.3_s2",
+    "WH_lr0.3_s3",
+    "WH_lr0.3_s4",
+    "WH_lr0.3_s5",
+    "WQ_lr0.1_s1",
+    "WQ_lr0.1_s2",
+    "WQ_lr0.1_s3",
+    "WQ_lr0.1_s4",
+    "WQ_lr0.1_s5",
+    "WQ_lr0.3_s1",
+    "WQ_lr0.3_s2",
+    "WQ_lr0.3_s3",
+    "WQ_lr0.3_s4",
+    "WQ_lr0.3_s5",
+    "W_lr0.1_s1",
+    "W_lr0.1_s2",
+    "W_lr0.1_s3",
+    "W_lr0.1_s4",
+    "W_lr0.1_s5",
+    "W_lr0.3_s1",
+    "W_lr0.3_s2",
+    "W_lr0.3_s3",
+    "W_lr0.3_s4",
+    "W_lr0.3_s5"
+   ],
+   "largest_absolute_difference_of_any_shared_prediction": 0.0
+  },
+  "cuts_equal_stored_cuts": 196,
+  "benchmark_settings_equal_development_settings": {
+   "Logistic regression, pooled | W": {
+    "C": 0.001
+   },
+   "LightGBM, pooled | W": {
+    "n_estimators": 50,
+    "num_leaves": 4
+   },
+   "Logistic regression, pooled | W+H": {
+    "C": 0.001
+   },
+   "LightGBM, pooled | W+H": {
+    "n_estimators": 50,
+    "num_leaves": 4
+   },
+   "Logistic regression, pooled | W+Q": {
+    "C": 0.01
+   },
+   "LightGBM, pooled | W+Q": {
+    "n_estimators": 50,
+    "num_leaves": 4
+   },
+   "Logistic regression, pooled | W+H+Q": {
+    "C": 0.01
+   },
+   "LightGBM, pooled | W+H+Q": {
+    "n_estimators": 50,
+    "num_leaves": 4
+   }
+  }
+ },
+ "primary": {
+  "comparison": "personalized | W minus fedavg | W, AUROC, eligible evaluation visits with earlier labels (identical inputs, same visits)",
+  "coverage": {
+   "visits": 387,
+   "of_all_eligible_evaluation_visits": 776,
+   "participants": 254
+  },
+  "auroc": {
+   "estimate": -0.0619025007913897,
+   "ci95": [
+    -0.16641306430118288,
+    0.038906135460847806
+   ]
+  },
+  "accuracy": {
+   "estimate": 0.15917312661498706,
+   "ci95": [
+    0.12431966449207835,
+    0.19428571428571428
+   ]
+  },
+  "balanced_accuracy": {
+   "estimate": -0.0368945868945868,
+   "ci95": [
+    -0.10500015356265366,
+    0.031111445783132564
+   ]
+  }
+ },
+ "local_only_on_the_same_visits": {
+  "auroc": {
+   "estimate": -0.10906932573599248,
+   "ci95": [
+    -0.23711091468417822,
+    0.02418602279877166
+   ]
+  },
+  "accuracy": {
+   "estimate": 0.16640826873385006,
+   "ci95": [
+    0.1130836979129313,
+    0.2237977697408077
+   ]
+  },
+  "balanced_accuracy": {
+   "estimate": -0.0603276353276353,
+   "ci95": [
+    -0.14476087600941412,
+    0.027580226922566696
+   ]
+  }
+ },
+ "data_sha256": "55f1a433c34d1a3ccf4685ba448d4028d6139cf3870f80961e6d40920431b349",
+ "prediction_files": {
+  "WHQ_lr0.1_s1.npz": "f2a34a1d1557e526868ad9df13a6e59a28e86d6c3d2206c2d9ddf820f4161d71",
+  "WHQ_lr0.1_s2.npz": "ef8f9b229895573a92bafd404adabb709121cf8382a2a44cf4a60d26ac1e9b91",
+  "WHQ_lr0.1_s3.npz": "a023449aa1d8460a387fab5649f07abfed1fd68dc7db46acb724731321d6c7f4",
+  "WHQ_lr0.1_s4.npz": "ff27f1b1de1012b37dfd1eb566198a3f7f2ad7ab160b61a74c7864b42948bad0",
+  "WHQ_lr0.1_s5.npz": "1ae2c91729c50700950936d7f58a4f41f692ca0c8e935dcc595f7cdafd56b866",
+  "WHQ_lr0.3_s1.npz": "72ca96d629eaba14ff0c254a0ffd2120d883bf8ed076cb63f7e6ea77979be83e",
+  "WHQ_lr0.3_s2.npz": "501a36b6124d307da65a40c0156801ba0f669495cc66e3beab17cdf1f847f225",
+  "WHQ_lr0.3_s3.npz": "8322bf45ec092bc5bb02aa3225e5e7cc795d267e2a700f4ebe276b943bd9bb82",
+  "WHQ_lr0.3_s4.npz": "5d51a392a81e6b3727b06a6fbfeb53e173ad899bd2f2540ec1bb67e176e170ab",
+  "WHQ_lr0.3_s5.npz": "052d15b35288d17cafa6a1451d600199fa23b36f63d158e6a0b1dcd9185c6b80",
+  "WH_lr0.1_s1.npz": "85e77b826d235e32f85ccfa39b3cf94fe2bfc1323a75c86a408afe9081b867bd",
+  "WH_lr0.1_s2.npz": "9a6b35eb9d70c7d90799faac7b835f6fb0cdc79ebfda54e7ae73d7b174123e4d",
+  "WH_lr0.1_s3.npz": "a67ed226fa8f72688349350e4f039a8e3acb416eb349aec74c3a7eb296437a1f",
+  "WH_lr0.1_s4.npz": "91e9fe6ec84abc8013f83f3761c9ae59a7719431b08eb95cb110890df7dec015",
+  "WH_lr0.1_s5.npz": "02493b8ffa62ff8afcd14e6d754bc488792a63e52bbcab6fa80925aa5ec64add",
+  "WH_lr0.3_s1.npz": "5547797400c4d0e46c56223574dd085e7babebd28c92194e64701cf03ad9289f",
+  "WH_lr0.3_s2.npz": "851def19becc4363d67cbc934e3881ec1ae42120eff4d87dc464865fc3c7bddc",
+  "WH_lr0.3_s3.npz": "b7e3de6441e40a0ccadcf7f2ee07b431defdff2240635a9f8d26376324e093a6",
+  "WH_lr0.3_s4.npz": "06de0fabbd1a4e8306df069a4981dbdcffe6ae85d6a0e09840502f1d0eabde27",
+  "WH_lr0.3_s5.npz": "c88d3920bbd81cfba6c9554f9e89947bfd53331e302780bce8481c8fe3cee72e",
+  "WQ_lr0.1_s1.npz": "11fffdd4fc57adc2757ac93159751e46fef3768d107257208f8267cc3e1c73c1",
+  "WQ_lr0.1_s2.npz": "9628c2072c546cd849e4cec90bd5a47dac2f0191931d43835b9c0ac231f5f513",
+  "WQ_lr0.1_s3.npz": "cceba47b17b37bafc395b14bca16c94342b0b4176e261ecefa06454c0bcac683",
+  "WQ_lr0.1_s4.npz": "d04ff83d3a52583e33f839a34af0ced092a29f0f043c60579ef6d6d309a731c3",
+  "WQ_lr0.1_s5.npz": "56677f1cea869a0a2c20ca23a299b0383d68601e7d5c3f440bd94e80adf88024",
+  "WQ_lr0.3_s1.npz": "6490b726aeee23f0ddb0fa76962777cc6ac42774967afbbf10bdd2a3766d401e",
+  "WQ_lr0.3_s2.npz": "d9582cfd924ef57f9f0cae621641546761d9f30bb18ea2190d08fd5576cd1187",
+  "WQ_lr0.3_s3.npz": "b2a36f1ddece7ea6720fa7c2cdb790433c0e09343167892c870a3cabfcc17c33",
+  "WQ_lr0.3_s4.npz": "619303ebfb75f9156f8813bba4c4763a6ded5f91a5cf8f66dfba9bb51c870db7",
+  "WQ_lr0.3_s5.npz": "ee05bfb4fb0881e95abef741612c0ce0c5d008afe9c26b64e00a9a7ab3813f61",
+  "W_lr0.1_s1.npz": "7815c405333e0354d369ac1639093ed4cad35cf06d5608ffae2fa7f78bd237c3",
+  "W_lr0.1_s2.npz": "f4346c5fc873ab10309b7b4206553b9edbed3a6265d51feedb66b8835abe1fa8",
+  "W_lr0.1_s3.npz": "3b50220917efed079faf5f0257575e94e8aaa7c63e7f91164c75b96a3c25255d",
+  "W_lr0.1_s4.npz": "4f84840006307ddcb0c0685b29a1ed566f7ef9d672efaeff9d3da61982d127e9",
+  "W_lr0.1_s5.npz": "3d7f83f163e17b4132c1f3a3c286bbcab70592407bdbf0975ca864cdecf5f52f",
+  "W_lr0.3_s1.npz": "0f2e7eeb8fd4306b0ddaab7f791e286739eacff4bad619f0cc0f804dc2b8065c",
+  "W_lr0.3_s2.npz": "fc3c67189d106cee9994abbe224bd553f2e76381cb9073d44ac1ed2ba93adb98",
+  "W_lr0.3_s3.npz": "595e4ce79623638535ae1b850faf4f94dfd63cd7c36900f624884169c6da840b",
+  "W_lr0.3_s4.npz": "79be9a01a05571ceb0716385da32a304f3ac7f020590593c85bed53852180f33",
+  "W_lr0.3_s5.npz": "de4029aa8309f4095f0d9eaec0142f3ff925a311dcc71bf1d8d4407dba04417a"
+ }
+}

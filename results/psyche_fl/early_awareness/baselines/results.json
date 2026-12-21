@@ -1,0 +1,3625 @@
+{
+ "status": "PRELIMINARY: validation cohort (development, reused), run before the protocol sign-off; not a final test result",
+ "counts": {
+  "elevated": {
+   "fitting": {
+    "participants": 1637,
+    "assessments": 3631,
+    "positive": 1102
+   },
+   "internal_holdout": {
+    "participants": 410,
+    "assessments": 920,
+    "positive": 280
+   },
+   "reference": {
+    "participants": 228,
+    "assessments": 494,
+    "positive": 158
+   },
+   "validation": {
+    "participants": 487,
+    "assessments": 1073,
+    "positive": 334
+   }
+  },
+  "newly": {
+   "fitting": {
+    "participants": 1243,
+    "assessments": 2506,
+    "positive": 306
+   },
+   "internal_holdout": {
+    "participants": 318,
+    "assessments": 627,
+    "positive": 88
+   },
+   "reference": {
+    "participants": 167,
+    "assessments": 334,
+    "positive": 44
+   },
+   "validation": {
+    "participants": 361,
+    "assessments": 729,
+    "positive": 94
+   }
+  }
+ },
+ "selection": {
+  "elevated": {
+   "logistic regression": {
+    "W": {
+     "C": 0.00031622776601683794,
+     "holdout_auroc_by_C": {
+      "0.0001": 0.7046428571428571,
+      "0.000316228": 0.7063392857142857,
+      "0.001": 0.7057421875,
+      "0.00316228": 0.7029631696428571,
+      "0.01": 0.6991015625,
+      "0.0316228": 0.6929464285714285,
+      "0.1": 0.686875,
+      "0.316228": 0.6832533482142857,
+      "1": 0.6812444196428571,
+      "3.16228": 0.680546875,
+      "10": 0.6801060267857143,
+      "31.6228": 0.6797433035714285,
+      "100": 0.67953125
+     },
+     "grid_extensions": 0,
+     "at_edge_after_extension": false,
+     "iterations": 9,
+     "n_inputs": 111,
+     "missing_inputs": "mean of the fitting rows"
+    },
+    "C": {
+     "C": 0.01,
+     "holdout_auroc_by_C": {
+      "0.0001": 0.7128180803571429,
+      "0.000316228": 0.716484375,
+      "0.001": 0.7213783482142857,
+      "0.00316228": 0.7247265625,
+      "0.01": 0.7258705357142857,
+      "0.0316228": 0.7256361607142857,
+      "0.1": 0.7252566964285714,
+      "0.316228": 0.7248549107142858,
+      "1": 0.7250279017857143,
+      "3.16228": 0.7250613839285714,
+      "10": 0.7248772321428572,
+      "31.6228": 0.7249051339285715,
+      "100": 0.7248604910714286
+     },
+     "grid_extensions": 0,
+     "at_edge_after_extension": false,
+     "iterations": 11,
+     "n_inputs": 39,
+     "missing_inputs": "mean of the fitting rows"
+    },
+    "Q": {
+     "C": 3.1622776601683795,
+     "holdout_auroc_by_C": {
+      "0.0001": 0.8805189732142857,
+      "0.000316228": 0.8807421875,
+      "0.001": 0.8808147321428571,
+      "0.00316228": 0.8805078125,
+      "0.01": 0.8814006696428571,
+      "0.0316228": 0.8822433035714285,
+      "0.1": 0.8837332589285715,
+      "0.316228": 0.8837779017857142,
+      "1": 0.8842299107142857,
+      "3.16228": 0.8845089285714286,
+      "10": 0.8845089285714286,
+      "31.6228": 0.8845089285714286,
+      "100": 0.8845089285714286
+     },
+     "grid_extensions": 0,
+     "at_edge_after_extension": false,
+     "iterations": 12,
+     "n_inputs": 4,
+     "missing_inputs": "mean of the fitting rows"
+    },
+    "W+C": {
+     "C": 0.00031622776601683794,
+     "holdout_auroc_by_C": {
+      "0.0001": 0.7454129464285715,
+      "0.000316228": 0.7486495535714286,
+      "0.001": 0.7472209821428571,
+      "0.00316228": 0.7438002232142857,
+      "0.01": 0.7398660714285714,
+      "0.0316228": 0.7343303571428571,
+      "0.1": 0.7294587053571429,
+      "0.316228": 0.725546875,
+      "1": 0.72359375,
+      "3.16228": 0.7227790178571428,
+      "10": 0.7221651785714286,
+      "31.6228": 0.7219084821428572,
+      "100": 0.7219419642857143
+     },
+     "grid_extensions": 0,
+     "at_edge_after_extension": false,
+     "iterations": 9,
+     "n_inputs": 150,
+     "missing_inputs": "mean of the fitting rows"
+    },
+    "W+Q": {
+     "C": 0.0031622776601683794,
+     "holdout_auroc_by_C": {
+      "0.0001": 0.8556305803571429,
+      "0.000316228": 0.8711886160714286,
+      "0.001": 0.8795089285714286,
+      "0.00316228": 0.8818526785714286,
+      "0.01": 0.8813727678571428,
+      "0.0316228": 0.8808147321428571,
+      "0.1": 0.8806640625,
+      "0.316228": 0.8804129464285714,
+      "1": 0.880390625,
+      "3.16228": 0.8804352678571429,
+      "10": 0.8801674107142857,
+      "31.6228": 0.8801395089285714,
+      "100": 0.8802734375
+     },
+     "grid_extensions": 0,
+     "at_edge_after_extension": false,
+     "iterations": 14,
+     "n_inputs": 115,
+     "missing_inputs": "mean of the fitting rows"
+    },
+    "C+Q": {
+     "C": 100.0,
+     "holdout_auroc_by_C": {
+      "0.0001": 0.8596512276785714,
+      "0.000316228": 0.8649135044642857,
+      "0.001": 0.87119140625,
+      "0.00316228": 0.8746958705357143,
+      "0.01": 0.8754827008928572,
+      "0.0316228": 0.87568359375,
+      "0.1": 0.8761077008928572,
+      "0.316228": 0.8766824776785714,
+      "1": 0.8768833705357143,
+      "3.16228": 0.8768777901785715,
+      "10": 0.8769447544642858,
+      "31.6228": 0.87697265625,
+      "100": 0.8769893973214286,
+      "316.228": 0.8769893973214286
+     },
+     "grid_extensions": 1,
+     "at_edge_after_extension": false,
+     "iterations": 31,
+     "n_inputs": 43,
+     "missing_inputs": "mean of the fitting rows"
+    },
+    "W+C+Q": {
+     "C": 0.01,
+     "holdout_auroc_by_C": {
+      "0.0001": 0.8492912946428571,
+      "0.000316228": 0.8630691964285714,
+      "0.001": 0.8718805803571429,
+      "0.00316228": 0.8746819196428571,
+      "0.01": 0.8748102678571429,
+      "0.0316228": 0.8740066964285714,
+      "0.1": 0.8733761160714286,
+      "0.316228": 0.8725948660714286,
+      "1": 0.8720926339285714,
+      "3.16228": 0.8721037946428571,
+      "10": 0.8721540178571429,
+      "31.6228": 0.8720033482142857,
+      "100": 0.8718303571428572
+     },
+     "grid_extensions": 0,
+     "at_edge_after_extension": false,
+     "iterations": 19,
+     "n_inputs": 154,
+     "missing_inputs": "mean of the fitting rows"
+    }
+   },
+   "LightGBM": {
+    "W": {
+     "num_leaves": 4,
+     "min_child_samples": 50,
+     "trees_by_seed": {
+      "1": 25,
+      "2": 25,
+      "3": 75,
+      "4": 50,
+      "5": 50
+     },
+     "holdout_auroc_by_setting": {
+      "4 leaves, 20 min rows": 0.6993186383928571,
+      "4 leaves, 50 min rows": 0.6994056919642857,
+      "8 leaves, 20 min rows": 0.6951690848214286,
+      "8 leaves, 50 min rows": 0.69571875,
+      "16 leaves, 20 min rows": 0.6912594866071429,
+      "16 leaves, 50 min rows": 0.6910742187500001
+     },
+     "missing_inputs": "LightGBM's own handling of missing values",
+     "trees_at_limit": false
+    },
+    "C": {
+     "num_leaves": 8,
+     "min_child_samples": 50,
+     "trees_by_seed": {
+      "1": 75,
+      "2": 50,
+      "3": 50,
+      "4": 50,
+      "5": 75
+     },
+     "holdout_auroc_by_setting": {
+      "4 leaves, 20 min rows": 0.7373783482142857,
+      "4 leaves, 50 min rows": 0.7373498883928571,
+      "8 leaves, 20 min rows": 0.7379603794642857,
+      "8 leaves, 50 min rows": 0.7386601562499999,
+      "16 leaves, 20 min rows": 0.7362935267857142,
+      "16 leaves, 50 min rows": 0.7360066964285714
+     },
+     "missing_inputs": "LightGBM's own handling of missing values",
+     "trees_at_limit": false
+    },
+    "Q": {
+     "num_leaves": 8,
+     "min_child_samples": 20,
+     "trees_by_seed": {
+      "1": 50,
+      "2": 75,
+      "3": 50,
+      "4": 75,
+      "5": 100
+     },
+     "holdout_auroc_by_setting": {
+      "4 leaves, 20 min rows": 0.8852488839285714,
+      "4 leaves, 50 min rows": 0.8852645089285713,
+      "8 leaves, 20 min rows": 0.8860066964285714,
+      "8 leaves, 50 min rows": 0.8859453125,
+      "16 leaves, 20 min rows": 0.8843180803571429,
+      "16 leaves, 50 min rows": 0.8843108258928571
+     },
+     "missing_inputs": "LightGBM's own handling of missing values",
+     "trees_at_limit": false
+    },
+    "W+C": {
+     "num_leaves": 4,
+     "min_child_samples": 50,
+     "trees_by_seed": {
+      "1": 100,
+      "2": 150,
+      "3": 150,
+      "4": 100,
+      "5": 125
+     },
+     "holdout_auroc_by_setting": {
+      "4 leaves, 20 min rows": 0.7513895089285715,
+      "4 leaves, 50 min rows": 0.7517840401785714,
+      "8 leaves, 20 min rows": 0.7493694196428572,
+      "8 leaves, 50 min rows": 0.7485680803571428,
+      "16 leaves, 20 min rows": 0.7463816964285714,
+      "16 leaves, 50 min rows": 0.7453895089285715
+     },
+     "missing_inputs": "LightGBM's own handling of missing values",
+     "trees_at_limit": false
+    },
+    "W+Q": {
+     "num_leaves": 8,
+     "min_child_samples": 20,
+     "trees_by_seed": {
+      "1": 25,
+      "2": 25,
+      "3": 100,
+      "4": 25,
+      "5": 25
+     },
+     "holdout_auroc_by_setting": {
+      "4 leaves, 20 min rows": 0.8854944196428571,
+      "4 leaves, 50 min rows": 0.8855357142857144,
+      "8 leaves, 20 min rows": 0.8855496651785714,
+      "8 leaves, 50 min rows": 0.8855133928571428,
+      "16 leaves, 20 min rows": 0.8844592633928572,
+      "16 leaves, 50 min rows": 0.8831037946428572
+     },
+     "missing_inputs": "LightGBM's own handling of missing values",
+     "trees_at_limit": false
+    },
+    "C+Q": {
+     "num_leaves": 8,
+     "min_child_samples": 50,
+     "trees_by_seed": {
+      "1": 50,
+      "2": 75,
+      "3": 25,
+      "4": 25,
+      "5": 75
+     },
+     "holdout_auroc_by_setting": {
+      "4 leaves, 20 min rows": 0.8854720982142859,
+      "4 leaves, 50 min rows": 0.8857321428571427,
+      "8 leaves, 20 min rows": 0.8873895089285714,
+      "8 leaves, 50 min rows": 0.8880050223214285,
+      "16 leaves, 20 min rows": 0.886497767857143,
+      "16 leaves, 50 min rows": 0.8869620535714284
+     },
+     "missing_inputs": "LightGBM's own handling of missing values",
+     "trees_at_limit": false
+    },
+    "W+C+Q": {
+     "num_leaves": 4,
+     "min_child_samples": 50,
+     "trees_by_seed": {
+      "1": 225,
+      "2": 50,
+      "3": 100,
+      "4": 125,
+      "5": 100
+     },
+     "holdout_auroc_by_setting": {
+      "4 leaves, 20 min rows": 0.8856724330357142,
+      "4 leaves, 50 min rows": 0.8859676339285715,
+      "8 leaves, 20 min rows": 0.8855027901785715,
+      "8 leaves, 50 min rows": 0.8844062500000002,
+      "16 leaves, 20 min rows": 0.8843582589285713,
+      "16 leaves, 50 min rows": 0.8831478794642857
+     },
+     "missing_inputs": "LightGBM's own handling of missing values",
+     "trees_at_limit": false
+    }
+   },
+   "AutoGluon network, pooled": {
+    "W": {
+     "lr": 0.0001,
+     "step_by_seed": {
+      "1": 1,
+      "2": 2,
+      "3": 1,
+      "4": 1,
+      "5": 1
+     },
+     "files": "research_datasets/psyche_fl/autogluon_primary/runs/W_lr0.0001_s<seed>.npz[pooled]"
+    },
+    "C": {
+     "lr": 0.0001,
+     "step_by_seed": {
+      "1": 2,
+      "2": 4,
+      "3": 7,
+      "4": 8,
+      "5": 2
+     },
+     "files": "research_datasets/psyche_fl/autogluon_primary/runs/C_lr0.0001_s<seed>.npz[pooled]"
+    },
+    "Q": {
+     "lr": 0.0001,
+     "step_by_seed": {
+      "1": 9,
+      "2": 16,
+      "3": 11,
+      "4": 14,
+      "5": 16
+     },
+     "files": "research_datasets/psyche_fl/autogluon_primary/runs/Q_lr0.0001_s<seed>.npz[pooled]"
+    },
+    "W+C": {
+     "lr": 0.0001,
+     "step_by_seed": {
+      "1": 1,
+      "2": 1,
+      "3": 0,
+      "4": 1,
+      "5": 1
+     },
+     "files": "research_datasets/psyche_fl/autogluon_primary/runs/WC_lr0.0001_s<seed>.npz[pooled]"
+    },
+    "W+Q": {
+     "lr": 0.001,
+     "step_by_seed": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0,
+      "5": 0
+     },
+     "files": "research_datasets/psyche_fl/autogluon_primary/runs/WQ_lr0.001_s<seed>.npz[pooled]"
+    },
+    "C+Q": {
+     "lr": 0.001,
+     "step_by_seed": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 2,
+      "5": 0
+     },
+     "files": "research_datasets/psyche_fl/autogluon_primary/runs/CQ_lr0.001_s<seed>.npz[pooled]"
+    },
+    "W+C+Q": {
+     "lr": 0.001,
+     "step_by_seed": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0,
+      "5": 0
+     },
+     "files": "research_datasets/psyche_fl/autogluon_primary/runs/WCQ_lr0.001_s<seed>.npz[pooled]"
+    }
+   },
+   "MLP 32-16, pooled": {
+    "W": {
+     "lr": 0.0003,
+     "step_by_seed": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 2,
+      "5": 1
+     },
+     "files": "research_datasets/psyche_fl/autogluon_primary/runs_mlp/W_lr0.0003_s<seed>.npz[pooled]"
+    },
+    "C": {
+     "lr": 0.01,
+     "step_by_seed": {
+      "1": 0,
+      "2": 1,
+      "3": 0,
+      "4": 0,
+      "5": 1
+     },
+     "files": "research_datasets/psyche_fl/autogluon_primary/runs_mlp/C_lr0.01_s<seed>.npz[pooled]"
+    },
+    "Q": {
+     "lr": 0.0003,
+     "step_by_seed": {
+      "1": 24,
+      "2": 47,
+      "3": 48,
+      "4": 31,
+      "5": 35
+     },
+     "files": "research_datasets/psyche_fl/autogluon_primary/runs_mlp/Q_lr0.0003_s<seed>.npz[pooled]"
+    },
+    "W+C": {
+     "lr": 0.0001,
+     "step_by_seed": {
+      "1": 3,
+      "2": 4,
+      "3": 3,
+      "4": 3,
+      "5": 4
+     },
+     "files": "research_datasets/psyche_fl/autogluon_primary/runs_mlp/WC_lr0.0001_s<seed>.npz[pooled]"
+    },
+    "W+Q": {
+     "lr": 0.0003,
+     "step_by_seed": {
+      "1": 5,
+      "2": 3,
+      "3": 5,
+      "4": 3,
+      "5": 5
+     },
+     "files": "research_datasets/psyche_fl/autogluon_primary/runs_mlp/WQ_lr0.0003_s<seed>.npz[pooled]"
+    },
+    "C+Q": {
+     "lr": 0.001,
+     "step_by_seed": {
+      "1": 3,
+      "2": 0,
+      "3": 2,
+      "4": 4,
+      "5": 1
+     },
+     "files": "research_datasets/psyche_fl/autogluon_primary/runs_mlp/CQ_lr0.001_s<seed>.npz[pooled]"
+    },
+    "W+C+Q": {
+     "lr": 0.0003,
+     "step_by_seed": {
+      "1": 3,
+      "2": 4,
+      "3": 4,
+      "4": 6,
+      "5": 3
+     },
+     "files": "research_datasets/psyche_fl/autogluon_primary/runs_mlp/WCQ_lr0.0003_s<seed>.npz[pooled]"
+    }
+   },
+   "AutoGluon network, FedAvg": {
+    "W": {
+     "lr": 0.001,
+     "step_by_seed": {
+      "1": 2,
+      "2": 2,
+      "3": 2,
+      "4": 2,
+      "5": 2
+     },
+     "files": "research_datasets/psyche_fl/autogluon_primary/runs/W_lr0.001_s<seed>.npz[fedavg]"
+    },
+    "C": {
+     "lr": 0.0003,
+     "step_by_seed": {
+      "1": 17,
+      "2": 9,
+      "3": 14,
+      "4": 11,
+      "5": 9
+     },
+     "files": "research_datasets/psyche_fl/autogluon_primary/runs/C_lr0.0003_s<seed>.npz[fedavg]"
+    },
+    "Q": {
+     "lr": 0.01,
+     "step_by_seed": {
+      "1": 13,
+      "2": 9,
+      "3": 16,
+      "4": 21,
+      "5": 8
+     },
+     "files": "research_datasets/psyche_fl/autogluon_primary/runs/Q_lr0.01_s<seed>.npz[fedavg]"
+    },
+    "W+C": {
+     "lr": 0.0003,
+     "step_by_seed": {
+      "1": 4,
+      "2": 3,
+      "3": 3,
+      "4": 4,
+      "5": 3
+     },
+     "files": "research_datasets/psyche_fl/autogluon_primary/runs/WC_lr0.0003_s<seed>.npz[fedavg]"
+    },
+    "W+Q": {
+     "lr": 0.01,
+     "step_by_seed": {
+      "1": 3,
+      "2": 1,
+      "3": 3,
+      "4": 3,
+      "5": 2
+     },
+     "files": "research_datasets/psyche_fl/autogluon_primary/runs/WQ_lr0.01_s<seed>.npz[fedavg]"
+    },
+    "C+Q": {
+     "lr": 0.01,
+     "step_by_seed": {
+      "1": 1,
+      "2": 2,
+      "3": 3,
+      "4": 3,
+      "5": 1
+     },
+     "files": "research_datasets/psyche_fl/autogluon_primary/runs/CQ_lr0.01_s<seed>.npz[fedavg]"
+    },
+    "W+C+Q": {
+     "lr": 0.01,
+     "step_by_seed": {
+      "1": 4,
+      "2": 2,
+      "3": 3,
+      "4": 2,
+      "5": 2
+     },
+     "files": "research_datasets/psyche_fl/autogluon_primary/runs/WCQ_lr0.01_s<seed>.npz[fedavg]"
+    }
+   },
+   "AutoGluon network, DCFed (hard 0.5)": {
+    "W": {
+     "lr": 0.0001,
+     "step_by_seed": {
+      "1": 3,
+      "2": 2,
+      "3": 2,
+      "4": 2,
+      "5": 3
+     },
+     "files": "research_datasets/psyche_fl/autogluon_primary/runs/W_lr0.0001_s<seed>.npz[dcfed]"
+    },
+    "C": {
+     "lr": 0.0001,
+     "step_by_seed": {
+      "1": 4,
+      "2": 2,
+      "3": 3,
+      "4": 2,
+      "5": 3
+     },
+     "files": "research_datasets/psyche_fl/autogluon_primary/runs/C_lr0.0001_s<seed>.npz[dcfed]"
+    },
+    "Q": {
+     "lr": 0.0001,
+     "step_by_seed": {
+      "1": 30,
+      "2": 23,
+      "3": 20,
+      "4": 11,
+      "5": 14
+     },
+     "files": "research_datasets/psyche_fl/autogluon_primary/runs/Q_lr0.0001_s<seed>.npz[dcfed]"
+    },
+    "W+C": {
+     "lr": 0.0001,
+     "step_by_seed": {
+      "1": 2,
+      "2": 2,
+      "3": 2,
+      "4": 2,
+      "5": 2
+     },
+     "files": "research_datasets/psyche_fl/autogluon_primary/runs/WC_lr0.0001_s<seed>.npz[dcfed]"
+    },
+    "W+Q": {
+     "lr": 0.0001,
+     "step_by_seed": {
+      "1": 2,
+      "2": 2,
+      "3": 2,
+      "4": 2,
+      "5": 3
+     },
+     "files": "research_datasets/psyche_fl/autogluon_primary/runs/WQ_lr0.0001_s<seed>.npz[dcfed]"
+    },
+    "C+Q": {
+     "lr": 0.0001,
+     "step_by_seed": {
+      "1": 3,
+      "2": 6,
+      "3": 3,
+      "4": 1,
+      "5": 3
+     },
+     "files": "research_datasets/psyche_fl/autogluon_primary/runs/CQ_lr0.0001_s<seed>.npz[dcfed]"
+    },
+    "W+C+Q": {
+     "lr": 0.0001,
+     "step_by_seed": {
+      "1": 2,
+      "2": 2,
+      "3": 2,
+      "4": 1,
+      "5": 2
+     },
+     "files": "research_datasets/psyche_fl/autogluon_primary/runs/WCQ_lr0.0001_s<seed>.npz[dcfed]"
+    }
+   }
+  },
+  "newly": {
+   "logistic regression": {
+    "W": {
+     "C": 0.00031622776601683794,
+     "holdout_auroc_by_C": {
+      "0.0001": 0.6622954967110811,
+      "0.000316228": 0.6625484904705684,
+      "0.001": 0.658563838758644,
+      "0.00316228": 0.6501096306291112,
+      "0.01": 0.6376707707876539,
+      "0.0316228": 0.6317465002529937,
+      "0.1": 0.627403440715129,
+      "0.316228": 0.6255270703322652,
+      "1": 0.624894585933547,
+      "3.16228": 0.6233555405633328,
+      "10": 0.6202142013830325,
+      "31.6228": 0.6221749030190589,
+      "100": 0.6213526733007253
+     },
+     "grid_extensions": 0,
+     "at_edge_after_extension": false,
+     "iterations": 8,
+     "n_inputs": 111,
+     "missing_inputs": "mean of the fitting rows"
+    },
+    "C": {
+     "C": 0.0031622776601683794,
+     "holdout_auroc_by_C": {
+      "0.0001": 0.6785081801315568,
+      "0.000316228": 0.6792039129701467,
+      "0.001": 0.6814808568055322,
+      "0.00316228": 0.681965761511216,
+      "0.01": 0.6800050598751898,
+      "0.0316228": 0.6767372238151459,
+      "0.1": 0.673574801821555,
+      "0.316228": 0.6726260752234778,
+      "1": 0.6728158205430933,
+      "3.16228": 0.6721411705177939,
+      "10": 0.6718038455051442,
+      "31.6228": 0.6716984314386911,
+      "100": 0.671761679878563
+     },
+     "grid_extensions": 0,
+     "at_edge_after_extension": false,
+     "iterations": 8,
+     "n_inputs": 39,
+     "missing_inputs": "mean of the fitting rows"
+    },
+    "Q": {
+     "C": 0.1,
+     "holdout_auroc_by_C": {
+      "0.0001": 0.8179815314555574,
+      "0.000316228": 0.8182556080283353,
+      "0.001": 0.8195205768257716,
+      "0.00316228": 0.8208066284364985,
+      "0.01": 0.8238003879237645,
+      "0.0316228": 0.825487012987013,
+      "0.1": 0.8258665036262439,
+      "0.316228": 0.8250653567212008,
+      "1": 0.8251496879743633,
+      "3.16228": 0.8253183504806881,
+      "10": 0.8253183504806881,
+      "31.6228": 0.8258032551863721,
+      "100": 0.8258032551863721
+     },
+     "grid_extensions": 0,
+     "at_edge_after_extension": false,
+     "iterations": 10,
+     "n_inputs": 4,
+     "missing_inputs": "mean of the fitting rows"
+    },
+    "W+C": {
+     "C": 0.00031622776601683794,
+     "holdout_auroc_by_C": {
+      "0.0001": 0.7028377466689155,
+      "0.000316228": 0.7029431607353686,
+      "0.001": 0.7000548153145556,
+      "0.00316228": 0.693561308821049,
+      "0.01": 0.6812700286726261,
+      "0.0316228": 0.6707075392140327,
+      "0.1": 0.662569573283859,
+      "0.316228": 0.6587957497048406,
+      "1": 0.6546213526733007,
+      "3.16228": 0.652091415078428,
+      "10": 0.6502572103221453,
+      "31.6228": 0.6496247259234272,
+      "100": 0.6506367009613763
+     },
+     "grid_extensions": 0,
+     "at_edge_after_extension": false,
+     "iterations": 8,
+     "n_inputs": 150,
+     "missing_inputs": "mean of the fitting rows"
+    },
+    "W+Q": {
+     "C": 0.01,
+     "holdout_auroc_by_C": {
+      "0.0001": 0.7823199527744983,
+      "0.000316228": 0.7953069657615112,
+      "0.001": 0.8103811772642942,
+      "0.00316228": 0.8184348119413054,
+      "0.01": 0.8203955135773318,
+      "0.0316228": 0.8189829650868612,
+      "0.1": 0.8132484398718165,
+      "0.316228": 0.8086945522010457,
+      "1": 0.805152639568224,
+      "3.16228": 0.8038033395176253,
+      "10": 0.8014842300556586,
+      "31.6228": 0.8003668409512565,
+      "100": 0.7997343565525383
+     },
+     "grid_extensions": 0,
+     "at_edge_after_extension": false,
+     "iterations": 16,
+     "n_inputs": 115,
+     "missing_inputs": "mean of the fitting rows"
+    },
+    "C+Q": {
+     "C": 0.03162277660168379,
+     "holdout_auroc_by_C": {
+      "0.0001": 0.8007990386237139,
+      "0.000316228": 0.8036241356046551,
+      "0.001": 0.8095484061393152,
+      "0.00316228": 0.8181501939618823,
+      "0.01": 0.8203217237308147,
+      "0.0316228": 0.8208487940630798,
+      "0.1": 0.8183188564682071,
+      "0.316228": 0.8172014673638051,
+      "1": 0.8164214032720526,
+      "3.16228": 0.815493759487266,
+      "10": 0.8150510204081632,
+      "31.6228": 0.8146082813290606,
+      "100": 0.8146293641423512
+     },
+     "grid_extensions": 0,
+     "at_edge_after_extension": false,
+     "iterations": 12,
+     "n_inputs": 43,
+     "missing_inputs": "mean of the fitting rows"
+    },
+    "W+C+Q": {
+     "C": 0.0031622776601683794,
+     "holdout_auroc_by_C": {
+      "0.0001": 0.7860094451003542,
+      "0.000316228": 0.7966141001855288,
+      "0.001": 0.8088210490807893,
+      "0.00316228": 0.8155464665204925,
+      "0.01": 0.8155253837072018,
+      "0.0316228": 0.8111823241693371,
+      "0.1": 0.8048785629954461,
+      "0.316228": 0.7994602799797605,
+      "1": 0.7950328891887334,
+      "3.16228": 0.7929878562995446,
+      "10": 0.7916807218755271,
+      "31.6228": 0.7911958171698431,
+      "100": 0.7905422499578344
+     },
+     "grid_extensions": 0,
+     "at_edge_after_extension": false,
+     "iterations": 12,
+     "n_inputs": 154,
+     "missing_inputs": "mean of the fitting rows"
+    }
+   },
+   "LightGBM": {
+    "W": {
+     "num_leaves": 4,
+     "min_child_samples": 20,
+     "trees_by_seed": {
+      "1": 75,
+      "2": 50,
+      "3": 150,
+      "4": 50,
+      "5": 50
+     },
+     "holdout_auroc_by_setting": {
+      "4 leaves, 20 min rows": 0.6645429246078596,
+      "4 leaves, 50 min rows": 0.6642646314724237,
+      "8 leaves, 20 min rows": 0.6589074886152808,
+      "8 leaves, 50 min rows": 0.6625358407825941,
+      "16 leaves, 20 min rows": 0.6517372238151459,
+      "16 leaves, 50 min rows": 0.6495488277955811
+     },
+     "missing_inputs": "LightGBM's own handling of missing values",
+     "trees_at_limit": false
+    },
+    "C": {
+     "num_leaves": 8,
+     "min_child_samples": 20,
+     "trees_by_seed": {
+      "1": 75,
+      "2": 150,
+      "3": 200,
+      "4": 150,
+      "5": 125
+     },
+     "holdout_auroc_by_setting": {
+      "4 leaves, 20 min rows": 0.7044737729802664,
+      "4 leaves, 50 min rows": 0.7038138809242706,
+      "8 leaves, 20 min rows": 0.7074485579355709,
+      "8 leaves, 50 min rows": 0.706615786810592,
+      "16 leaves, 20 min rows": 0.7057429583403609,
+      "16 leaves, 50 min rows": 0.7013661663012312
+     },
+     "missing_inputs": "LightGBM's own handling of missing values",
+     "trees_at_limit": false
+    },
+    "Q": {
+     "num_leaves": 4,
+     "min_child_samples": 20,
+     "trees_by_seed": {
+      "1": 25,
+      "2": 25,
+      "3": 50,
+      "4": 50,
+      "5": 75
+     },
+     "holdout_auroc_by_setting": {
+      "4 leaves, 20 min rows": 0.8276543261932872,
+      "4 leaves, 50 min rows": 0.8276184854106932,
+      "8 leaves, 20 min rows": 0.8245340698262776,
+      "8 leaves, 50 min rows": 0.8248524203069658,
+      "16 leaves, 20 min rows": 0.8206274245235285,
+      "16 leaves, 50 min rows": 0.8219935908247598
+     },
+     "missing_inputs": "LightGBM's own handling of missing values",
+     "trees_at_limit": false
+    },
+    "W+C": {
+     "num_leaves": 4,
+     "min_child_samples": 20,
+     "trees_by_seed": {
+      "1": 175,
+      "2": 175,
+      "3": 150,
+      "4": 200,
+      "5": 125
+     },
+     "holdout_auroc_by_setting": {
+      "4 leaves, 20 min rows": 0.7066242199359082,
+      "4 leaves, 50 min rows": 0.7040141676505313,
+      "8 leaves, 20 min rows": 0.695475628267836,
+      "8 leaves, 50 min rows": 0.6961313037611738,
+      "16 leaves, 20 min rows": 0.6889610389610389,
+      "16 leaves, 50 min rows": 0.6899224152470907
+     },
+     "missing_inputs": "LightGBM's own handling of missing values",
+     "trees_at_limit": false
+    },
+    "W+Q": {
+     "num_leaves": 4,
+     "min_child_samples": 20,
+     "trees_by_seed": {
+      "1": 25,
+      "2": 25,
+      "3": 50,
+      "4": 25,
+      "5": 50
+     },
+     "holdout_auroc_by_setting": {
+      "4 leaves, 20 min rows": 0.8257231404958677,
+      "4 leaves, 50 min rows": 0.8254343059537865,
+      "8 leaves, 20 min rows": 0.8188143025805363,
+      "8 leaves, 50 min rows": 0.8187953280485749,
+      "16 leaves, 20 min rows": 0.81629279811098,
+      "16 leaves, 50 min rows": 0.8157952437173215
+     },
+     "missing_inputs": "LightGBM's own handling of missing values",
+     "trees_at_limit": false
+    },
+    "C+Q": {
+     "num_leaves": 4,
+     "min_child_samples": 50,
+     "trees_by_seed": {
+      "1": 25,
+      "2": 25,
+      "3": 25,
+      "4": 100,
+      "5": 25
+     },
+     "holdout_auroc_by_setting": {
+      "4 leaves, 20 min rows": 0.8298089897115872,
+      "4 leaves, 50 min rows": 0.8315061561814808,
+      "8 leaves, 20 min rows": 0.8293177601619159,
+      "8 leaves, 50 min rows": 0.8273296508686119,
+      "16 leaves, 20 min rows": 0.8274751222803172,
+      "16 leaves, 50 min rows": 0.824274751222803
+     },
+     "missing_inputs": "LightGBM's own handling of missing values",
+     "trees_at_limit": false
+    },
+    "W+C+Q": {
+     "num_leaves": 4,
+     "min_child_samples": 50,
+     "trees_by_seed": {
+      "1": 25,
+      "2": 25,
+      "3": 25,
+      "4": 25,
+      "5": 25
+     },
+     "holdout_auroc_by_setting": {
+      "4 leaves, 20 min rows": 0.8269269691347614,
+      "4 leaves, 50 min rows": 0.8289003204587619,
+      "8 leaves, 20 min rows": 0.8218755270703323,
+      "8 leaves, 50 min rows": 0.8256788665879575,
+      "16 leaves, 20 min rows": 0.8201467363805026,
+      "16 leaves, 50 min rows": 0.8187320796087029
+     },
+     "missing_inputs": "LightGBM's own handling of missing values",
+     "trees_at_limit": false
+    }
+   }
+  }
+ },
+ "performance": {
+  "elevated": {
+   "raw PHQ-9 at T": {
+    "Q": {
+     "auroc": {
+      "estimate": 0.8802982667952323,
+      "ci95": [
+       0.8540693304634831,
+       0.904116404620295
+      ]
+     },
+     "auprc": {
+      "estimate": 0.7566881002198282,
+      "ci95": [
+       0.7006829570610565,
+       0.8078250187255935
+      ]
+     }
+    }
+   },
+   "logistic regression": {
+    "W": {
+     "auroc": {
+      "estimate": 0.6858758801746979,
+      "ci95": [
+       0.6402357512681092,
+       0.7311716357629683
+      ]
+     },
+     "auprc": {
+      "estimate": 0.47539823703526307,
+      "ci95": [
+       0.4165785889678925,
+       0.5447316751406736
+      ]
+     }
+    },
+    "C": {
+     "auroc": {
+      "estimate": 0.7591481448469772,
+      "ci95": [
+       0.7158580408474079,
+       0.799635307517054
+      ]
+     },
+     "auprc": {
+      "estimate": 0.5977054760995845,
+      "ci95": [
+       0.5193678706195431,
+       0.6683600859415948
+      ]
+     }
+    },
+    "Q": {
+     "auroc": {
+      "estimate": 0.9032921977425393,
+      "ci95": [
+       0.8801363809380189,
+       0.9231773110461083
+      ]
+     },
+     "auprc": {
+      "estimate": 0.8029649492714713,
+      "ci95": [
+       0.7517950602737828,
+       0.8491613552643577
+      ]
+     }
+    },
+    "W+C": {
+     "auroc": {
+      "estimate": 0.7439005615291744,
+      "ci95": [
+       0.6977093311606996,
+       0.7876249696989343
+      ]
+     },
+     "auprc": {
+      "estimate": 0.5908847381228776,
+      "ci95": [
+       0.5209952932617425,
+       0.6598992129050122
+      ]
+     }
+    },
+    "W+Q": {
+     "auroc": {
+      "estimate": 0.8964371662628734,
+      "ci95": [
+       0.8731039899945164,
+       0.9168512951953606
+      ]
+     },
+     "auprc": {
+      "estimate": 0.7976992456834049,
+      "ci95": [
+       0.7458594407407219,
+       0.8424593486530412
+      ]
+     }
+    },
+    "C+Q": {
+     "auroc": {
+      "estimate": 0.9000834596031212,
+      "ci95": [
+       0.8769605359671891,
+       0.9195009026703311
+      ]
+     },
+     "auprc": {
+      "estimate": 0.8020095280112748,
+      "ci95": [
+       0.7510725162784238,
+       0.847589691342483
+      ]
+     }
+    },
+    "W+C+Q": {
+     "auroc": {
+      "estimate": 0.8934026399163784,
+      "ci95": [
+       0.8698185453989798,
+       0.913911067070612
+      ]
+     },
+     "auprc": {
+      "estimate": 0.7952991857189057,
+      "ci95": [
+       0.7439296524710199,
+       0.8397815897804848
+      ]
+     }
+    }
+   },
+   "LightGBM": {
+    "W": {
+     "auroc": {
+      "estimate": 0.6723696044987157,
+      "ci95": [
+       0.6261127295340213,
+       0.7137300438150843
+      ]
+     },
+     "auprc": {
+      "estimate": 0.467251382596233,
+      "ci95": [
+       0.4075062823353662,
+       0.5345181843651362
+      ]
+     }
+    },
+    "C": {
+     "auroc": {
+      "estimate": 0.7431105313054541,
+      "ci95": [
+       0.7003983711765006,
+       0.7846034358024889
+      ]
+     },
+     "auprc": {
+      "estimate": 0.5849342430963949,
+      "ci95": [
+       0.5085359042576916,
+       0.6576535342344009
+      ]
+     }
+    },
+    "Q": {
+     "auroc": {
+      "estimate": 0.900879972126113,
+      "ci95": [
+       0.8782364946625503,
+       0.9206528496628191
+      ]
+     },
+     "auprc": {
+      "estimate": 0.8002170074527173,
+      "ci95": [
+       0.7483345595665883,
+       0.84632679998656
+      ]
+     }
+    },
+    "W+C": {
+     "auroc": {
+      "estimate": 0.7479272848079214,
+      "ci95": [
+       0.7051647793506772,
+       0.7871332773557873
+      ]
+     },
+     "auprc": {
+      "estimate": 0.5889493686792033,
+      "ci95": [
+       0.5211758259906372,
+       0.6536802674359694
+      ]
+     }
+    },
+    "W+Q": {
+     "auroc": {
+      "estimate": 0.8972089650198927,
+      "ci95": [
+       0.8737312068304517,
+       0.9179005152730075
+      ]
+     },
+     "auprc": {
+      "estimate": 0.7939918613116341,
+      "ci95": [
+       0.7408590677612332,
+       0.8402971315800822
+      ]
+     }
+    },
+    "C+Q": {
+     "auroc": {
+      "estimate": 0.9002212084626416,
+      "ci95": [
+       0.8773517108418082,
+       0.9201138082561113
+      ]
+     },
+     "auprc": {
+      "estimate": 0.7989076673977543,
+      "ci95": [
+       0.745817933616586,
+       0.8453542332231607
+      ]
+     }
+    },
+    "W+C+Q": {
+     "auroc": {
+      "estimate": 0.8999473313184188,
+      "ci95": [
+       0.877073805619235,
+       0.9200477194007597
+      ]
+     },
+     "auprc": {
+      "estimate": 0.7994622992063587,
+      "ci95": [
+       0.7467543067478991,
+       0.844136237606943
+      ]
+     }
+    }
+   },
+   "AutoGluon network, pooled": {
+    "W": {
+     "auroc": {
+      "estimate": 0.6837902003840762,
+      "ci95": [
+       0.6394348641167598,
+       0.7268005125390286
+      ]
+     },
+     "auprc": {
+      "estimate": 0.47387066835600156,
+      "ci95": [
+       0.41545970380524255,
+       0.5402100424619289
+      ]
+     }
+    },
+    "C": {
+     "auroc": {
+      "estimate": 0.7637424744556893,
+      "ci95": [
+       0.7233766991088824,
+       0.8020035675877665
+      ]
+     },
+     "auprc": {
+      "estimate": 0.5973849648097914,
+      "ci95": [
+       0.5251630876750911,
+       0.6649223725887123
+      ]
+     }
+    },
+    "Q": {
+     "auroc": {
+      "estimate": 0.9045781238605333,
+      "ci95": [
+       0.8813585852250814,
+       0.9244482863084992
+      ]
+     },
+     "auprc": {
+      "estimate": 0.802000917112235,
+      "ci95": [
+       0.7491910700584833,
+       0.849439253425177
+      ]
+     }
+    },
+    "W+C": {
+     "auroc": {
+      "estimate": 0.744354322478183,
+      "ci95": [
+       0.700712830540639,
+       0.7867570829214906
+      ]
+     },
+     "auprc": {
+      "estimate": 0.5822354918761293,
+      "ci95": [
+       0.5144860721724859,
+       0.649667809863264
+      ]
+     }
+    },
+    "W+Q": {
+     "auroc": {
+      "estimate": 0.8895894273698881,
+      "ci95": [
+       0.8652751399278638,
+       0.9105408162640487
+      ]
+     },
+     "auprc": {
+      "estimate": 0.7820216962893725,
+      "ci95": [
+       0.7302934691183902,
+       0.8289619359359451
+      ]
+     }
+    },
+    "C+Q": {
+     "auroc": {
+      "estimate": 0.9004683461223696,
+      "ci95": [
+       0.8780817970864876,
+       0.9196610792736831
+      ]
+     },
+     "auprc": {
+      "estimate": 0.8037761586360084,
+      "ci95": [
+       0.7540623814520213,
+       0.8473475624004279
+      ]
+     }
+    },
+    "W+C+Q": {
+     "auroc": {
+      "estimate": 0.8864041875653295,
+      "ci95": [
+       0.8631208922288031,
+       0.9072237134774872
+      ]
+     },
+     "auprc": {
+      "estimate": 0.7770401962126574,
+      "ci95": [
+       0.7236985711028772,
+       0.8232239875588703
+      ]
+     }
+    }
+   },
+   "MLP 32-16, pooled": {
+    "W": {
+     "auroc": {
+      "estimate": 0.683780476935169,
+      "ci95": [
+       0.6392308570591971,
+       0.7264342165395397
+      ]
+     },
+     "auprc": {
+      "estimate": 0.47507983058647074,
+      "ci95": [
+       0.4162130768792674,
+       0.5446722094207435
+      ]
+     }
+    },
+    "C": {
+     "auroc": {
+      "estimate": 0.763111260564122,
+      "ci95": [
+       0.7233995915759903,
+       0.8007412014333033
+      ]
+     },
+     "auprc": {
+      "estimate": 0.5910066679152993,
+      "ci95": [
+       0.5166640540099039,
+       0.6595066618591509
+      ]
+     }
+    },
+    "Q": {
+     "auroc": {
+      "estimate": 0.9037759393256788,
+      "ci95": [
+       0.8804504817075894,
+       0.9237485454998507
+      ]
+     },
+     "auprc": {
+      "estimate": 0.7986774918408786,
+      "ci95": [
+       0.7463502227649771,
+       0.8472776397633833
+      ]
+     }
+    },
+    "W+C": {
+     "auroc": {
+      "estimate": 0.7433131031576901,
+      "ci95": [
+       0.6989215173904759,
+       0.7855225077527738
+      ]
+     },
+     "auprc": {
+      "estimate": 0.5907621829833756,
+      "ci95": [
+       0.5237723355731531,
+       0.6557459510033605
+      ]
+     }
+    },
+    "W+Q": {
+     "auroc": {
+      "estimate": 0.8932187046745479,
+      "ci95": [
+       0.8693988708043501,
+       0.9138662054336426
+      ]
+     },
+     "auprc": {
+      "estimate": 0.7924800920589579,
+      "ci95": [
+       0.7409195340210721,
+       0.8369566604470328
+      ]
+     }
+    },
+    "C+Q": {
+     "auroc": {
+      "estimate": 0.8997804121121762,
+      "ci95": [
+       0.8769758313185583,
+       0.9191889473368465
+      ]
+     },
+     "auprc": {
+      "estimate": 0.7998075929932137,
+      "ci95": [
+       0.7485608462539706,
+       0.8445096307156098
+      ]
+     }
+    },
+    "W+C+Q": {
+     "auroc": {
+      "estimate": 0.8892345214847707,
+      "ci95": [
+       0.8659165878380373,
+       0.9100436795508428
+      ]
+     },
+     "auprc": {
+      "estimate": 0.7844312142174069,
+      "ci95": [
+       0.732795138535829,
+       0.8303000081010868
+      ]
+     }
+    }
+   },
+   "AutoGluon network, FedAvg": {
+    "W": {
+     "auroc": {
+      "estimate": 0.6815303088005316,
+      "ci95": [
+       0.6368704955021619,
+       0.7250463002194507
+      ]
+     },
+     "auprc": {
+      "estimate": 0.4716695928247411,
+      "ci95": [
+       0.4135441110148257,
+       0.5396159520928961
+      ]
+     }
+    },
+    "C": {
+     "auroc": {
+      "estimate": 0.7621672757327025,
+      "ci95": [
+       0.7212865283062319,
+       0.8006229592469832
+      ]
+     },
+     "auprc": {
+      "estimate": 0.5959459918817693,
+      "ci95": [
+       0.5245900897617448,
+       0.6646106442829839
+      ]
+     }
+    },
+    "Q": {
+     "auroc": {
+      "estimate": 0.9043710954275481,
+      "ci95": [
+       0.8809477001771984,
+       0.9244043279690173
+      ]
+     },
+     "auprc": {
+      "estimate": 0.8026432703694052,
+      "ci95": [
+       0.7506184868396375,
+       0.8494437131124927
+      ]
+     }
+    },
+    "W+C": {
+     "auroc": {
+      "estimate": 0.7412290439418862,
+      "ci95": [
+       0.6969756720230863,
+       0.7844504532756842
+      ]
+     },
+     "auprc": {
+      "estimate": 0.58673253728552,
+      "ci95": [
+       0.5184516468129172,
+       0.6534120536594683
+      ]
+     }
+    },
+    "W+Q": {
+     "auroc": {
+      "estimate": 0.8938653140268853,
+      "ci95": [
+       0.8704895440379954,
+       0.9145919634968438
+      ]
+     },
+     "auprc": {
+      "estimate": 0.7896254096258832,
+      "ci95": [
+       0.7381833198751243,
+       0.8353791823481393
+      ]
+     }
+    },
+    "C+Q": {
+     "auroc": {
+      "estimate": 0.8990819443656666,
+      "ci95": [
+       0.8761358004612108,
+       0.9190242913079859
+      ]
+     },
+     "auprc": {
+      "estimate": 0.8008278615598726,
+      "ci95": [
+       0.7493594369323502,
+       0.84450494370003
+      ]
+     }
+    },
+    "W+C+Q": {
+     "auroc": {
+      "estimate": 0.8871739606038263,
+      "ci95": [
+       0.8634384959646616,
+       0.907966684929521
+      ]
+     },
+     "auprc": {
+      "estimate": 0.7819900693141362,
+      "ci95": [
+       0.7287559871994916,
+       0.827357392685003
+      ]
+     }
+    }
+   },
+   "AutoGluon network, DCFed (hard 0.5)": {
+    "W": {
+     "auroc": {
+      "estimate": 0.6588702972944505,
+      "ci95": [
+       0.6194972628949459,
+       0.6970532511794908
+      ]
+     },
+     "auprc": {
+      "estimate": 0.45218424407134544,
+      "ci95": [
+       0.4000391773642525,
+       0.5120885137864645
+      ]
+     }
+    },
+    "C": {
+     "auroc": {
+      "estimate": 0.7382332493335386,
+      "ci95": [
+       0.6994886538688616,
+       0.7762371640409362
+      ]
+     },
+     "auprc": {
+      "estimate": 0.557693542822529,
+      "ci95": [
+       0.49068108461977383,
+       0.6255071113281319
+      ]
+     }
+    },
+    "Q": {
+     "auroc": {
+      "estimate": 0.9024525779293915,
+      "ci95": [
+       0.8791932565234296,
+       0.9222757323239961
+      ]
+     },
+     "auprc": {
+      "estimate": 0.7969630843118656,
+      "ci95": [
+       0.7445890830715454,
+       0.8446044061256636
+      ]
+     }
+    },
+    "W+C": {
+     "auroc": {
+      "estimate": 0.7226446970740521,
+      "ci95": [
+       0.6807423279012801,
+       0.7633096750811429
+      ]
+     },
+     "auprc": {
+      "estimate": 0.5572214163352575,
+      "ci95": [
+       0.49303394480051477,
+       0.6219812063427254
+      ]
+     }
+    },
+    "W+Q": {
+     "auroc": {
+      "estimate": 0.8697550501162763,
+      "ci95": [
+       0.8450707586487338,
+       0.8913864229533869
+      ]
+     },
+     "auprc": {
+      "estimate": 0.750325133590363,
+      "ci95": [
+       0.6998167083979406,
+       0.7965814167312513
+      ]
+     }
+    },
+    "C+Q": {
+     "auroc": {
+      "estimate": 0.8804301005566675,
+      "ci95": [
+       0.8562106226538735,
+       0.9018411626097071
+      ]
+     },
+     "auprc": {
+      "estimate": 0.7687407606731227,
+      "ci95": [
+       0.7167458040865174,
+       0.8145720032263363
+      ]
+     }
+    },
+    "W+C+Q": {
+     "auroc": {
+      "estimate": 0.8571058154327339,
+      "ci95": [
+       0.8318467105429294,
+       0.8801667851387287
+      ]
+     },
+     "auprc": {
+      "estimate": 0.7358208788344408,
+      "ci95": [
+       0.681337038629064,
+       0.7853148692329984
+      ]
+     }
+    }
+   }
+  },
+  "newly": {
+   "raw PHQ-9 at T": {
+    "Q": {
+     "auroc": {
+      "estimate": 0.7950661752387335,
+      "ci95": [
+       0.7495369209193462,
+       0.8386205455879873
+      ]
+     },
+     "auprc": {
+      "estimate": 0.302405282244461,
+      "ci95": [
+       0.2382910997743037,
+       0.3818723758976585
+      ]
+     }
+    }
+   },
+   "logistic regression": {
+    "W": {
+     "auroc": {
+      "estimate": 0.6348634612162841,
+      "ci95": [
+       0.5683105218445826,
+       0.6974923639069172
+      ]
+     },
+     "auprc": {
+      "estimate": 0.19356880604558896,
+      "ci95": [
+       0.15068815422992565,
+       0.26242728969157797
+      ]
+     }
+    },
+    "C": {
+     "auroc": {
+      "estimate": 0.7562740827609314,
+      "ci95": [
+       0.7050065498707326,
+       0.8070519440133582
+      ]
+     },
+     "auprc": {
+      "estimate": 0.29598122573973135,
+      "ci95": [
+       0.2144734675097574,
+       0.4108844299118287
+      ]
+     }
+    },
+    "Q": {
+     "auroc": {
+      "estimate": 0.8540207739989948,
+      "ci95": [
+       0.8117718899356826,
+       0.8918763333608608
+      ]
+     },
+     "auprc": {
+      "estimate": 0.4675715430156816,
+      "ci95": [
+       0.3695685560463309,
+       0.5830825668498136
+      ]
+     }
+    },
+    "W+C": {
+     "auroc": {
+      "estimate": 0.7165521862958619,
+      "ci95": [
+       0.6593123991434955,
+       0.7748695274769787
+      ]
+     },
+     "auprc": {
+      "estimate": 0.27990821423808804,
+      "ci95": [
+       0.20394233479742627,
+       0.38723044792813377
+      ]
+     }
+    },
+    "W+Q": {
+     "auroc": {
+      "estimate": 0.8400737141899816,
+      "ci95": [
+       0.7994036872682331,
+       0.8784659566916272
+      ]
+     },
+     "auprc": {
+      "estimate": 0.41255157221530897,
+      "ci95": [
+       0.3212790122377387,
+       0.5226551210761152
+      ]
+     }
+    },
+    "C+Q": {
+     "auroc": {
+      "estimate": 0.8502429217624393,
+      "ci95": [
+       0.807642605753862,
+       0.8871484157504507
+      ]
+     },
+     "auprc": {
+      "estimate": 0.49670892811305795,
+      "ci95": [
+       0.3924233583816926,
+       0.6071914243874009
+      ]
+     }
+    },
+    "W+C+Q": {
+     "auroc": {
+      "estimate": 0.8349137208912716,
+      "ci95": [
+       0.7936297013137881,
+       0.8750167341374011
+      ]
+     },
+     "auprc": {
+      "estimate": 0.4523708423334106,
+      "ci95": [
+       0.34586931659961423,
+       0.565311694019414
+      ]
+     }
+    }
+   },
+   "LightGBM": {
+    "W": {
+     "auroc": {
+      "estimate": 0.6374384318981404,
+      "ci95": [
+       0.5772855956095125,
+       0.6977778706343788
+      ]
+     },
+     "auprc": {
+      "estimate": 0.19976409465087872,
+      "ci95": [
+       0.15170251500732318,
+       0.2789968687405494
+      ]
+     }
+    },
+    "C": {
+     "auroc": {
+      "estimate": 0.7441078907689731,
+      "ci95": [
+       0.6903518644869475,
+       0.79776012838268
+      ]
+     },
+     "auprc": {
+      "estimate": 0.3210420031659515,
+      "ci95": [
+       0.23441520343375458,
+       0.4428040973485738
+      ]
+     }
+    },
+    "Q": {
+     "auroc": {
+      "estimate": 0.8490886245602278,
+      "ci95": [
+       0.8082890986647616,
+       0.8851810031586014
+      ]
+     },
+     "auprc": {
+      "estimate": 0.4224127660809428,
+      "ci95": [
+       0.3347711798315039,
+       0.5297969444264489
+      ]
+     }
+    },
+    "W+C": {
+     "auroc": {
+      "estimate": 0.7168302898307924,
+      "ci95": [
+       0.6610237571790603,
+       0.7731337018050424
+      ]
+     },
+     "auprc": {
+      "estimate": 0.2973274634371289,
+      "ci95": [
+       0.21647503625210243,
+       0.39967755437760566
+      ]
+     }
+    },
+    "W+Q": {
+     "auroc": {
+      "estimate": 0.8448701625062824,
+      "ci95": [
+       0.8022780875929643,
+       0.8828531432646717
+      ]
+     },
+     "auprc": {
+      "estimate": 0.443088299978467,
+      "ci95": [
+       0.3503427945034238,
+       0.5530024105547836
+      ]
+     }
+    },
+    "C+Q": {
+     "auroc": {
+      "estimate": 0.8505176746523706,
+      "ci95": [
+       0.8099174297760453,
+       0.8878905791226396
+      ]
+     },
+     "auprc": {
+      "estimate": 0.448351308097003,
+      "ci95": [
+       0.35243886795892587,
+       0.5610048753038778
+      ]
+     }
+    },
+    "W+C+Q": {
+     "auroc": {
+      "estimate": 0.8454833305411291,
+      "ci95": [
+       0.8030085506856122,
+       0.883793281061557
+      ]
+     },
+     "auprc": {
+      "estimate": 0.4500247599044112,
+      "ci95": [
+       0.35480099683959104,
+       0.5571852148108101
+      ]
+     }
+    }
+   }
+  }
+ },
+ "wearable_added": {
+  "elevated": {
+   "logistic regression": {
+    "W+C minus C": {
+     "auroc": {
+      "estimate": -0.015247583317802849,
+      "ci95": [
+       -0.042185574015689786,
+       0.01121662680759779
+      ],
+      "ci90": [
+       -0.03694852254863711,
+       0.006785302023407342
+      ],
+      "differs_95": false,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": false
+     },
+     "auprc": {
+      "estimate": -0.006820737976706903,
+      "ci95": [
+       -0.04171141601535905,
+       0.0284884008657067
+      ],
+      "ci90": [
+       -0.03613412649914245,
+       0.02241921553368962
+      ],
+      "differs_95": false
+     }
+    },
+    "W+Q minus Q": {
+     "auroc": {
+      "estimate": -0.0068550314796659295,
+      "ci95": [
+       -0.013741142760174125,
+       0.00045587946010402407
+      ],
+      "ci90": [
+       -0.012520410516580437,
+       -0.000660156259259049
+      ],
+      "differs_95": false,
+      "equivalent_within_margin": true,
+      "margin": 0.02,
+      "one_sided_improvement": false
+     },
+     "auprc": {
+      "estimate": -0.005265703588066439,
+      "ci95": [
+       -0.01862762278202856,
+       0.007616208612612596
+      ],
+      "ci90": [
+       -0.01641914499741205,
+       0.005964919502176058
+      ],
+      "differs_95": false
+     }
+    },
+    "W+C+Q minus C+Q": {
+     "auroc": {
+      "estimate": -0.006680819686742834,
+      "ci95": [
+       -0.012326634728759053,
+       -0.0010245814756950147
+      ],
+      "ci90": [
+       -0.011348461570115537,
+       -0.0019256752219982854
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": true,
+      "margin": 0.02,
+      "one_sided_improvement": false
+     },
+     "auprc": {
+      "estimate": -0.006710342292369109,
+      "ci95": [
+       -0.01640501976484881,
+       0.0034723017614707793
+      ],
+      "ci90": [
+       -0.014729580793648483,
+       0.002016086332247391
+      ],
+      "differs_95": false
+     }
+    }
+   },
+   "LightGBM": {
+    "W+C minus C": {
+     "auroc": {
+      "estimate": 0.004816753502467241,
+      "ci95": [
+       -0.00882344404949793,
+       0.018281643697506088
+      ],
+      "ci90": [
+       -0.0070188330640344075,
+       0.015992126827459083
+      ],
+      "differs_95": false,
+      "equivalent_within_margin": true,
+      "margin": 0.02,
+      "one_sided_improvement": false
+     },
+     "auprc": {
+      "estimate": 0.004015125582808476,
+      "ci95": [
+       -0.024091104371210644,
+       0.032055922067020744
+      ],
+      "ci90": [
+       -0.019271122659425977,
+       0.028000878240908304
+      ],
+      "differs_95": false
+     }
+    },
+    "W+Q minus Q": {
+     "auroc": {
+      "estimate": -0.0036710071062203697,
+      "ci95": [
+       -0.006869685573083003,
+       -0.00034415552768343765
+      ],
+      "ci90": [
+       -0.006336943207157292,
+       -0.0008063888017220802
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": true,
+      "margin": 0.02,
+      "one_sided_improvement": false
+     },
+     "auprc": {
+      "estimate": -0.00622514614108316,
+      "ci95": [
+       -0.0139033642615231,
+       0.0027740954660758765
+      ],
+      "ci90": [
+       -0.01264479553899298,
+       0.0011471656997772799
+      ],
+      "differs_95": false
+     }
+    },
+    "W+C+Q minus C+Q": {
+     "auroc": {
+      "estimate": -0.00027387714422288933,
+      "ci95": [
+       -0.0030161600609728972,
+       0.0024434386854239117
+      ],
+      "ci90": [
+       -0.0025753366958316593,
+       0.00192999097112157
+      ],
+      "differs_95": false,
+      "equivalent_within_margin": true,
+      "margin": 0.02,
+      "one_sided_improvement": false
+     },
+     "auprc": {
+      "estimate": 0.0005546318086043778,
+      "ci95": [
+       -0.0062273637677064345,
+       0.007788653394902828
+      ],
+      "ci90": [
+       -0.004918793568091812,
+       0.006712816575610408
+      ],
+      "differs_95": false
+     }
+    }
+   },
+   "AutoGluon network, pooled": {
+    "W+C minus C": {
+     "auroc": {
+      "estimate": -0.019388151977506318,
+      "ci95": [
+       -0.04317711214445111,
+       0.003570962733265871
+      ],
+      "ci90": [
+       -0.03869048993235388,
+       0.0006633504148250524
+      ],
+      "differs_95": false,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": false
+     },
+     "auprc": {
+      "estimate": -0.01514947293366209,
+      "ci95": [
+       -0.04634205373453392,
+       0.017143468623650255
+      ],
+      "ci90": [
+       -0.04102761562616266,
+       0.01211496745196299
+      ],
+      "differs_95": false
+     }
+    },
+    "W+Q minus Q": {
+     "auroc": {
+      "estimate": -0.01498869649064516,
+      "ci95": [
+       -0.02225598785076065,
+       -0.007192281703070485
+      ],
+      "ci90": [
+       -0.02132591660835729,
+       -0.008577091362877515
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": false
+     },
+     "auprc": {
+      "estimate": -0.01997922082286252,
+      "ci95": [
+       -0.036659201666797675,
+       -0.0033125352879617136
+      ],
+      "ci90": [
+       -0.034107683925974394,
+       -0.005363644465974655
+      ],
+      "differs_95": true
+     }
+    },
+    "W+C+Q minus C+Q": {
+     "auroc": {
+      "estimate": -0.01406415855704013,
+      "ci95": [
+       -0.02113100692347726,
+       -0.007532630628394529
+      ],
+      "ci90": [
+       -0.019715485117319603,
+       -0.008513208081304074
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": true,
+      "margin": 0.02,
+      "one_sided_improvement": false
+     },
+     "auprc": {
+      "estimate": -0.026735962423350967,
+      "ci95": [
+       -0.041973841001327256,
+       -0.012229658641274323
+      ],
+      "ci90": [
+       -0.03920078078881928,
+       -0.014807449497361447
+      ],
+      "differs_95": true
+     }
+    }
+   },
+   "MLP 32-16, pooled": {
+    "W+C minus C": {
+     "auroc": {
+      "estimate": -0.019798157406431982,
+      "ci95": [
+       -0.047523716642046174,
+       0.0071685094624478205
+      ],
+      "ci90": [
+       -0.0419829435020763,
+       0.00386211617409699
+      ],
+      "differs_95": false,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": false
+     },
+     "auprc": {
+      "estimate": -0.00024448493192374965,
+      "ci95": [
+       -0.03818039060531825,
+       0.038909345117887705
+      ],
+      "ci90": [
+       -0.03288719976333314,
+       0.030577679789953585
+      ],
+      "differs_95": false
+     }
+    },
+    "W+Q minus Q": {
+     "auroc": {
+      "estimate": -0.010557234651130898,
+      "ci95": [
+       -0.017540020704535364,
+       -0.0036834947582622944
+      ],
+      "ci90": [
+       -0.01651541533018646,
+       -0.004489350574287565
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": true,
+      "margin": 0.02,
+      "one_sided_improvement": false
+     },
+     "auprc": {
+      "estimate": -0.006197399781920687,
+      "ci95": [
+       -0.02301312165627968,
+       0.010920001988231188
+      ],
+      "ci90": [
+       -0.02014909043742984,
+       0.007596592943665797
+      ],
+      "differs_95": false
+     }
+    },
+    "W+C+Q minus C+Q": {
+     "auroc": {
+      "estimate": -0.010545890627405519,
+      "ci95": [
+       -0.017007549646063904,
+       -0.004075471647989249
+      ],
+      "ci90": [
+       -0.015776346076524072,
+       -0.004937679447431487
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": true,
+      "margin": 0.02,
+      "one_sided_improvement": false
+     },
+     "auprc": {
+      "estimate": -0.015376378775806776,
+      "ci95": [
+       -0.02945805359167323,
+       -0.0019077494331240512
+      ],
+      "ci90": [
+       -0.02631225794767005,
+       -0.0041735305348546805
+      ],
+      "differs_95": true
+     }
+    }
+   },
+   "AutoGluon network, FedAvg": {
+    "W+C minus C": {
+     "auroc": {
+      "estimate": -0.02093823179081633,
+      "ci95": [
+       -0.04900010529595445,
+       0.006831166227870444
+      ],
+      "ci90": [
+       -0.043329890879728536,
+       0.002267741477999268
+      ],
+      "differs_95": false,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": false
+     },
+     "auprc": {
+      "estimate": -0.009213454596249337,
+      "ci95": [
+       -0.04451927492578504,
+       0.027621883616135712
+      ],
+      "ci90": [
+       -0.03880032508354517,
+       0.021109915111038838
+      ],
+      "differs_95": false
+     }
+    },
+    "W+Q minus Q": {
+     "auroc": {
+      "estimate": -0.010505781400662828,
+      "ci95": [
+       -0.017807570041196003,
+       -0.0029434970428482104
+      ],
+      "ci90": [
+       -0.016486877264287946,
+       -0.004308913616898603
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": true,
+      "margin": 0.02,
+      "one_sided_improvement": false
+     },
+     "auprc": {
+      "estimate": -0.013017860743521958,
+      "ci95": [
+       -0.02773681496211291,
+       0.002009242813916318
+      ],
+      "ci90": [
+       -0.025836626302548727,
+       -0.0008666865392726337
+      ],
+      "differs_95": false
+     }
+    },
+    "W+C+Q minus C+Q": {
+     "auroc": {
+      "estimate": -0.011907983761840324,
+      "ci95": [
+       -0.01833978936141522,
+       -0.005497551518485871
+      ],
+      "ci90": [
+       -0.01745415200181044,
+       -0.0065425696416715196
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": true,
+      "margin": 0.02,
+      "one_sided_improvement": false
+     },
+     "auprc": {
+      "estimate": -0.01883779224573645,
+      "ci95": [
+       -0.03250403813421813,
+       -0.005832647023010268
+      ],
+      "ci90": [
+       -0.02999913050569112,
+       -0.007944893921472048
+      ],
+      "differs_95": true
+     }
+    }
+   },
+   "AutoGluon network, DCFed (hard 0.5)": {
+    "W+C minus C": {
+     "auroc": {
+      "estimate": -0.015588552259486521,
+      "ci95": [
+       -0.0361479753690989,
+       0.005565020810367997
+      ],
+      "ci90": [
+       -0.03323467288659748,
+       0.002702041143913478
+      ],
+      "differs_95": false,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": false
+     },
+     "auprc": {
+      "estimate": -0.0004721264872715736,
+      "ci95": [
+       -0.0282070854433484,
+       0.02756571581236131
+      ],
+      "ci90": [
+       -0.023233555167518478,
+       0.023009710353548596
+      ],
+      "differs_95": false
+     }
+    },
+    "W+Q minus Q": {
+     "auroc": {
+      "estimate": -0.03269752781311519,
+      "ci95": [
+       -0.042177411967333774,
+       -0.023216356176663185
+      ],
+      "ci90": [
+       -0.04062368566875295,
+       -0.024816354909945382
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": false
+     },
+     "auprc": {
+      "estimate": -0.046637950721502563,
+      "ci95": [
+       -0.06649062257800742,
+       -0.025500031141722702
+      ],
+      "ci90": [
+       -0.06345874672878689,
+       -0.02876769757406388
+      ],
+      "differs_95": true
+     }
+    },
+    "W+C+Q minus C+Q": {
+     "auroc": {
+      "estimate": -0.023324285123933586,
+      "ci95": [
+       -0.032121836930615835,
+       -0.01459090390104642
+      ],
+      "ci90": [
+       -0.030815040173327625,
+       -0.015789507468045704
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": false
+     },
+     "auprc": {
+      "estimate": -0.032919881838681886,
+      "ci95": [
+       -0.048097606450675345,
+       -0.01861310205728725
+      ],
+      "ci90": [
+       -0.044651970742550694,
+       -0.020207788322750005
+      ],
+      "differs_95": true
+     }
+    }
+   }
+  },
+  "newly": {
+   "logistic regression": {
+    "W+C minus C": {
+     "auroc": {
+      "estimate": -0.03972189646506952,
+      "ci95": [
+       -0.07528677310955485,
+       -0.003935434794629513
+      ],
+      "ci90": [
+       -0.07005179100529094,
+       -0.009402016241548558
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": false
+     },
+     "auprc": {
+      "estimate": -0.01607301150164331,
+      "ci95": [
+       -0.08131920294925465,
+       0.03729772101490274
+      ],
+      "ci90": [
+       -0.06878140255196845,
+       0.027636870296804315
+      ],
+      "differs_95": false
+     }
+    },
+    "W+Q minus Q": {
+     "auroc": {
+      "estimate": -0.01394705980901323,
+      "ci95": [
+       -0.03512737164701683,
+       0.006364522254797419
+      ],
+      "ci90": [
+       -0.03178267436057232,
+       0.0029387349842830254
+      ],
+      "differs_95": false,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": false
+     },
+     "auprc": {
+      "estimate": -0.05501997080037263,
+      "ci95": [
+       -0.11973286312099511,
+       0.001487050924367165
+      ],
+      "ci90": [
+       -0.10909362688608004,
+       -0.00652151795319774
+      ],
+      "differs_95": false
+     }
+    },
+    "W+C+Q minus C+Q": {
+     "auroc": {
+      "estimate": -0.015329200871167736,
+      "ci95": [
+       -0.03208519886056768,
+       0.001409528686787652
+      ],
+      "ci90": [
+       -0.02976837720288359,
+       -0.0009149811110215237
+      ],
+      "differs_95": false,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": false
+     },
+     "auprc": {
+      "estimate": -0.04433808577964732,
+      "ci95": [
+       -0.09795851205758332,
+       0.005646359684611014
+      ],
+      "ci90": [
+       -0.08792794431930023,
+       0.0003220336314709079
+      ],
+      "differs_95": false
+     }
+    }
+   },
+   "LightGBM": {
+    "W+C minus C": {
+     "auroc": {
+      "estimate": -0.027277600938180657,
+      "ci95": [
+       -0.05841380385599049,
+       0.002650702962536824
+      ],
+      "ci90": [
+       -0.05306471509118832,
+       -0.00292779223346078
+      ],
+      "differs_95": false,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": false
+     },
+     "auprc": {
+      "estimate": -0.023714539728822592,
+      "ci95": [
+       -0.09849579834165795,
+       0.032233073767113984
+      ],
+      "ci90": [
+       -0.0865528704682735,
+       0.02255555548318873
+      ],
+      "differs_95": false
+     }
+    },
+    "W+Q minus Q": {
+     "auroc": {
+      "estimate": -0.004218462053945382,
+      "ci95": [
+       -0.011313530324370071,
+       0.0025611788941264585
+      ],
+      "ci90": [
+       -0.010254843893260267,
+       0.00145120713133171
+      ],
+      "differs_95": false,
+      "equivalent_within_margin": true,
+      "margin": 0.02,
+      "one_sided_improvement": false
+     },
+     "auprc": {
+      "estimate": 0.02067553389752419,
+      "ci95": [
+       -0.0067696685618257035,
+       0.047874920039114734
+      ],
+      "ci90": [
+       -0.0027718425588611484,
+       0.043065745598092335
+      ],
+      "differs_95": false
+     }
+    },
+    "W+C+Q minus C+Q": {
+     "auroc": {
+      "estimate": -0.005034344111241484,
+      "ci95": [
+       -0.010234242069296018,
+       -0.00021624493550376236
+      ],
+      "ci90": [
+       -0.009263398067281015,
+       -0.0009673891250838232
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": true,
+      "margin": 0.02,
+      "one_sided_improvement": false
+     },
+     "auprc": {
+      "estimate": 0.0016734518074081883,
+      "ci95": [
+       -0.024759674785525453,
+       0.02243218924431602
+      ],
+      "ci90": [
+       -0.020754896137410377,
+       0.019338917455362255
+      ],
+      "differs_95": false
+     }
+    }
+   }
+  }
+ },
+ "sources": {
+  "elevated": {
+   "logistic regression": {
+    "above_chance_lower_95": {
+     "W": true,
+     "C": true,
+     "Q": true
+    },
+    "Q minus C": {
+     "auroc": {
+      "estimate": 0.1441440528955621,
+      "ci95": [
+       0.10492821536120042,
+       0.18377089443653086
+      ],
+      "ci90": [
+       0.11106755706017697,
+       0.17646880050283065
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": true
+     },
+     "auprc": {
+      "estimate": 0.20525947317188686,
+      "ci95": [
+       0.14071473152804964,
+       0.2759855032260004
+      ],
+      "ci90": [
+       0.1510442139131189,
+       0.2637629323844309
+      ],
+      "differs_95": true
+     }
+    },
+    "C minus W": {
+     "auroc": {
+      "estimate": 0.07327226467227932,
+      "ci95": [
+       0.028058329005246876,
+       0.11822974958883897
+      ],
+      "ci90": [
+       0.03506717546466741,
+       0.11088299010967119
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": true
+     },
+     "auprc": {
+      "estimate": 0.1223072390643214,
+      "ci95": [
+       0.05034778637297498,
+       0.18643286950748084
+      ],
+      "ci90": [
+       0.06079252398025186,
+       0.17612738348003174
+      ],
+      "differs_95": true
+     }
+    },
+    "Q model minus raw PHQ-9 at T": {
+     "auroc": {
+      "estimate": 0.022993930947307062,
+      "ci95": [
+       0.01233419924590658,
+       0.0348882485705798
+      ],
+      "ci90": [
+       0.013835011682061632,
+       0.032482053437856956
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": true
+     },
+     "auprc": {
+      "estimate": 0.04627684905164309,
+      "ci95": [
+       0.02659555164882814,
+       0.06654475273907524
+      ],
+      "ci90": [
+       0.0296886824895497,
+       0.0636445050014495
+      ],
+      "differs_95": true
+     }
+    }
+   },
+   "LightGBM": {
+    "above_chance_lower_95": {
+     "W": true,
+     "C": true,
+     "Q": true
+    },
+    "Q minus C": {
+     "auroc": {
+      "estimate": 0.1577694408206589,
+      "ci95": [
+       0.11734396783358182,
+       0.19785869495415928
+      ],
+      "ci90": [
+       0.1237581892807724,
+       0.19205704422630554
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": true
+     },
+     "auprc": {
+      "estimate": 0.21528276435632243,
+      "ci95": [
+       0.15112619188461787,
+       0.2812127547692296
+      ],
+      "ci90": [
+       0.15976492796231134,
+       0.27014749022276285
+      ],
+      "differs_95": true
+     }
+    },
+    "C minus W": {
+     "auroc": {
+      "estimate": 0.07074092680673838,
+      "ci95": [
+       0.025102512695404425,
+       0.12063643950881525
+      ],
+      "ci90": [
+       0.03246299980338313,
+       0.11165929194376313
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": true
+     },
+     "auprc": {
+      "estimate": 0.11768286050016186,
+      "ci95": [
+       0.045853151818532945,
+       0.18427314556107482
+      ],
+      "ci90": [
+       0.055692893012214084,
+       0.17385793452080847
+      ],
+      "differs_95": true
+     }
+    },
+    "Q model minus raw PHQ-9 at T": {
+     "auroc": {
+      "estimate": 0.020581705330880773,
+      "ci95": [
+       0.010708320510062161,
+       0.03072939077808508
+      ],
+      "ci90": [
+       0.011935921524427035,
+       0.0291908625073206
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": true
+     },
+     "auprc": {
+      "estimate": 0.04352890723288905,
+      "ci95": [
+       0.022992307575073423,
+       0.06259881226638066
+      ],
+      "ci90": [
+       0.026462849471353547,
+       0.05950319496864819
+      ],
+      "differs_95": true
+     }
+    }
+   },
+   "AutoGluon network, pooled": {
+    "above_chance_lower_95": {
+     "W": true,
+     "C": true,
+     "Q": true
+    },
+    "Q minus C": {
+     "auroc": {
+      "estimate": 0.14083564940484394,
+      "ci95": [
+       0.1024629502299382,
+       0.17916332704392102
+      ],
+      "ci90": [
+       0.10897889626219473,
+       0.17253568403898217
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": true
+     },
+     "auprc": {
+      "estimate": 0.20461595230244356,
+      "ci95": [
+       0.14285881949543802,
+       0.27021141478608657
+      ],
+      "ci90": [
+       0.1512875309924449,
+       0.25872999016632364
+      ],
+      "differs_95": true
+     }
+    },
+    "C minus W": {
+     "auroc": {
+      "estimate": 0.0799522740716131,
+      "ci95": [
+       0.03603114271456646,
+       0.1254467894866051
+      ],
+      "ci90": [
+       0.04230843837200847,
+       0.1172707682100738
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": true
+     },
+     "auprc": {
+      "estimate": 0.12351429645378986,
+      "ci95": [
+       0.05446483660103574,
+       0.18590650445281887
+      ],
+      "ci90": [
+       0.06522487456891057,
+       0.1761966840392284
+      ],
+      "differs_95": true
+     }
+    },
+    "Q model minus raw PHQ-9 at T": {
+     "auroc": {
+      "estimate": 0.024279857065301003,
+      "ci95": [
+       0.01339820526764518,
+       0.035988767395743915
+      ],
+      "ci90": [
+       0.014962303976128905,
+       0.03400288511109835
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": true
+     },
+     "auprc": {
+      "estimate": 0.04531281689240674,
+      "ci95": [
+       0.024942430955367585,
+       0.06706688870393022
+      ],
+      "ci90": [
+       0.027417401978878365,
+       0.0636291567678771
+      ],
+      "differs_95": true
+     }
+    }
+   },
+   "MLP 32-16, pooled": {
+    "above_chance_lower_95": {
+     "W": true,
+     "C": true,
+     "Q": true
+    },
+    "Q minus C": {
+     "auroc": {
+      "estimate": 0.14066467876155675,
+      "ci95": [
+       0.1038227726915379,
+       0.17833964738525648
+      ],
+      "ci90": [
+       0.10982337761045922,
+       0.17144707534222
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": true
+     },
+     "auprc": {
+      "estimate": 0.20767082392557923,
+      "ci95": [
+       0.14523677839082821,
+       0.27267795742526135
+      ],
+      "ci90": [
+       0.15455440752941266,
+       0.260949658354386
+      ],
+      "differs_95": true
+     }
+    },
+    "C minus W": {
+     "auroc": {
+      "estimate": 0.07933078362895307,
+      "ci95": [
+       0.03527150198661846,
+       0.12504564045153294
+      ],
+      "ci90": [
+       0.041645542876146156,
+       0.11718410376216354
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": true
+     },
+     "auprc": {
+      "estimate": 0.11592683732882858,
+      "ci95": [
+       0.047438547747726614,
+       0.17984754931661526
+      ],
+      "ci90": [
+       0.05589726881797179,
+       0.1686436513708861
+      ],
+      "differs_95": true
+     }
+    },
+    "Q model minus raw PHQ-9 at T": {
+     "auroc": {
+      "estimate": 0.023477672530446525,
+      "ci95": [
+       0.012699919078765831,
+       0.03511445344467941
+      ],
+      "ci90": [
+       0.014264911620696902,
+       0.03312494381009917
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": true
+     },
+     "auprc": {
+      "estimate": 0.04198939162105031,
+      "ci95": [
+       0.021682102501097294,
+       0.0638289631560849
+      ],
+      "ci90": [
+       0.024463358799623948,
+       0.06041696420437802
+      ],
+      "differs_95": true
+     }
+    }
+   },
+   "AutoGluon network, FedAvg": {
+    "above_chance_lower_95": {
+     "W": true,
+     "C": true,
+     "Q": true
+    },
+    "Q minus C": {
+     "auroc": {
+      "estimate": 0.14220381969484563,
+      "ci95": [
+       0.10360497025535646,
+       0.18097229709823454
+      ],
+      "ci90": [
+       0.11011098528313673,
+       0.17363597282337762
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": true
+     },
+     "auprc": {
+      "estimate": 0.20669727848763586,
+      "ci95": [
+       0.14572482769288964,
+       0.27349036690299117
+      ],
+      "ci90": [
+       0.15308296675076136,
+       0.2614734834389693
+      ],
+      "differs_95": true
+     }
+    },
+    "C minus W": {
+     "auroc": {
+      "estimate": 0.08063696693217093,
+      "ci95": [
+       0.03667567925226455,
+       0.1255349844945881
+      ],
+      "ci90": [
+       0.042710119094251466,
+       0.11759721119173414
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": true
+     },
+     "auprc": {
+      "estimate": 0.12427639905702825,
+      "ci95": [
+       0.0547356189696888,
+       0.18700183953918184
+      ],
+      "ci90": [
+       0.06538413636060665,
+       0.17644642969366597
+      ],
+      "differs_95": true
+     }
+    },
+    "Q model minus raw PHQ-9 at T": {
+     "auroc": {
+      "estimate": 0.024072828632315857,
+      "ci95": [
+       0.012752435618336947,
+       0.03567146661204557
+      ],
+      "ci90": [
+       0.014559339888229123,
+       0.03375742113506858
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": true
+     },
+     "auprc": {
+      "estimate": 0.04595517014957695,
+      "ci95": [
+       0.02540405881989584,
+       0.06786351468206882
+      ],
+      "ci90": [
+       0.028126031619781538,
+       0.06438160515225072
+      ],
+      "differs_95": true
+     }
+    }
+   },
+   "AutoGluon network, DCFed (hard 0.5)": {
+    "above_chance_lower_95": {
+     "W": true,
+     "C": true,
+     "Q": true
+    },
+    "Q minus C": {
+     "auroc": {
+      "estimate": 0.16421932859585286,
+      "ci95": [
+       0.12631483684402514,
+       0.20304174362649008
+      ],
+      "ci90": [
+       0.13181508780655435,
+       0.1943815628852409
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": true
+     },
+     "auprc": {
+      "estimate": 0.23926954148933655,
+      "ci95": [
+       0.1767266626727632,
+       0.2996510511026263
+      ],
+      "ci90": [
+       0.1866876903802616,
+       0.29033244992210894
+      ],
+      "differs_95": true
+     }
+    },
+    "C minus W": {
+     "auroc": {
+      "estimate": 0.07936295203908816,
+      "ci95": [
+       0.0397154792340987,
+       0.11909173777962505
+      ],
+      "ci90": [
+       0.04603213394929312,
+       0.11189196627184367
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": true
+     },
+     "auprc": {
+      "estimate": 0.10550929875118359,
+      "ci95": [
+       0.04726412345529905,
+       0.1605255886566453
+      ],
+      "ci90": [
+       0.05431912960487408,
+       0.15160024080607207
+      ],
+      "differs_95": true
+     }
+    },
+    "Q model minus raw PHQ-9 at T": {
+     "auroc": {
+      "estimate": 0.02215431113415922,
+      "ci95": [
+       0.011389234218040492,
+       0.03375958209430687
+      ],
+      "ci90": [
+       0.012867040565083244,
+       0.03196890858146401
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": true
+     },
+     "auprc": {
+      "estimate": 0.040274984092037336,
+      "ci95": [
+       0.02072549065639971,
+       0.06093688315571214
+      ],
+      "ci90": [
+       0.02376058511960514,
+       0.05831885897542225
+      ],
+      "differs_95": true
+     }
+    }
+   },
+   "raw PHQ-9 at T": {
+    "above_chance_lower_95": {
+     "Q": true
+    }
+   }
+  },
+  "newly": {
+   "logistic regression": {
+    "above_chance_lower_95": {
+     "W": true,
+     "C": true,
+     "Q": true
+    },
+    "Q minus C": {
+     "auroc": {
+      "estimate": 0.09774669123806334,
+      "ci95": [
+       0.047915904144019,
+       0.1459756947328793
+      ],
+      "ci90": [
+       0.05734353837599274,
+       0.13746384242199092
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": true
+     },
+     "auprc": {
+      "estimate": 0.17159031727595025,
+      "ci95": [
+       0.06763881777868093,
+       0.2683411613377384
+      ],
+      "ci90": [
+       0.08817283500196459,
+       0.2491319517123199
+      ],
+      "differs_95": true
+     }
+    },
+    "C minus W": {
+     "auroc": {
+      "estimate": 0.12141062154464732,
+      "ci95": [
+       0.05889365064368704,
+       0.1859708526501619
+      ],
+      "ci90": [
+       0.0687803717227068,
+       0.17734443287729165
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": true
+     },
+     "auprc": {
+      "estimate": 0.10241241969414239,
+      "ci95": [
+       0.030200069636802246,
+       0.19885698109490946
+      ],
+      "ci90": [
+       0.03917403378969103,
+       0.18043245620843246
+      ],
+      "differs_95": true
+     }
+    },
+    "Q model minus raw PHQ-9 at T": {
+     "auroc": {
+      "estimate": 0.05895459876026132,
+      "ci95": [
+       0.02993206273318358,
+       0.08930674171842642
+      ],
+      "ci90": [
+       0.03368266588131313,
+       0.08382187544726301
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": true
+     },
+     "auprc": {
+      "estimate": 0.1651662607712206,
+      "ci95": [
+       0.08878616477563817,
+       0.2552291331884094
+      ],
+      "ci90": [
+       0.10059856410340151,
+       0.23981757451824443
+      ],
+      "differs_95": true
+     }
+    }
+   },
+   "LightGBM": {
+    "above_chance_lower_95": {
+     "W": true,
+     "C": true,
+     "Q": true
+    },
+    "Q minus C": {
+     "auroc": {
+      "estimate": 0.10498073379125472,
+      "ci95": [
+       0.05247908965946019,
+       0.15471002830362657
+      ],
+      "ci90": [
+       0.062008366830705555,
+       0.14764891748172648
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": true
+     },
+     "auprc": {
+      "estimate": 0.10137076291499131,
+      "ci95": [
+       -0.0057610072361962555,
+       0.19890596087529058
+      ],
+      "ci90": [
+       0.01058343805914374,
+       0.18142065724360476
+      ],
+      "differs_95": false
+     }
+    },
+    "C minus W": {
+     "auroc": {
+      "estimate": 0.10666945887083268,
+      "ci95": [
+       0.043069924735478514,
+       0.17115170005937977
+      ],
+      "ci90": [
+       0.052223019121871876,
+       0.16073440870716696
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": true
+     },
+     "auprc": {
+      "estimate": 0.12127790851507278,
+      "ci95": [
+       0.03765182800620966,
+       0.22621849714208353
+      ],
+      "ci90": [
+       0.04775628380239792,
+       0.20839819325410452
+      ],
+      "differs_95": true
+     }
+    },
+    "Q model minus raw PHQ-9 at T": {
+     "auroc": {
+      "estimate": 0.05402244932149436,
+      "ci95": [
+       0.026442064703294334,
+       0.08334980137199426
+      ],
+      "ci90": [
+       0.030097818541141564,
+       0.07850046645850219
+      ],
+      "differs_95": true,
+      "equivalent_within_margin": false,
+      "margin": 0.02,
+      "one_sided_improvement": true
+     },
+     "auprc": {
+      "estimate": 0.1200074838364818,
+      "ci95": [
+       0.058529176551999455,
+       0.19551314681864623
+      ],
+      "ci90": [
+       0.06866425149308733,
+       0.18361936851450117
+      ],
+      "differs_95": true
+     }
+    }
+   },
+   "raw PHQ-9 at T": {
+    "above_chance_lower_95": {
+     "Q": true
+    }
+   }
+  }
+ },
+ "reuse_checks": {
+  "AutoGluon network, pooled|W": {
+   "same_learning_rate": true,
+   "same_steps": true,
+   "auroc_gap": 0.0,
+   "ci_gap": 2.4842171209016328e-08
+  },
+  "AutoGluon network, pooled|C": {
+   "same_learning_rate": true,
+   "same_steps": true,
+   "auroc_gap": 0.0,
+   "ci_gap": 5.4311189545686034e-08
+  },
+  "AutoGluon network, pooled|Q": {
+   "same_learning_rate": true,
+   "same_steps": true,
+   "auroc_gap": 0.0,
+   "ci_gap": 1.756980816391973e-08
+  },
+  "AutoGluon network, pooled|W+C": {
+   "same_learning_rate": true,
+   "same_steps": true,
+   "auroc_gap": 0.0,
+   "ci_gap": 6.588078982350254e-08
+  },
+  "AutoGluon network, pooled|W+Q": {
+   "same_learning_rate": true,
+   "same_steps": true,
+   "auroc_gap": 0.0,
+   "ci_gap": 2.4020672118041375e-08
+  },
+  "AutoGluon network, pooled|C+Q": {
+   "same_learning_rate": true,
+   "same_steps": true,
+   "auroc_gap": 0.0,
+   "ci_gap": 4.020999833098671e-08
+  },
+  "AutoGluon network, pooled|W+C+Q": {
+   "same_learning_rate": true,
+   "same_steps": true,
+   "auroc_gap": 0.0,
+   "ci_gap": 5.207455666678129e-08
+  },
+  "MLP 32-16, pooled|W": {
+   "same_learning_rate": true,
+   "same_steps": true,
+   "auroc_gap": 0.0,
+   "ci_gap": 1.1190609661149153e-08
+  },
+  "MLP 32-16, pooled|C": {
+   "same_learning_rate": true,
+   "same_steps": true,
+   "auroc_gap": 0.0,
+   "ci_gap": 2.0991693161498404e-08
+  },
+  "MLP 32-16, pooled|Q": {
+   "same_learning_rate": true,
+   "same_steps": true,
+   "auroc_gap": 0.0,
+   "ci_gap": 2.8290257914065364e-09
+  },
+  "MLP 32-16, pooled|W+C": {
+   "same_learning_rate": true,
+   "same_steps": true,
+   "auroc_gap": 0.0,
+   "ci_gap": 1.4279487148272096e-08
+  },
+  "MLP 32-16, pooled|W+Q": {
+   "same_learning_rate": true,
+   "same_steps": true,
+   "auroc_gap": 0.0,
+   "ci_gap": 7.75658729468276e-08
+  },
+  "MLP 32-16, pooled|C+Q": {
+   "same_learning_rate": true,
+   "same_steps": true,
+   "auroc_gap": 0.0,
+   "ci_gap": 3.5833655820383115e-08
+  },
+  "MLP 32-16, pooled|W+C+Q": {
+   "same_learning_rate": true,
+   "same_steps": true,
+   "auroc_gap": 0.0,
+   "ci_gap": 5.470861652590031e-08
+  },
+  "AutoGluon network, FedAvg|W": {
+   "same_learning_rate": true,
+   "same_steps": true,
+   "auroc_gap": 0.0,
+   "ci_gap": 1.1252318188326171e-08
+  },
+  "AutoGluon network, FedAvg|C": {
+   "same_learning_rate": true,
+   "same_steps": true,
+   "auroc_gap": 0.0,
+   "ci_gap": 1.0924563809133758e-08
+  },
+  "AutoGluon network, FedAvg|Q": {
+   "same_learning_rate": true,
+   "same_steps": true,
+   "auroc_gap": 0.0,
+   "ci_gap": 1.0465150745986307e-08
+  },
+  "AutoGluon network, FedAvg|W+C": {
+   "same_learning_rate": true,
+   "same_steps": true,
+   "auroc_gap": 0.0,
+   "ci_gap": 2.7044029460299157e-08
+  },
+  "AutoGluon network, FedAvg|W+Q": {
+   "same_learning_rate": true,
+   "same_steps": true,
+   "auroc_gap": 0.0,
+   "ci_gap": 3.585513452808442e-08
+  },
+  "AutoGluon network, FedAvg|C+Q": {
+   "same_learning_rate": true,
+   "same_steps": true,
+   "auroc_gap": 0.0,
+   "ci_gap": 7.768235610328134e-09
+  },
+  "AutoGluon network, FedAvg|W+C+Q": {
+   "same_learning_rate": true,
+   "same_steps": true,
+   "auroc_gap": 0.0,
+   "ci_gap": 6.404604058207752e-08
+  },
+  "AutoGluon network, DCFed (hard 0.5)|W": {
+   "same_learning_rate": true,
+   "same_steps": true,
+   "auroc_gap": 0.0,
+   "ci_gap": 1.692788054175054e-08
+  },
+  "AutoGluon network, DCFed (hard 0.5)|C": {
+   "same_learning_rate": true,
+   "same_steps": true,
+   "auroc_gap": 0.0,
+   "ci_gap": 1.1524094345460867e-08
+  },
+  "AutoGluon network, DCFed (hard 0.5)|Q": {
+   "same_learning_rate": true,
+   "same_steps": true,
+   "auroc_gap": 0.0,
+   "ci_gap": 4.6039900780669996e-09
+  },
+  "AutoGluon network, DCFed (hard 0.5)|W+C": {
+   "same_learning_rate": true,
+   "same_steps": true,
+   "auroc_gap": 0.0,
+   "ci_gap": 2.8344547930991837e-08
+  },
+  "AutoGluon network, DCFed (hard 0.5)|W+Q": {
+   "same_learning_rate": true,
+   "same_steps": true,
+   "auroc_gap": 0.0,
+   "ci_gap": 5.767605726347824e-08
+  },
+  "AutoGluon network, DCFed (hard 0.5)|C+Q": {
+   "same_learning_rate": true,
+   "same_steps": true,
+   "auroc_gap": 0.0,
+   "ci_gap": 2.18892974856999e-08
+  },
+  "AutoGluon network, DCFed (hard 0.5)|W+C+Q": {
+   "same_learning_rate": true,
+   "same_steps": true,
+   "auroc_gap": 0.0,
+   "ci_gap": 2.1358239510327337e-08
+  }
+ },
+ "not_available": [
+  {
+   "outcome": "newly",
+   "models": [
+    "AutoGluon network (pooled, FedAvg, DCFed)",
+    "MLP 32-16, pooled"
+   ],
+   "reason": "no saved run was trained on this cohort; new training required (experiment E3)"
+  }
+ ],
+ "provenance": {
+  "file": "results/psyche_fl/early_awareness/baselines/results.json",
+  "command": "cd scripts/psyche_fl && python ea_baselines.py",
+  "run_id": "performance[<outcome>][<model>][<input>] and wearable_added[<outcome>][<model>][<comparison>] in the file",
+  "predictions": "research_datasets/psyche_fl/early_awareness/baselines/validation_predictions.npz",
+  "seconds": 337.10874700546265
+ },
+ "reuse_checks_all_passed": true,
+ "reuse_checks_failed": {}
+}

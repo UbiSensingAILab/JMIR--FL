@@ -1,0 +1,13 @@
+# participant-level data, predictions and weights: never in version control
+research_datasets/
+__pycache__/
+*.pyc
+.venv*/
+.DS_Store
+*.npz
+*.pkl
+*.parquet
+*.sav
+*.csv
+*.xlsx
+*.docx

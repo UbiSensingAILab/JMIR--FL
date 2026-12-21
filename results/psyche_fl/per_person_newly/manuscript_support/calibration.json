@@ -1,0 +1,1072 @@
+{
+ "status": "development evaluation in the validation participants of the earlier split (used before); not a final evaluation",
+ "source": "run of 2026-12-14 (results/psyche_fl/per_person_newly/run_logs.json; job ids <inputs>_lr<rate>_s<seed>)",
+ "sets": {
+  "matched": {
+   "title": "Validation visits with earlier labels (matched)",
+   "visits": 368,
+   "participants": 243,
+   "events": 29,
+   "holdout_visits_for_recalibration": 309,
+   "holdout_events": 35,
+   "models": {
+    "Shared FedAvg | W": {
+     "original": {
+      "brier": 0.07162890668282526,
+      "brier_ci95": [
+       0.05011623788041969,
+       0.09368363053463528
+      ],
+      "intercept": -0.13525075503124223,
+      "intercept_ci95": [
+       -0.5846798106079182,
+       0.21892332769100012
+      ],
+      "slope": 0.8476775183626517,
+      "slope_ci95": [
+       0.21789081131799243,
+       1.578458827460842
+      ],
+      "mean_prediction": 0.08879923124722572,
+      "observed_rate": 0.07880434782608696,
+      "resamples_without_a_slope": 0
+     },
+     "recalibrated_on_internal_holdout": {
+      "brier": 0.0723964047320248,
+      "brier_ci95": [
+       0.05214425268309065,
+       0.09320046229460696
+      ],
+      "intercept": -0.3880554382641445,
+      "intercept_ci95": [
+       -0.8231021018972089,
+       -0.037733670636621974
+      ],
+      "slope": 0.9256524580629666,
+      "slope_ci95": [
+       0.23960981382865643,
+       1.7044007914869255
+      ],
+      "mean_prediction": 0.11082267587454253,
+      "observed_rate": 0.07880434782608696,
+      "resamples_without_a_slope": 0
+     },
+     "recalibration_constants_by_seed": [
+      [
+       -0.11194630295835932,
+       0.8368720131706355
+      ],
+      [
+       0.2445430106775685,
+       1.0019270827756008
+      ],
+      [
+       -0.5982963908677441,
+       0.6033968076797612
+      ],
+      [
+       -0.1508880999788938,
+       0.8018682288641606
+      ],
+      [
+       1.1924695212551983,
+       1.430139664412224
+      ]
+     ],
+     "seeds": 5
+    },
+    "Per-person fine-tuning | W": {
+     "original": {
+      "brier": 0.06943258360642601,
+      "brier_ci95": [
+       0.04749811014628047,
+       0.09281113657855096
+      ],
+      "intercept": -0.02315209418107116,
+      "intercept_ci95": [
+       -0.4628372239264222,
+       0.3238706242729083
+      ],
+      "slope": 0.9262728800875444,
+      "slope_ci95": [
+       -0.10331194639349407,
+       1.6196139248143073
+      ],
+      "mean_prediction": 0.08050573545692788,
+      "observed_rate": 0.07880434782608696,
+      "resamples_without_a_slope": 0
+     },
+     "recalibrated_on_internal_holdout": {
+      "brier": 0.07053101237168398,
+      "brier_ci95": [
+       0.04974569360629178,
+       0.09298203928532477
+      ],
+      "intercept": -0.36385012105935644,
+      "intercept_ci95": [
+       -0.8134439418010323,
+       -0.010253049897158865
+      ],
+      "slope": 0.801790657297318,
+      "slope_ci95": [
+       -0.07788628719944957,
+       1.402568168289303
+      ],
+      "mean_prediction": 0.10794134242788633,
+      "observed_rate": 0.07880434782608696,
+      "resamples_without_a_slope": 0
+     },
+     "recalibration_constants_by_seed": [
+      [
+       0.9742560318183041,
+       1.2867659639169617
+      ],
+      [
+       0.9944302035422762,
+       1.302030506815783
+      ],
+      [
+       0.8001600329936089,
+       1.2012579229244311
+      ],
+      [
+       0.5132629853899418,
+       1.0710454873305948
+      ],
+      [
+       0.26675956103969334,
+       0.942007877206342
+      ]
+     ],
+     "seeds": 5
+    },
+    "Local only | W": {
+     "original": {
+      "brier": 0.08504808915329296,
+      "brier_ci95": [
+       0.057713058090843525,
+       0.11488715729120441
+      ],
+      "intercept": 1.1359604856533783,
+      "intercept_ci95": [
+       0.15436126653033905,
+       1.732966509105629
+      ],
+      "slope": NaN,
+      "slope_ci95": [
+       NaN,
+       NaN
+      ],
+      "mean_prediction": 0.046832687365657474,
+      "observed_rate": 0.07880434782608696,
+      "resamples_without_a_slope": 2000
+     },
+     "recalibrated_on_internal_holdout": {
+      "brier": 0.08504808915329296,
+      "brier_ci95": [
+       0.057713058090843525,
+       0.11488715729120441
+      ],
+      "intercept": 1.1359604856533783,
+      "intercept_ci95": [
+       0.15436126653033905,
+       1.732966509105629
+      ],
+      "slope": NaN,
+      "slope_ci95": [
+       NaN,
+       NaN
+      ],
+      "mean_prediction": 0.046832687365657474,
+      "observed_rate": 0.07880434782608696,
+      "resamples_without_a_slope": 2000
+     },
+     "recalibration_constants_by_seed": [
+      [
+       NaN,
+       NaN
+      ],
+      [
+       NaN,
+       NaN
+      ],
+      [
+       NaN,
+       NaN
+      ],
+      [
+       NaN,
+       NaN
+      ],
+      [
+       NaN,
+       NaN
+      ]
+     ],
+     "seeds": 5
+    },
+    "Logistic regression, pooled | W": {
+     "original": {
+      "brier": 0.07229571276736524,
+      "brier_ci95": [
+       0.05237415778966831,
+       0.09280938030007849
+      ],
+      "intercept": -0.4346769902784719,
+      "intercept_ci95": [
+       -0.8769378899793714,
+       -0.09443485772131945
+      ],
+      "slope": 1.31949783490739,
+      "slope_ci95": [
+       0.330532837959819,
+       2.4938587841660707
+      ],
+      "mean_prediction": 0.11601492223060658,
+      "observed_rate": 0.07880434782608696,
+      "resamples_without_a_slope": 0
+     },
+     "recalibrated_on_internal_holdout": {
+      "brier": 0.072563265697445,
+      "brier_ci95": [
+       0.052268259321922785,
+       0.0934725163089503
+      ],
+      "intercept": -0.3829711286845047,
+      "intercept_ci95": [
+       -0.8348296837770917,
+       -0.031130247486526465
+      ],
+      "slope": 0.8568679494146575,
+      "slope_ci95": [
+       0.21464453186974394,
+       1.61948553910897
+      ],
+      "mean_prediction": 0.10994833390131332,
+      "observed_rate": 0.07880434782608696,
+      "resamples_without_a_slope": 0
+     },
+     "recalibration_constants_by_seed": [
+      [
+       0.9895302323405293,
+       1.5399080287794207
+      ]
+     ],
+     "seeds": 1
+    },
+    "LightGBM, pooled | W": {
+     "original": {
+      "brier": 0.07225629995124308,
+      "brier_ci95": [
+       0.052208871223036524,
+       0.09298834881781019
+      ],
+      "intercept": -0.3989443951760179,
+      "intercept_ci95": [
+       -0.8392970734275359,
+       -0.05263444618759227
+      ],
+      "slope": 1.1417553000663834,
+      "slope_ci95": [
+       0.3233764726388938,
+       1.9996632841722561
+      ],
+      "mean_prediction": 0.11226762703051088,
+      "observed_rate": 0.07880434782608696,
+      "resamples_without_a_slope": 0
+     },
+     "recalibrated_on_internal_holdout": {
+      "brier": 0.07225166363447283,
+      "brier_ci95": [
+       0.05210491459908467,
+       0.09303418345515715
+      ],
+      "intercept": -0.37347627887065526,
+      "intercept_ci95": [
+       -0.8183377684012704,
+       -0.02678567178096451
+      ],
+      "slope": 1.0156246728430478,
+      "slope_ci95": [
+       0.2876528133566982,
+       1.778758871244672
+      ],
+      "mean_prediction": 0.10957872401642059,
+      "observed_rate": 0.07880434782608696,
+      "resamples_without_a_slope": 0
+     },
+     "recalibration_constants_by_seed": [
+      [
+       0.21963479647321085,
+       1.1241901960398983
+      ]
+     ],
+     "seeds": 1
+    },
+    "Shared FedAvg | W+Q": {
+     "original": {
+      "brier": 0.06620327308790912,
+      "brier_ci95": [
+       0.047839743742872406,
+       0.08625794480714906
+      ],
+      "intercept": 0.01435221379286368,
+      "intercept_ci95": [
+       -0.46644404004013157,
+       0.4075907955503815
+      ],
+      "slope": 0.6884376748576461,
+      "slope_ci95": [
+       0.46354269177010643,
+       0.988773108256168
+      ],
+      "mean_prediction": 0.07812466705687837,
+      "observed_rate": 0.07880434782608696,
+      "resamples_without_a_slope": 0
+     },
+     "recalibrated_on_internal_holdout": {
+      "brier": 0.06628964498298806,
+      "brier_ci95": [
+       0.04899432683999428,
+       0.08499651747099943
+      ],
+      "intercept": -0.3085755608779214,
+      "intercept_ci95": [
+       -0.766297880253594,
+       0.04800524023973252
+      ],
+      "slope": 0.9349599426197995,
+      "slope_ci95": [
+       0.6308210273056443,
+       1.3410447543547206
+      ],
+      "mean_prediction": 0.10056850165995071,
+      "observed_rate": 0.07880434782608696,
+      "resamples_without_a_slope": 0
+     },
+     "recalibration_constants_by_seed": [
+      [
+       -0.1714155590613612,
+       0.696597273681883
+      ],
+      [
+       -0.21616069052669243,
+       0.7345511246363619
+      ],
+      [
+       -0.049869224938277425,
+       0.7987666471900462
+      ],
+      [
+       -0.04810674281358245,
+       0.7514447620211143
+      ],
+      [
+       -0.1947384055973952,
+       0.7081548162206613
+      ]
+     ],
+     "seeds": 5
+    },
+    "Per-person fine-tuning | W+Q": {
+     "original": {
+      "brier": 0.06842744406168404,
+      "brier_ci95": [
+       0.046509429885419826,
+       0.09200079926011775
+      ],
+      "intercept": 0.06678201849478962,
+      "intercept_ci95": [
+       -0.3713011686335864,
+       0.4187892752553181
+      ],
+      "slope": 0.9781767517090314,
+      "slope_ci95": [
+       0.3037487583159848,
+       1.5387827496541202
+      ],
+      "mean_prediction": 0.07438606434257282,
+      "observed_rate": 0.07880434782608696,
+      "resamples_without_a_slope": 0
+     },
+     "recalibrated_on_internal_holdout": {
+      "brier": 0.0700975458361514,
+      "brier_ci95": [
+       0.04963527238897528,
+       0.0925715620510228
+      ],
+      "intercept": -0.36782412675032117,
+      "intercept_ci95": [
+       -0.8238602924510151,
+       -0.005416302431053593
+      ],
+      "slope": 0.7835652566113649,
+      "slope_ci95": [
+       0.24505896582425735,
+       1.2356527778572586
+      ],
+      "mean_prediction": 0.10699264189379068,
+      "observed_rate": 0.07880434782608696,
+      "resamples_without_a_slope": 0
+     },
+     "recalibration_constants_by_seed": [
+      [
+       0.8195012331373567,
+       1.1670886054013205
+      ],
+      [
+       0.6836816213433374,
+       1.1074787588590962
+      ],
+      [
+       1.1134038830640431,
+       1.277466034384796
+      ],
+      [
+       1.029659200393609,
+       1.2196133084662442
+      ],
+      [
+       1.478607522906151,
+       1.4817382980150864
+      ]
+     ],
+     "seeds": 5
+    },
+    "Local only | W+Q": {
+     "original": {
+      "brier": 0.0853279441492647,
+      "brier_ci95": [
+       0.05784993719286828,
+       0.11521502870833049
+      ],
+      "intercept": 1.1321342348626844,
+      "intercept_ci95": [
+       0.1370027140379799,
+       1.7273376423426565
+      ],
+      "slope": NaN,
+      "slope_ci95": [
+       NaN,
+       NaN
+      ],
+      "mean_prediction": 0.04699808709556218,
+      "observed_rate": 0.07880434782608696,
+      "resamples_without_a_slope": 2000
+     },
+     "recalibrated_on_internal_holdout": {
+      "brier": 0.0853279441492647,
+      "brier_ci95": [
+       0.05784993719286828,
+       0.11521502870833049
+      ],
+      "intercept": 1.1321342348626844,
+      "intercept_ci95": [
+       0.1370027140379799,
+       1.7273376423426565
+      ],
+      "slope": NaN,
+      "slope_ci95": [
+       NaN,
+       NaN
+      ],
+      "mean_prediction": 0.04699808709556218,
+      "observed_rate": 0.07880434782608696,
+      "resamples_without_a_slope": 2000
+     },
+     "recalibration_constants_by_seed": [
+      [
+       NaN,
+       NaN
+      ],
+      [
+       NaN,
+       NaN
+      ],
+      [
+       NaN,
+       NaN
+      ],
+      [
+       NaN,
+       NaN
+      ],
+      [
+       NaN,
+       NaN
+      ]
+     ],
+     "seeds": 5
+    },
+    "Logistic regression, pooled | W+Q": {
+     "original": {
+      "brier": 0.06522036162738537,
+      "brier_ci95": [
+       0.04656838143001699,
+       0.08477534575074151
+      ],
+      "intercept": -0.1424852239633923,
+      "intercept_ci95": [
+       -0.5868855063501919,
+       0.209197722939507
+      ],
+      "slope": 1.1057956579096042,
+      "slope_ci95": [
+       0.7502265605114726,
+       1.6141428569055964
+      ],
+      "mean_prediction": 0.08858724800934183,
+      "observed_rate": 0.07880434782608696,
+      "resamples_without_a_slope": 0
+     },
+     "recalibrated_on_internal_holdout": {
+      "brier": 0.0663204235639749,
+      "brier_ci95": [
+       0.04786857068808846,
+       0.08550464828409114
+      ],
+      "intercept": -0.25689239897129235,
+      "intercept_ci95": [
+       -0.7174055638517115,
+       0.11354976195197725
+      ],
+      "slope": 0.9196916923682767,
+      "slope_ci95": [
+       0.6239644098447267,
+       1.3424847214520605
+      ],
+      "mean_prediction": 0.09619683422076432,
+      "observed_rate": 0.07880434782608696,
+      "resamples_without_a_slope": 0
+     },
+     "recalibration_constants_by_seed": [
+      [
+       0.48590187548322705,
+       1.202354731575421
+      ]
+     ],
+     "seeds": 1
+    },
+    "LightGBM, pooled | W+Q": {
+     "original": {
+      "brier": 0.06487288090893271,
+      "brier_ci95": [
+       0.04568678408276628,
+       0.08523483324185648
+      ],
+      "intercept": -0.14674120587123743,
+      "intercept_ci95": [
+       -0.5818676087735459,
+       0.1956600061558985
+      ],
+      "slope": 1.201575243594987,
+      "slope_ci95": [
+       0.8162974024220656,
+       1.665123518353508
+      ],
+      "mean_prediction": 0.08913334327737804,
+      "observed_rate": 0.07880434782608696,
+      "resamples_without_a_slope": 0
+     },
+     "recalibrated_on_internal_holdout": {
+      "brier": 0.0652474349792196,
+      "brier_ci95": [
+       0.04644353858764664,
+       0.08563048753014321
+      ],
+      "intercept": -0.20499265094396388,
+      "intercept_ci95": [
+       -0.6494687608865757,
+       0.15882041611644332
+      ],
+      "slope": 1.0023005564872598,
+      "slope_ci95": [
+       0.6809189395903721,
+       1.3889718833357534
+      ],
+      "mean_prediction": 0.09285825703286144,
+      "observed_rate": 0.07880434782608696,
+      "resamples_without_a_slope": 0
+     },
+     "recalibration_constants_by_seed": [
+      [
+       0.4434801408067652,
+       1.1988172966860562
+      ]
+     ],
+     "seeds": 1
+    }
+   },
+   "reference_brier_of_the_observed_rate": 0.07259422258979206
+  },
+  "all": {
+   "title": "All eligible validation visits",
+   "visits": 729,
+   "participants": 361,
+   "events": 94,
+   "holdout_visits_for_recalibration": 627,
+   "holdout_events": 88,
+   "models": {
+    "Shared FedAvg | W": {
+     "original": {
+      "brier": 0.11181644336025973,
+      "brier_ci95": [
+       0.09290898878635126,
+       0.13216745337757624
+      ],
+      "intercept": 0.33951338176623996,
+      "intercept_ci95": [
+       0.08720200358298424,
+       0.5778483514358093
+      ],
+      "slope": 0.54814057537392,
+      "slope_ci95": [
+       0.27086337038184466,
+       0.8309953674402766
+      ],
+      "mean_prediction": 0.09736732177500755,
+      "observed_rate": 0.1289437585733882,
+      "resamples_without_a_slope": 0
+     },
+     "recalibrated_on_internal_holdout": {
+      "brier": 0.1101815494579103,
+      "brier_ci95": [
+       0.09298307587176133,
+       0.12858379831737324
+      ],
+      "intercept": -0.0745560675555153,
+      "intercept_ci95": [
+       -0.31414603698772253,
+       0.1505353831059194
+      ],
+      "slope": 0.8409086816041729,
+      "slope_ci95": [
+       0.4074482204892326,
+       1.2748114734981804
+      ],
+      "mean_prediction": 0.13725948979175442,
+      "observed_rate": 0.1289437585733882,
+      "resamples_without_a_slope": 0
+     },
+     "recalibration_constants_by_seed": [
+      [
+       0.04501531636665069,
+       0.834120018700552
+      ],
+      [
+       -0.13564548817466207,
+       0.7265838192803531
+      ],
+      [
+       -0.3240485589080446,
+       0.644510015482096
+      ],
+      [
+       -0.3928969469426759,
+       0.6166883981998392
+      ],
+      [
+       -0.7129152305321196,
+       0.47341854834051766
+      ]
+     ],
+     "seeds": 5
+    },
+    "Per-person fine-tuning; shared model where no earlier label | W": {
+     "original": {
+      "brier": 0.11095670676323162,
+      "brier_ci95": [
+       0.09148263987133241,
+       0.13222466130194482
+      ],
+      "intercept": 0.45308916974655133,
+      "intercept_ci95": [
+       0.2300718820683979,
+       0.6629000862632997
+      ],
+      "slope": 1.0434959846007028,
+      "slope_ci95": [
+       0.5148115996791891,
+       1.5674576617241867
+      ],
+      "mean_prediction": 0.08685250266938832,
+      "observed_rate": 0.1289437585733882,
+      "resamples_without_a_slope": 0
+     },
+     "recalibrated_on_internal_holdout": {
+      "brier": 0.1090098955145236,
+      "brier_ci95": [
+       0.09208530975445572,
+       0.12771783263385533
+      ],
+      "intercept": -0.0774595758190425,
+      "intercept_ci95": [
+       -0.3010264596680476,
+       0.13191823382843262
+      ],
+      "slope": 1.079917596807015,
+      "slope_ci95": [
+       0.5298790583002526,
+       1.6223846628005822
+      ],
+      "mean_prediction": 0.1376832057972897,
+      "observed_rate": 0.1289437585733882,
+      "resamples_without_a_slope": 0
+     },
+     "recalibration_constants_by_seed": [
+      [
+       0.7342796730659105,
+       1.1002600907814803
+      ],
+      [
+       0.8509619949002133,
+       1.1537333839244805
+      ],
+      [
+       0.6383395356720699,
+       1.0496060428620873
+      ],
+      [
+       0.17137161197875497,
+       0.8423184645494435
+      ],
+      [
+       -0.019359804193223713,
+       0.7431221483167071
+      ]
+     ],
+     "seeds": 5
+    },
+    "Logistic regression, pooled | W": {
+     "original": {
+      "brier": 0.11059484931086401,
+      "brier_ci95": [
+       0.09216756567694323,
+       0.1303069679363184
+      ],
+      "intercept": 0.09678438304733361,
+      "intercept_ci95": [
+       -0.1375721816295248,
+       0.316194560281092
+      ],
+      "slope": 1.0502246844572667,
+      "slope_ci95": [
+       0.5062525779413788,
+       1.635337535438452
+      ],
+      "mean_prediction": 0.11864156616045393,
+      "observed_rate": 0.1289437585733882,
+      "resamples_without_a_slope": 0
+     },
+     "recalibrated_on_internal_holdout": {
+      "brier": 0.1118229673558544,
+      "brier_ci95": [
+       0.09435461701405484,
+       0.130288667065282
+      ],
+      "intercept": -0.06849266274436597,
+      "intercept_ci95": [
+       -0.31204272513086395,
+       0.15911169832296015
+      ],
+      "slope": 0.6865592116421424,
+      "slope_ci95": [
+       0.33095048702159685,
+       1.0690627117373872
+      ],
+      "mean_prediction": 0.1364503347727418,
+      "observed_rate": 0.1289437585733882,
+      "resamples_without_a_slope": 0
+     },
+     "recalibration_constants_by_seed": [
+      [
+       1.1880430694195685,
+       1.5296928023808656
+      ]
+     ],
+     "seeds": 1
+    },
+    "LightGBM, pooled | W": {
+     "original": {
+      "brier": 0.11023203799966176,
+      "brier_ci95": [
+       0.09203462151350428,
+       0.12939171693234705
+      ],
+      "intercept": 0.11535701246166126,
+      "intercept_ci95": [
+       -0.12487330482968668,
+       0.33270127955455675
+      ],
+      "slope": 0.9654744976109538,
+      "slope_ci95": [
+       0.451515119547357,
+       1.475152932338694
+      ],
+      "mean_prediction": 0.11682115256822477,
+      "observed_rate": 0.1289437585733882,
+      "resamples_without_a_slope": 0
+     },
+     "recalibrated_on_internal_holdout": {
+      "brier": 0.11125657309398168,
+      "brier_ci95": [
+       0.09380712338050103,
+       0.12950841403189575
+      ],
+      "intercept": -0.05216184504950977,
+      "intercept_ci95": [
+       -0.2977358536649772,
+       0.1731988089466361
+      ],
+      "slope": 0.6893532778547291,
+      "slope_ci95": [
+       0.3223838935478156,
+       1.0532660487262948
+      ],
+      "mean_prediction": 0.13459236257727467,
+      "observed_rate": 0.1289437585733882,
+      "resamples_without_a_slope": 0
+     },
+     "recalibration_constants_by_seed": [
+      [
+       0.9443547188034459,
+       1.4005511087370397
+      ]
+     ],
+     "seeds": 1
+    },
+    "Shared FedAvg | W+Q": {
+     "original": {
+      "brier": 0.09426908046168936,
+      "brier_ci95": [
+       0.07863186735007978,
+       0.11169744768696988
+      ],
+      "intercept": 0.2534480286523978,
+      "intercept_ci95": [
+       -0.011511928825884614,
+       0.5155146251542915
+      ],
+      "slope": 0.7735173469680511,
+      "slope_ci95": [
+       0.6224697087753966,
+       0.9579540131982115
+      ],
+      "mean_prediction": 0.10872046357445535,
+      "observed_rate": 0.1289437585733882,
+      "resamples_without_a_slope": 0
+     },
+     "recalibrated_on_internal_holdout": {
+      "brier": 0.09325659063865013,
+      "brier_ci95": [
+       0.07879568960692432,
+       0.10916604089072567
+      ],
+      "intercept": -0.013690392392535014,
+      "intercept_ci95": [
+       -0.24278931798856251,
+       0.2153822972933494
+      ],
+      "slope": 1.1297713978647659,
+      "slope_ci95": [
+       0.9090468172837014,
+       1.3994005948085155
+      ],
+      "mean_prediction": 0.1302604857307838,
+      "observed_rate": 0.1289437585733882,
+      "resamples_without_a_slope": 0
+     },
+     "recalibration_constants_by_seed": [
+      [
+       -0.24092875103662884,
+       0.6522108889252467
+      ],
+      [
+       -0.263685363542111,
+       0.7003349697380407
+      ],
+      [
+       -0.15232251601674848,
+       0.7084222568840683
+      ],
+      [
+       -0.16044895565170303,
+       0.7018687338717001
+      ],
+      [
+       -0.2784706353874983,
+       0.6605319826123793
+      ]
+     ],
+     "seeds": 5
+    },
+    "Per-person fine-tuning; shared model where no earlier label | W+Q": {
+     "original": {
+      "brier": 0.10768010439432381,
+      "brier_ci95": [
+       0.0887688223032905,
+       0.12803508876916783
+      ],
+      "intercept": 0.4925004109126127,
+      "intercept_ci95": [
+       0.27890874892889556,
+       0.6975064957914363
+      ],
+      "slope": 1.4748039049544142,
+      "slope_ci95": [
+       1.0711652882932947,
+       2.006920709904068
+      ],
+      "mean_prediction": 0.08435853061931987,
+      "observed_rate": 0.1289437585733882,
+      "resamples_without_a_slope": 0
+     },
+     "recalibrated_on_internal_holdout": {
+      "brier": 0.10369021402955789,
+      "brier_ci95": [
+       0.08758682547245007,
+       0.12136145783980477
+      ],
+      "intercept": -0.06045554215696182,
+      "intercept_ci95": [
+       -0.2758206423291386,
+       0.14838140537955846
+      ],
+      "slope": 1.1140048911548637,
+      "slope_ci95": [
+       0.8100389718336585,
+       1.5159797328381457
+      ],
+      "mean_prediction": 0.1354057137514699,
+      "observed_rate": 0.1289437585733882,
+      "resamples_without_a_slope": 0
+     },
+     "recalibration_constants_by_seed": [
+      [
+       1.1079399444540472,
+       1.2436983145216152
+      ],
+      [
+       1.320352858647917,
+       1.354048500789531
+      ],
+      [
+       1.6392388986744684,
+       1.459635154264208
+      ],
+      [
+       1.1307542119122511,
+       1.2312568239131716
+      ],
+      [
+       1.3277842946350469,
+       1.3579846663715802
+      ]
+     ],
+     "seeds": 5
+    },
+    "Logistic regression, pooled | W+Q": {
+     "original": {
+      "brier": 0.09267189376829232,
+      "brier_ci95": [
+       0.07743085489634943,
+       0.10944638634180345
+      ],
+      "intercept": 0.10560189049268923,
+      "intercept_ci95": [
+       -0.12936896803891484,
+       0.3334567079487277
+      ],
+      "slope": 1.181493236902336,
+      "slope_ci95": [
+       0.9474066078447032,
+       1.4474390317563584
+      ],
+      "mean_prediction": 0.11920392821479855,
+      "observed_rate": 0.1289437585733882,
+      "resamples_without_a_slope": 0
+     },
+     "recalibrated_on_internal_holdout": {
+      "brier": 0.09230858374219454,
+      "brier_ci95": [
+       0.07707566913856627,
+       0.10877179538080915
+      ],
+      "intercept": 0.029711801066462047,
+      "intercept_ci95": [
+       -0.20674646222718998,
+       0.25862967257416764
+      ],
+      "slope": 1.1524992764778565,
+      "slope_ci95": [
+       0.9241571563575676,
+       1.411918735327391
+      ],
+      "mean_prediction": 0.12616654499843036,
+      "observed_rate": 0.1289437585733882,
+      "resamples_without_a_slope": 0
+     },
+     "recalibration_constants_by_seed": [
+      [
+       0.11634233057525681,
+       1.025157465185651
+      ]
+     ],
+     "seeds": 1
+    },
+    "LightGBM, pooled | W+Q": {
+     "original": {
+      "brier": 0.09012303363526922,
+      "brier_ci95": [
+       0.07495349279308396,
+       0.10685153334135047
+      ],
+      "intercept": 0.07688760769434412,
+      "intercept_ci95": [
+       -0.14567344251037073,
+       0.2931436008702245
+      ],
+      "slope": 1.3388967829972822,
+      "slope_ci95": [
+       1.1062287251244673,
+       1.6147023231240925
+      ],
+      "mean_prediction": 0.12164035607788382,
+      "observed_rate": 0.1289437585733882,
+      "resamples_without_a_slope": 0
+     },
+     "recalibrated_on_internal_holdout": {
+      "brier": 0.08923558636972923,
+      "brier_ci95": [
+       0.07430378066158089,
+       0.10588367489201345
+      ],
+      "intercept": 0.058877103250628955,
+      "intercept_ci95": [
+       -0.1744306100119589,
+       0.28258037037097977
+      ],
+      "slope": 1.1682405614129592,
+      "slope_ci95": [
+       0.9652284502450503,
+       1.40889183724712
+      ],
+      "mean_prediction": 0.12356129231914342,
+      "observed_rate": 0.1289437585733882,
+      "resamples_without_a_slope": 0
+     },
+     "recalibration_constants_by_seed": [
+      [
+       0.25566895582716187,
+       1.1460796921636742
+      ]
+     ],
+     "seeds": 1
+    }
+   },
+   "reference_brier_of_the_observed_rate": 0.11231726569835597
+  }
+ },
+ "note_phq9": "The PHQ-9 score at T is a ranking, not a probability; no calibration measure is computed for it.",
+ "sparse_events_note": "Matched visits hold 29 events; calibration slopes and curves from so few events are unstable and are shown for description only."
+}

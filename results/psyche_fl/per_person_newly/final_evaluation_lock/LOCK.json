@@ -1,0 +1,713 @@
+{
+ "code_sha256": {
+  "ppn_common.py": "b6b0fe6422bc0d55b7110cfc66ffff90eac162268e5cc864e59357ea576291dc",
+  "ppn_fl.py": "311a33c1613366d13fc5df99c83a2c2374e8766367363d8f0723aa0adaa04fd4",
+  "ppn_eval.py": "9502fcf3c90d283ceca52b6108cd1d73e4520efdd80be4c7be8f03e4c27703be",
+  "ppn_support.py": "a977b7e040b14e180d1bdf97814fbad7bdc1b28a142db6d1a6a5d9db4a195660",
+  "ppn_final.py": "67aaece41abc0e5ec63f098556e61ed76e14a586f04ef23daec40b503ae8db40",
+  "features.py": "b916de56253bce0f437d5ae47f161a0695ebb51a1ed8e3ef8e33486cfe34db68",
+  "partition.py": "15d90e7a86a8c7d2c2e2809653061648a6112ac3d23bcf3cc303ba03d2be335e",
+  "sensorthings.py": "739ad53ea67ad14ccbc7699222c30445d40135911b06c940a7c70ef50899cedc",
+  "data_loading.py": "e720402137c9316032f9b6416bc5da5c6bd8efab50fc43c7d6e7c733b4fac63f",
+  "config.py": "2e70f56f5eddd6303b940d1ebbeb076805382134855dc7f4aa5df7639663909e"
+ },
+ "development_data_sha256": "8b99663be05837102df99f0f59c0d98e7b20ff888332323a47067ea1bee66486",
+ "development_results_sha256": "8702b25bab15725f854d5f542a15919fba6d1470252d39081617d5a9eabb8b36",
+ "protocol_sha256": "5c94ebf32cdabec441be8dfc456a76e544b64ed2d7b36e9101c031ae95eaba86",
+ "calibration_sha256": "52158ed7eb882b4da50a8e2a227074ff4351def8219e6f4a3f09626eef16f5de",
+ "development_run_files": {
+  "WHQ_lr0.01_s1.npz": "49e9424031634ff9bc448da3b4ebf0dfd36da82daa803a16bc8771dc7d4f7fc2",
+  "WHQ_lr0.01_s2.npz": "f301454a4c66c165c474168cbb734c97a1c55f7bccea9cefed80b92d6f658ba3",
+  "WHQ_lr0.01_s3.npz": "5f463b41611ed806acbb97292179116a680cd6b213ff3f5e0b466238c907bf60",
+  "WHQ_lr0.01_s4.npz": "ff948e7945da302e57b8f55e6efdeef187634e828441872291e96f939a762f1d",
+  "WHQ_lr0.01_s5.npz": "66ed8959c8331dceed36d2f805ef97960fb7ec615bc6b058a7696e6778c47ceb",
+  "WHQ_lr0.03_s1.npz": "96f7390f909977e5262b34ed1ce2eda6615639c057b94f4172d045c49d3314e4",
+  "WHQ_lr0.03_s2.npz": "a247e01e7ca68d29c80fd576f7ccc0542b1d296ebc0cb441ae76c9754e292311",
+  "WHQ_lr0.03_s3.npz": "1553c01ce021c1e82ed133896e594b86dbc0776a5b6958c1238e94801ee4ab28",
+  "WHQ_lr0.03_s4.npz": "cdd949fb6ee63506de1a6f97e38406c50e6a3c7f903fe2246a09c8738263e950",
+  "WHQ_lr0.03_s5.npz": "64515351eeca530e721709f595d5e33f4994a5b9c256c5c0b867f547e9d1c448",
+  "WHQ_lr0.1_s1.npz": "db7afa504c477fb83395c3ff5caf0626cef288110947481141b5f56ba87a319f",
+  "WHQ_lr0.1_s2.npz": "82a28e4d81aefeaaec7a84a057e1b1cd223c7eb90101905eef920cc0cc3f96cf",
+  "WHQ_lr0.1_s3.npz": "47e805ab8ad154ceaabc7995e7f43d3494954ae220538ff3b3c5cfcc64177bb4",
+  "WHQ_lr0.1_s4.npz": "6b9c94cdb1e23d9864617f4c885e9ee20bc05314f67fdddc479ff19adf10a2f4",
+  "WHQ_lr0.1_s5.npz": "fd5efb7c80c6ae87127b87fffe4e24282ea213172c6f05a4312a4a230363e659",
+  "WHQ_lr0.3_s1.npz": "ace9e6d1fbc92bded998f97616589657ea87afa59ed88ec846371f91dec6f0de",
+  "WHQ_lr0.3_s2.npz": "fecf6179066d29a0a2380052a675e7fba22daa83e4f7fb1d4b2df298ccf4b2ae",
+  "WHQ_lr0.3_s3.npz": "789e5dce92628ce34f87e6222904d02290aba989e09a5574968b26c6822374a0",
+  "WHQ_lr0.3_s4.npz": "80e1b3639236323051035fff7993ba89788ced9d54bcc0481fa0bee931c57a83",
+  "WHQ_lr0.3_s5.npz": "5a344215a2f3d52e6be9632112fa59605c409c428fe9fd6eea259795b3c31c22",
+  "WH_lr0.01_s1.npz": "d8c54be803fa067317dbb4482adf412cd6d8bb3acfa1b1625e067c574b001aed",
+  "WH_lr0.01_s2.npz": "c6b844cd972ae463d8068a57141eaf8ae2e4c7169d2975324814aeba82eb23d7",
+  "WH_lr0.01_s3.npz": "2bdd9c42291f84c381fdf704f5bbfe075a1c759aa3d8abb3610296a022f10b59",
+  "WH_lr0.01_s4.npz": "bed3038072d8d2d528e50a8647fd533e29481e740225ab46e1167b04f011609a",
+  "WH_lr0.01_s5.npz": "0056cf0d4ccc10e74931f5753ee76e9fa6ea1e26fa1e10d61f9c0e2e607acb64",
+  "WH_lr0.03_s1.npz": "555a38455f871b9c7680f8648b33e889b6535044f4eaa7d9a9ccb75daba21e49",
+  "WH_lr0.03_s2.npz": "11ef4e9e9967e0f59271717c05881183b70123c2b9f9ff0efe3dc0e1d53cc0ef",
+  "WH_lr0.03_s3.npz": "d43dc368004e40185b2a21bafbf84049a70886574d25dc3c37d8a07d7ed2685f",
+  "WH_lr0.03_s4.npz": "28764c2ca37fdad5312735cdfa49f79f0b6a7293493e58ef9c90292e99650f2b",
+  "WH_lr0.03_s5.npz": "a4a755cc36e3ad74f749b5676e870ef12cfba714eeed343b4a7b471997f04519",
+  "WH_lr0.1_s1.npz": "673d05d1f3a53b6fcfe5b38816da3d381d88e0f007cbf8ef831c9d027bf15b75",
+  "WH_lr0.1_s2.npz": "7d25dc821b327c1663ef4cc817bcc58f360c6759d1a6ecf3bed627c0d3604f8e",
+  "WH_lr0.1_s3.npz": "0f0d3194afe9d392fa57816a6f78b740289297b36747fa9bbeebd0c7d0f588fe",
+  "WH_lr0.1_s4.npz": "bfe95e4d4f3891047526a26f8cf84cd2a9f2daf87f8ca3634302a0f2766eaffb",
+  "WH_lr0.1_s5.npz": "bdac24bc3d80a00dea556da88140bf8af8f2a936b7b96578fc1fbbce592f2697",
+  "WH_lr0.3_s1.npz": "1231e29ae6106ed4c59527fa74e68e02defd8174ea79bd93d0045c71b6696734",
+  "WH_lr0.3_s2.npz": "a0c3956043b899bf8cab160837d10f6eb53f7c7c140216c1d9c827e8d0b17988",
+  "WH_lr0.3_s3.npz": "e79b700ee2d38d03dd153db9090e5ec6476c57da73ce58c7fb3384760ef4e1a8",
+  "WH_lr0.3_s4.npz": "f83d017860f76ffbbd731176b67f8a4009998b8f011216d99880f01f05b22f6d",
+  "WH_lr0.3_s5.npz": "632556096bc015720a487f7c132a6fb14fff05dc2717ad4686b11d1404bc4530",
+  "WQ_lr0.01_s1.npz": "e9714d8b4f31b2a3d25edded362f8b9ea1684231045a4780358c3eaddaa8cb03",
+  "WQ_lr0.01_s2.npz": "4d7da853b66acbf5e84e0969218461eec134e2ce4572b9a5d15297589e2f4e95",
+  "WQ_lr0.01_s3.npz": "333986d87eccfaffa952b3d951957cc3bef552c0508e257d8766404e0609a3d7",
+  "WQ_lr0.01_s4.npz": "3596db7fd771039f880cda4bff1f5833dbcffcd472413833f4d9f040615bc5b8",
+  "WQ_lr0.01_s5.npz": "f9856a23bd2cbf704ee95efd06b4469e338d3bcbe928a2fee79d3460d44accfc",
+  "WQ_lr0.03_s1.npz": "46a401d748faba6ea3ab613c78b4ff1bf80d68ae7c9cb90e50a2e0a67af6bbf1",
+  "WQ_lr0.03_s2.npz": "3ac46ba87521ace2a6e8865ca1c8f190277aaa99cfe18984b89ce970067248ae",
+  "WQ_lr0.03_s3.npz": "c714204c3699851c1092773655ddabe419c80158745918333a3683909ae07e12",
+  "WQ_lr0.03_s4.npz": "540c0f5e66c467251197adec188481510b2c6be2f457ebe089cd3c17bbb50180",
+  "WQ_lr0.03_s5.npz": "3fafdd210123b0f856773d492e75cbaec9ea64cf72b6f187d8ad82ef347786b0",
+  "WQ_lr0.1_s1.npz": "a2d38dc916dc147f9de0172e9778006788114a73a12eec8cbd89cdcf7a42f2a9",
+  "WQ_lr0.1_s2.npz": "85ec2ba829d7b385d59d280c62ae8e94654c37018cc3ffa3b919f0d397542228",
+  "WQ_lr0.1_s3.npz": "47bbc610f4fea7d99e3a2820e56b5860dca8e856845fd6d27c9f7190b327881f",
+  "WQ_lr0.1_s4.npz": "7d6d534bf930127e7a313c3e58a5e0ee4e4bc6a1135c7eef110075dfbbb66d5a",
+  "WQ_lr0.1_s5.npz": "3a7c93864a28569e6b5e6ce1f5f0e63ef76f6b7cc8bd5936d5d2611d3597aebe",
+  "WQ_lr0.3_s1.npz": "209794d42ddc7a8ef3f8dc54e651a4308f9084502f0df430698bc97637886fdd",
+  "WQ_lr0.3_s2.npz": "c860d5fff9727b4a670c4a77f2489b2440e864a38da0d75941f2de5bf289d21d",
+  "WQ_lr0.3_s3.npz": "246376394e9511231e7708d297fe2a0a2517952226539ccde695e01a53a088c6",
+  "WQ_lr0.3_s4.npz": "fdd6dedf61c9a38b66496a51a58577442b00ac2de9bf3fb690c1be108886edb0",
+  "WQ_lr0.3_s5.npz": "0a9298aa81f9945616457868313a06f8c4d9f63c55a9fb771de45302084909b3",
+  "W_lr0.01_s1.npz": "dcbaa4b5efaa1a03508175b83dcc64118c250d64c4e8f3a06f8c2314506c3cd4",
+  "W_lr0.01_s2.npz": "7b18b35ca855b17910c1a8fc6237534e39a7314c83d0adf696ecb960b2de404e",
+  "W_lr0.01_s3.npz": "eb6816641b7273013659a847851954231ed6b1c7c2e1fb13059c0f0a2d2e69c6",
+  "W_lr0.01_s4.npz": "16d78eb84fb75f9e0503f26c52af6a80208b2283d95f0679afda5a1a5bcadddd",
+  "W_lr0.01_s5.npz": "80d84283796c71724a60b2b357881cc2c24a9d5d47cbcfd874e9c4444bb0d625",
+  "W_lr0.03_s1.npz": "935330e49bc7308dda947458cb8a570313982303a648c0c457b79842df1d5382",
+  "W_lr0.03_s2.npz": "49d6783dcd9ecb867f3df4610cc64cf902a5a21df9166bde5d69d06d288a6700",
+  "W_lr0.03_s3.npz": "4da2dc0eecc325171e1a2e7279f875424ce3c6c160f87abedd55b5674ee7eb5c",
+  "W_lr0.03_s4.npz": "d75cf4ebac076e9d2b924e04e6097aa107f6029848d94fa6dfb095008fb974a9",
+  "W_lr0.03_s5.npz": "5a1f51167c7c0f63058996f90523510d4be95bccecd80ff880effed91fa861d4",
+  "W_lr0.1_s1.npz": "2b9c302abd61af92b839e68bedef5e2f752d703ad9ba83dabe30a0d7ecb0207d",
+  "W_lr0.1_s2.npz": "d0436c419af7a494b4b13e6b57ac92f87f8e6b55403755e1c3613a22cea32768",
+  "W_lr0.1_s3.npz": "5dee008a72b9106aad2bec7817c6433704d1d5f0f077d096847b0518603bdf00",
+  "W_lr0.1_s4.npz": "0b442c3934a98ca5e053ce4e9843fa797999ba5b8afe2d145c1b1840145e9727",
+  "W_lr0.1_s5.npz": "732517dce32d6b08a61ef2bc73c60c878505578a4fc4ec3a5a91353e44fde7ec",
+  "W_lr0.3_s1.npz": "3025d33943de0b62c6d9c450246abd7a2ea7838dc7f0e56aa146ea81aff2045c",
+  "W_lr0.3_s2.npz": "7e4a6d8f02dfdeb56971c6ed83414904565435c00e4a7bdb64720a9ba6a1dc86",
+  "W_lr0.3_s3.npz": "44b0e610a80415486b9a5cf305f462f6a3d7e6ce254bfce800e24dde909e6363",
+  "W_lr0.3_s4.npz": "a53567729bece2026f6fc15dee8f8ca9c549a5aedc1467862dc93f313d311f5e",
+  "W_lr0.3_s5.npz": "f4f45d3aa3b7817d1e3733503e9ab5fd168ac60a96258004e16c623c374ba425"
+ },
+ "selection": {
+  "W": {
+   "fedavg": {
+    "lr": 0.3,
+    "round_by_seed": [
+     39,
+     51,
+     43,
+     51,
+     90
+    ]
+   },
+   "fedavg_matched": {
+    "lr": 0.1,
+    "round_by_seed": [
+     89,
+     91,
+     100,
+     85,
+     59
+    ]
+   },
+   "personalized": {
+    "lr": 0.1,
+    "fine_tuning_steps": 1,
+    "round_by_seed": [
+     50,
+     70,
+     60,
+     55,
+     60
+    ]
+   },
+   "local": {
+    "lr": 0.3,
+    "steps": 50
+   }
+  },
+  "W+H": {
+   "fedavg": {
+    "lr": 0.3,
+    "round_by_seed": [
+     58,
+     69,
+     67,
+     35,
+     100
+    ]
+   },
+   "fedavg_matched": {
+    "lr": 0.3,
+    "round_by_seed": [
+     97,
+     90,
+     67,
+     83,
+     98
+    ]
+   },
+   "personalized": {
+    "lr": 0.1,
+    "fine_tuning_steps": 1,
+    "round_by_seed": [
+     45,
+     80,
+     100,
+     60,
+     70
+    ]
+   },
+   "local": {
+    "lr": 0.1,
+    "steps": 20
+   }
+  },
+  "W+H+Q": {
+   "fedavg": {
+    "lr": 0.3,
+    "round_by_seed": [
+     99,
+     100,
+     73,
+     68,
+     87
+    ]
+   },
+   "fedavg_matched": {
+    "lr": 0.3,
+    "round_by_seed": [
+     79,
+     99,
+     59,
+     66,
+     58
+    ]
+   },
+   "personalized": {
+    "lr": 0.1,
+    "fine_tuning_steps": 1,
+    "round_by_seed": [
+     65,
+     60,
+     50,
+     70,
+     50
+    ]
+   },
+   "local": {
+    "lr": 0.1,
+    "steps": 20
+   }
+  },
+  "W+Q": {
+   "fedavg": {
+    "lr": 0.3,
+    "round_by_seed": [
+     97,
+     83,
+     78,
+     80,
+     82
+    ]
+   },
+   "fedavg_matched": {
+    "lr": 0.3,
+    "round_by_seed": [
+     98,
+     83,
+     62,
+     87,
+     82
+    ]
+   },
+   "personalized": {
+    "lr": 0.1,
+    "fine_tuning_steps": 1,
+    "round_by_seed": [
+     60,
+     65,
+     55,
+     60,
+     50
+    ]
+   },
+   "local": {
+    "lr": 0.3,
+    "steps": 50
+   }
+  }
+ },
+ "jobs_to_regenerate": {
+  "W": [
+   "W_lr0.1_s1",
+   "W_lr0.1_s2",
+   "W_lr0.1_s3",
+   "W_lr0.1_s4",
+   "W_lr0.1_s5",
+   "W_lr0.3_s1",
+   "W_lr0.3_s2",
+   "W_lr0.3_s3",
+   "W_lr0.3_s4",
+   "W_lr0.3_s5"
+  ],
+  "W+H": [
+   "WH_lr0.1_s1",
+   "WH_lr0.1_s2",
+   "WH_lr0.1_s3",
+   "WH_lr0.1_s4",
+   "WH_lr0.1_s5",
+   "WH_lr0.3_s1",
+   "WH_lr0.3_s2",
+   "WH_lr0.3_s3",
+   "WH_lr0.3_s4",
+   "WH_lr0.3_s5"
+  ],
+  "W+H+Q": [
+   "WHQ_lr0.1_s1",
+   "WHQ_lr0.1_s2",
+   "WHQ_lr0.1_s3",
+   "WHQ_lr0.1_s4",
+   "WHQ_lr0.1_s5",
+   "WHQ_lr0.3_s1",
+   "WHQ_lr0.3_s2",
+   "WHQ_lr0.3_s3",
+   "WHQ_lr0.3_s4",
+   "WHQ_lr0.3_s5"
+  ],
+  "W+Q": [
+   "WQ_lr0.1_s1",
+   "WQ_lr0.1_s2",
+   "WQ_lr0.1_s3",
+   "WQ_lr0.1_s4",
+   "WQ_lr0.1_s5",
+   "WQ_lr0.3_s1",
+   "WQ_lr0.3_s2",
+   "WQ_lr0.3_s3",
+   "WQ_lr0.3_s4",
+   "WQ_lr0.3_s5"
+  ]
+ },
+ "cuts_by_seed": {
+  "all": {
+   "fedavg | W": [
+    0.09714081325537138,
+    0.10258969849080925,
+    0.08119096611633728,
+    0.08657022084158297,
+    0.1476758015726244
+   ],
+   "personalized, shared model where no earlier label | W": [
+    0.09363935280197666,
+    0.09545549472728472,
+    0.09258404508293745,
+    0.09552301217789606,
+    0.08023452632158079
+   ],
+   "fedavg | W+H": [
+    0.07292369985133566,
+    0.1336009303464397,
+    0.13654003428953887,
+    0.09379399677138435,
+    0.11687170435229693
+   ],
+   "personalized, shared model where no earlier label | W+H": [
+    0.09209615530273463,
+    0.09351877475674296,
+    0.07729652831564994,
+    0.09212529759392234,
+    0.09731870469323521
+   ],
+   "fedavg | W+H+Q": [
+    0.09223263331812678,
+    0.11080081294345469,
+    0.06526418400975532,
+    0.06626732885726799,
+    0.06427228790919666
+   ],
+   "personalized, shared model where no earlier label | W+H+Q": [
+    0.08616938707806,
+    0.0804346556131947,
+    0.08719705163946664,
+    0.0838031736781931,
+    0.0920425231220481
+   ],
+   "fedavg | W+Q": [
+    0.07463834391144876,
+    0.06914111863204596,
+    0.041242916302793656,
+    0.05521931467743795,
+    0.10863368955092943
+   ],
+   "personalized, shared model where no earlier label | W+Q": [
+    0.09824581436876588,
+    0.08604535114573962,
+    0.07261921276412346,
+    0.08094671517286887,
+    0.0947172954102314
+   ],
+   "PHQ-9 score at T (no training)": [
+    5.0
+   ],
+   "Logistic regression, pooled | W": [
+    0.12514965684396845
+   ],
+   "LightGBM, pooled | W": [
+    0.11403291620914245
+   ],
+   "Logistic regression, pooled | W+H": [
+    0.12626229719796964
+   ],
+   "LightGBM, pooled | W+H": [
+    0.1143861639995479
+   ],
+   "Logistic regression, pooled | W+Q": [
+    0.11376320763707325
+   ],
+   "LightGBM, pooled | W+Q": [
+    0.133153488740936
+   ],
+   "Logistic regression, pooled | W+H+Q": [
+    0.12590654283921476
+   ],
+   "LightGBM, pooled | W+H+Q": [
+    0.1317604273551845
+   ]
+  },
+  "matched": {
+   "fedavg | W": [
+    0.06436314630089539,
+    0.07764968245554157,
+    0.07053569731875653,
+    0.09018290688202904,
+    0.10516985683591072
+   ],
+   "personalized | W": [
+    0.08301320073068029,
+    0.09404673087213766,
+    0.09450965446573667,
+    0.09672590960903509,
+    0.09053912693343481
+   ],
+   "local | W": [
+    0.01049614198388237,
+    0.03936862580435457,
+    0.015285254766490028,
+    0.0743772786361311,
+    0.04954043825755397
+   ],
+   "fedavg | W+H": [
+    0.12395014239420889,
+    0.13189334239900813,
+    0.10335930043483749,
+    0.08371560139686897,
+    0.11034431576226406
+   ],
+   "personalized | W+H": [
+    0.11714083005768673,
+    0.058836829372991714,
+    0.06035209652699643,
+    0.06408646925373719,
+    0.09835057890469014
+   ],
+   "local | W+H": [
+    0.08460123192087834,
+    0.14170177881265664,
+    0.09855455632189669,
+    0.09856460002962289,
+    0.12361842972446584
+   ],
+   "fedavg | W+H+Q": [
+    0.10101619875015679,
+    0.07810037321175443,
+    0.11054941397656326,
+    0.103922765600366,
+    0.09659169631333323
+   ],
+   "personalized | W+H+Q": [
+    0.09428157282479271,
+    0.07455102067478357,
+    0.07814511980481109,
+    0.08138089363501434,
+    0.10913092400847987
+   ],
+   "local | W+H+Q": [
+    0.14520412699101376,
+    0.11000461245533194,
+    0.11184997098188065,
+    0.12513261403671355,
+    0.07307041867850107
+   ],
+   "fedavg | W+Q": [
+    0.05314366703879218,
+    0.06914111863204596,
+    0.11619482785758171,
+    0.1485577083306196,
+    0.1125417486918972
+   ],
+   "personalized | W+Q": [
+    0.07406494572153355,
+    0.08375399656277208,
+    0.07261921276412346,
+    0.07520676711091445,
+    0.09554683406794756
+   ],
+   "local | W+Q": [
+    0.05168224412071549,
+    0.01433147871288048,
+    0.0137430795128402,
+    0.012054289543306852,
+    0.011103111642722924
+   ],
+   "PHQ-9 score at T (no training)": [
+    5.0
+   ],
+   "Logistic regression, pooled | W": [
+    0.12554261540549252
+   ],
+   "LightGBM, pooled | W": [
+    0.1305123574478457
+   ],
+   "Logistic regression, pooled | W+H": [
+    0.12661385397772773
+   ],
+   "LightGBM, pooled | W+H": [
+    0.13207395625628804
+   ],
+   "Logistic regression, pooled | W+Q": [
+    0.14657175527917313
+   ],
+   "LightGBM, pooled | W+Q": [
+    0.12495813012737199
+   ],
+   "Logistic regression, pooled | W+H+Q": [
+    0.13022545153337015
+   ],
+   "LightGBM, pooled | W+H+Q": [
+    0.11023863749570854
+   ]
+  },
+  "cold": {
+   "fedavg | W": [
+    0.09948647327765367,
+    0.08910991719928163,
+    0.08119096611633728,
+    0.08657022084158297,
+    0.1476758015726244
+   ],
+   "fedavg | W+H": [
+    0.0754990583424843,
+    0.1352501723650062,
+    0.13654003428953887,
+    0.08217415621716184,
+    0.11736539186635012
+   ],
+   "fedavg | W+H+Q": [
+    0.10252022594312789,
+    0.1643617277803964,
+    0.06526418400975532,
+    0.039078071297515324,
+    0.08838773106071042
+   ],
+   "fedavg | W+Q": [
+    0.08172032901917828,
+    0.027639839799751632,
+    0.042428671181696125,
+    0.05521931467743795,
+    0.10863368955092943
+   ],
+   "PHQ-9 score at T (no training)": [
+    6.0
+   ],
+   "Logistic regression, pooled | W": [
+    0.130230789506095
+   ],
+   "LightGBM, pooled | W": [
+    0.11403291620914245
+   ],
+   "Logistic regression, pooled | W+H": [
+    0.13548239819190158
+   ],
+   "LightGBM, pooled | W+H": [
+    0.11453889879435017
+   ],
+   "Logistic regression, pooled | W+Q": [
+    0.11376320763707325
+   ],
+   "LightGBM, pooled | W+Q": [
+    0.1356175696869696
+   ],
+   "Logistic regression, pooled | W+H+Q": [
+    0.12590654283921476
+   ],
+   "LightGBM, pooled | W+H+Q": [
+    0.15453645213623965
+   ]
+  },
+  "history": {
+   "fedavg | W": [
+    0.09714081325537138,
+    0.058368744775517734,
+    0.07712804802851468,
+    0.08657022084158297,
+    0.1476758015726244
+   ],
+   "personalized, shared model where no earlier label | W": [
+    0.09363935280197666,
+    0.09545549472728472,
+    0.09258404508293745,
+    0.09460624777445904,
+    0.0805039361970707
+   ],
+   "fedavg | W+H": [
+    0.09194156239438764,
+    0.1336009303464397,
+    0.13890735715748395,
+    0.08425872049694354,
+    0.11687170435229693
+   ],
+   "personalized, shared model where no earlier label | W+H": [
+    0.10433265126184317,
+    0.09351877475674296,
+    0.07729652831564994,
+    0.0946437546556531,
+    0.09745994796635075
+   ],
+   "fedavg | W+H+Q": [
+    0.05165290874657537,
+    0.11080081294345469,
+    0.06526418400975532,
+    0.06626732885726799,
+    0.06427228790919666
+   ],
+   "personalized, shared model where no earlier label | W+H+Q": [
+    0.09009939063528737,
+    0.0812584011959426,
+    0.08719705163946664,
+    0.0912011695950813,
+    0.08872163935520624
+   ],
+   "fedavg | W+Q": [
+    0.06867922453470379,
+    0.05833504305876321,
+    0.041242916302793656,
+    0.05521931467743795,
+    0.10863368955092943
+   ],
+   "personalized, shared model where no earlier label | W+Q": [
+    0.09824581436876588,
+    0.08604535114573962,
+    0.08144470739589017,
+    0.08094671517286887,
+    0.10250234367298837
+   ],
+   "PHQ-9 score at T (no training)": [
+    5.0
+   ],
+   "Logistic regression, pooled | W": [
+    0.12768497228075879
+   ],
+   "LightGBM, pooled | W": [
+    0.14323912405899053
+   ],
+   "Logistic regression, pooled | W+H": [
+    0.10017390186101405
+   ],
+   "LightGBM, pooled | W+H": [
+    0.1220545276152952
+   ],
+   "Logistic regression, pooled | W+Q": [
+    0.14415168623452457
+   ],
+   "LightGBM, pooled | W+Q": [
+    0.09221210017872492
+   ],
+   "Logistic regression, pooled | W+H+Q": [
+    0.1296325425891468
+   ],
+   "LightGBM, pooled | W+H+Q": [
+    0.08360226204904
+   ]
+  }
+ },
+ "benchmark_settings": {
+  "Logistic regression, pooled | W": {
+   "C": 0.001
+  },
+  "LightGBM, pooled | W": {
+   "n_estimators": 50,
+   "num_leaves": 4
+  },
+  "Logistic regression, pooled | W+H": {
+   "C": 0.001
+  },
+  "LightGBM, pooled | W+H": {
+   "n_estimators": 50,
+   "num_leaves": 4
+  },
+  "Logistic regression, pooled | W+Q": {
+   "C": 0.01
+  },
+  "LightGBM, pooled | W+Q": {
+   "n_estimators": 50,
+   "num_leaves": 4
+  },
+  "Logistic regression, pooled | W+H+Q": {
+   "C": 0.01
+  },
+  "LightGBM, pooled | W+H+Q": {
+   "n_estimators": 50,
+   "num_leaves": 4
+  }
+ },
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "bootstrap": {
+  "resamples": 2000,
+  "seed": 20261215,
+  "unit": "participant"
+ },
+ "fixed_share_flagged": 0.1,
+ "architecture": {
+  "hidden": [
+   128,
+   128,
+   128,
+   128
+  ],
+  "dropout": 0.1,
+  "rounds": 100,
+  "local_steps": 2,
+  "fine_tuning_steps_grid": [
+   1,
+   2,
+   5,
+   10
+  ],
+  "local_only_steps_grid": [
+   5,
+   20,
+   50
+  ],
+  "learning_rate_grid": [
+   0.01,
+   0.03,
+   0.1,
+   0.3
+  ]
+ }
+}

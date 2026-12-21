@@ -1,0 +1,139 @@
+{
+ "written_before_fitting": true,
+ "synthetic": false,
+ "data": "research_datasets/psyche_fl/autogluon_primary/data.npz",
+ "data_sha256": "4982885ae68bb8fe10c6e99854328859625c0bd71243acbcc017029bbb0f4e1d",
+ "outcomes": {
+  "elevated": "PHQ-9 >= 10 at T+3, all assessments",
+  "newly": "PHQ-9 >= 10 at T+3 among assessments with PHQ-9 < 10 at T"
+ },
+ "fitted_on": "fitting participants",
+ "settings_chosen_on": "internal holdout, AUROC",
+ "scored_on": "validation participants (development cohort, reused)",
+ "reference_participants": "not used",
+ "test_participants": "not in the data file",
+ "logistic_regression": {
+  "penalty": "L2",
+  "solver": "lbfgs",
+  "max_iter": 5000,
+  "C_grid": [
+   0.0001,
+   0.00031622776601683794,
+   0.001,
+   0.0031622776601683794,
+   0.01,
+   0.03162277660168379,
+   0.1,
+   0.31622776601683794,
+   1.0,
+   3.1622776601683795,
+   10.0,
+   31.622776601683793,
+   100.0
+  ],
+  "edge_rule": "extend by half a decade while the choice is at an edge (at most 6 times)",
+  "preprocessing": "mean and SD of the fitting rows of the outcome's cohort; missing value -> mean"
+ },
+ "lightgbm": {
+  "grid_num_leaves_min_child_samples": [
+   [
+    4,
+    20
+   ],
+   [
+    4,
+    50
+   ],
+   [
+    8,
+    20
+   ],
+   [
+    8,
+    50
+   ],
+   [
+    16,
+    20
+   ],
+   [
+    16,
+    50
+   ]
+  ],
+  "trees_max": 1000,
+  "trees_checked_every": 25,
+  "fixed": {
+   "learning_rate": 0.03,
+   "subsample": 0.8,
+   "subsample_freq": 1,
+   "colsample_bytree": 0.8,
+   "reg_lambda": 1.0,
+   "n_jobs": 1,
+   "verbose": -1
+  },
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "selection": "for each setting the best number of trees per seed on the holdout, mean over seeds, highest mean"
+ },
+ "raw_score": "PHQ-9 total score at T (column 0 of the Q block), no fitting; missing scores at T: none",
+ "bootstrap": {
+  "draws": 2000,
+  "unit": "whole validation participants",
+  "seed": 20261202,
+  "same_draws_for_all_rows_of_an_outcome": true
+ },
+ "equivalence_margin_auroc": 0.02,
+ "counts": {
+  "elevated": {
+   "fitting": {
+    "participants": 1637,
+    "assessments": 3631,
+    "positive": 1102
+   },
+   "internal_holdout": {
+    "participants": 410,
+    "assessments": 920,
+    "positive": 280
+   },
+   "reference": {
+    "participants": 228,
+    "assessments": 494,
+    "positive": 158
+   },
+   "validation": {
+    "participants": 487,
+    "assessments": 1073,
+    "positive": 334
+   }
+  },
+  "newly": {
+   "fitting": {
+    "participants": 1243,
+    "assessments": 2506,
+    "positive": 306
+   },
+   "internal_holdout": {
+    "participants": 318,
+    "assessments": 627,
+    "positive": 88
+   },
+   "reference": {
+    "participants": 167,
+    "assessments": 334,
+    "positive": 44
+   },
+   "validation": {
+    "participants": 361,
+    "assessments": 729,
+    "positive": 94
+   }
+  }
+ },
+ "command": "cd scripts/psyche_fl && python ea_baselines.py"
+}

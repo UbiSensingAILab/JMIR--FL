@@ -1,0 +1,331 @@
+{
+ "written_before_training": true,
+ "seed": 20261217,
+ "source": "public NetHealth files, downloaded 2026-12-17 from sites.nd.edu/nethealth",
+ "enrolled_participants": 698,
+ "activity_days_all": 357827,
+ "activity_days_with_wear_80_or_more": 276293,
+ "flow_by_wave_pair": {
+  "wave 2 to wave 4": {
+   "CES-D at T": 615,
+   "CES-D at T and at the next CES-D wave": 370,
+   "of these, survey date of T missing in the file (earliest date of the wave used)": 118,
+   "earliest and latest recorded survey date of T": [
+    "2016-01-31",
+    "2016-02-23"
+   ],
+   "and 14 or more good wear days in the 90 days before T": 250
+  },
+  "wave 4 to wave 6": {
+   "CES-D at T": 377,
+   "CES-D at T and at the next CES-D wave": 264,
+   "of these, survey date of T missing in the file (earliest date of the wave used)": 0,
+   "earliest and latest recorded survey date of T": [
+    "2016-11-01",
+    "2016-11-15"
+   ],
+   "and 14 or more good wear days in the 90 days before T": 241
+  },
+  "wave 6 to wave 8": {
+   "CES-D at T": 311,
+   "CES-D at T and at the next CES-D wave": 161,
+   "of these, survey date of T missing in the file (earliest date of the wave used)": 0,
+   "earliest and latest recorded survey date of T": [
+    "2017-11-09",
+    "2017-12-05"
+   ],
+   "and 14 or more good wear days in the 90 days before T": 138
+  }
+ },
+ "rows_before_split": 629,
+ "participants_before_split": 335,
+ "test_participants_in_data_file": 0,
+ "final_participants_removed": 58,
+ "final_assessments_removed": 111,
+ "rows_in_data_file": 518,
+ "participants_in_data_file": 277,
+ "partitions": {
+  "fitting": {
+   "participants": 150,
+   "assessments": 277,
+   "positive": 75,
+   "prevalence": 0.2708
+  },
+  "internal_holdout": {
+   "participants": 51,
+   "assessments": 91,
+   "positive": 29,
+   "prevalence": 0.3187
+  },
+  "reference": {
+   "participants": 17,
+   "assessments": 33,
+   "positive": "not read",
+   "prevalence": "not read"
+  },
+  "validation": {
+   "participants": 59,
+   "assessments": 117,
+   "positive": 33,
+   "prevalence": 0.2821
+  }
+ },
+ "overlap_counts_participants": {
+  "fitting & internal_holdout": 0,
+  "fitting & reference": 0,
+  "fitting & validation": 0,
+  "internal_holdout & reference": 0,
+  "internal_holdout & validation": 0,
+  "reference & validation": 0
+ },
+ "assessments_per_participant": {
+  "1": 108,
+  "2": 97,
+  "3": 72
+ },
+ "rows_by_T_wave (not final, not reference)": {
+  "2": {
+   "assessments": 190,
+   "positive": 59
+  },
+  "4": {
+   "assessments": 189,
+   "positive": 53
+  },
+  "6": {
+   "assessments": 106,
+   "positive": 25
+  }
+ },
+ "days_from_T_to_outcome": {
+  "median": 372.0,
+  "min": 256,
+  "max": 539
+ },
+ "n_inputs": {
+  "W": 51,
+  "C": 29,
+  "Q": 4
+ },
+ "unmapped_answer_texts_set_to_missing": {},
+ "client_assignment_redraws_by_seed": {
+  "1": 1,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "clients_by_seed": {
+  "1": [
+   {
+    "client": 1,
+    "fitting_participants": 30,
+    "fitting_assessments": 47,
+    "fitting_events": 13,
+    "holdout_assessments": 20,
+    "holdout_events": 7
+   },
+   {
+    "client": 2,
+    "fitting_participants": 32,
+    "fitting_assessments": 62,
+    "fitting_events": 22,
+    "holdout_assessments": 14,
+    "holdout_events": 5
+   },
+   {
+    "client": 3,
+    "fitting_participants": 32,
+    "fitting_assessments": 58,
+    "fitting_events": 13,
+    "holdout_assessments": 11,
+    "holdout_events": 2
+   },
+   {
+    "client": 4,
+    "fitting_participants": 26,
+    "fitting_assessments": 50,
+    "fitting_events": 3,
+    "holdout_assessments": 27,
+    "holdout_events": 10
+   },
+   {
+    "client": 5,
+    "fitting_participants": 30,
+    "fitting_assessments": 60,
+    "fitting_events": 24,
+    "holdout_assessments": 19,
+    "holdout_events": 5
+   }
+  ],
+  "2": [
+   {
+    "client": 1,
+    "fitting_participants": 34,
+    "fitting_assessments": 71,
+    "fitting_events": 27,
+    "holdout_assessments": 13,
+    "holdout_events": 7
+   },
+   {
+    "client": 2,
+    "fitting_participants": 29,
+    "fitting_assessments": 46,
+    "fitting_events": 9,
+    "holdout_assessments": 21,
+    "holdout_events": 1
+   },
+   {
+    "client": 3,
+    "fitting_participants": 29,
+    "fitting_assessments": 54,
+    "fitting_events": 14,
+    "holdout_assessments": 17,
+    "holdout_events": 9
+   },
+   {
+    "client": 4,
+    "fitting_participants": 31,
+    "fitting_assessments": 57,
+    "fitting_events": 14,
+    "holdout_assessments": 17,
+    "holdout_events": 6
+   },
+   {
+    "client": 5,
+    "fitting_participants": 27,
+    "fitting_assessments": 49,
+    "fitting_events": 11,
+    "holdout_assessments": 23,
+    "holdout_events": 6
+   }
+  ],
+  "3": [
+   {
+    "client": 1,
+    "fitting_participants": 29,
+    "fitting_assessments": 51,
+    "fitting_events": 19,
+    "holdout_assessments": 21,
+    "holdout_events": 7
+   },
+   {
+    "client": 2,
+    "fitting_participants": 30,
+    "fitting_assessments": 55,
+    "fitting_events": 8,
+    "holdout_assessments": 13,
+    "holdout_events": 4
+   },
+   {
+    "client": 3,
+    "fitting_participants": 27,
+    "fitting_assessments": 52,
+    "fitting_events": 14,
+    "holdout_assessments": 26,
+    "holdout_events": 6
+   },
+   {
+    "client": 4,
+    "fitting_participants": 30,
+    "fitting_assessments": 58,
+    "fitting_events": 14,
+    "holdout_assessments": 19,
+    "holdout_events": 7
+   },
+   {
+    "client": 5,
+    "fitting_participants": 34,
+    "fitting_assessments": 61,
+    "fitting_events": 20,
+    "holdout_assessments": 12,
+    "holdout_events": 5
+   }
+  ],
+  "4": [
+   {
+    "client": 1,
+    "fitting_participants": 27,
+    "fitting_assessments": 46,
+    "fitting_events": 15,
+    "holdout_assessments": 25,
+    "holdout_events": 8
+   },
+   {
+    "client": 2,
+    "fitting_participants": 29,
+    "fitting_assessments": 55,
+    "fitting_events": 15,
+    "holdout_assessments": 19,
+    "holdout_events": 7
+   },
+   {
+    "client": 3,
+    "fitting_participants": 32,
+    "fitting_assessments": 58,
+    "fitting_events": 16,
+    "holdout_assessments": 14,
+    "holdout_events": 3
+   },
+   {
+    "client": 4,
+    "fitting_participants": 31,
+    "fitting_assessments": 59,
+    "fitting_events": 12,
+    "holdout_assessments": 16,
+    "holdout_events": 4
+   },
+   {
+    "client": 5,
+    "fitting_participants": 31,
+    "fitting_assessments": 59,
+    "fitting_events": 17,
+    "holdout_assessments": 17,
+    "holdout_events": 7
+   }
+  ],
+  "5": [
+   {
+    "client": 1,
+    "fitting_participants": 32,
+    "fitting_assessments": 62,
+    "fitting_events": 18,
+    "holdout_assessments": 16,
+    "holdout_events": 4
+   },
+   {
+    "client": 2,
+    "fitting_participants": 25,
+    "fitting_assessments": 51,
+    "fitting_events": 16,
+    "holdout_assessments": 23,
+    "holdout_events": 5
+   },
+   {
+    "client": 3,
+    "fitting_participants": 29,
+    "fitting_assessments": 51,
+    "fitting_events": 15,
+    "holdout_assessments": 20,
+    "holdout_events": 9
+   },
+   {
+    "client": 4,
+    "fitting_participants": 34,
+    "fitting_assessments": 59,
+    "fitting_events": 16,
+    "holdout_assessments": 11,
+    "holdout_events": 5
+   },
+   {
+    "client": 5,
+    "fitting_participants": 30,
+    "fitting_assessments": 54,
+    "fitting_events": 10,
+    "holdout_assessments": 21,
+    "holdout_events": 6
+   }
+  ]
+ },
+ "sha256_data_file": "a8ca7e23d1d7ffe630cac6ad05df16bca255cfefe2c0671c6541140031bed827"
+}

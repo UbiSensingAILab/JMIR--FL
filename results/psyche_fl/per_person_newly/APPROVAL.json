@@ -1,0 +1,10 @@
+{
+ "approved_scopes": [
+  "full"
+ ],
+ "protocol_sha256": "5c94ebf32cdabec441be8dfc456a76e544b64ed2d7b36e9101c031ae95eaba86",
+ "date": "2026-12-15",
+ "approved_by": "first author only",
+ "covers": "80-job grid (4 input sets x 4 learning rates x 5 seeds, 100 rounds, 1243 clients) and development evaluation in the validation participants",
+ "does_not_cover": "test participants (absent from the data file); final evaluation; manuscript edits"
+}

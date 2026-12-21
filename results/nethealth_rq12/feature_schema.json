@@ -1,0 +1,596 @@
+{
+ "W": [
+  {
+   "position": 0,
+   "name": "days with wear of 80% or more, days 1 to 30 before T",
+   "missing_share": 0.0,
+   "distinct_values": 34,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 1,
+   "name": "steps, mean, days 1 to 30 before T",
+   "missing_share": 0.0251,
+   "distinct_values": 504,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 2,
+   "name": "steps, SD, days 1 to 30 before T",
+   "missing_share": 0.0309,
+   "distinct_values": 502,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 3,
+   "name": "sedentary minutes, mean, days 1 to 30 before T",
+   "missing_share": 0.0232,
+   "distinct_values": 498,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 4,
+   "name": "lightly active minutes, mean, days 1 to 30 before T",
+   "missing_share": 0.0232,
+   "distinct_values": 499,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 5,
+   "name": "fairly active minutes, mean, days 1 to 30 before T",
+   "missing_share": 0.0232,
+   "distinct_values": 487,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 6,
+   "name": "very active minutes, mean, days 1 to 30 before T",
+   "missing_share": 0.0232,
+   "distinct_values": 495,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 7,
+   "name": "heart rate, mean, days 1 to 30 before T",
+   "missing_share": 0.0232,
+   "distinct_values": 506,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 8,
+   "name": "nights with a sleep record, days 1 to 30 before T",
+   "missing_share": 0.0,
+   "distinct_values": 31,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 9,
+   "name": "minutes asleep per night, mean, days 1 to 30 before T",
+   "missing_share": 0.027,
+   "distinct_values": 488,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 10,
+   "name": "minutes asleep per night, SD, days 1 to 30 before T",
+   "missing_share": 0.0367,
+   "distinct_values": 499,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 11,
+   "name": "time in bed of the main sleep, mean, days 1 to 30 before T",
+   "missing_share": 0.027,
+   "distinct_values": 497,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 12,
+   "name": "sleep efficiency of the main sleep, mean, days 1 to 30 before T",
+   "missing_share": 0.027,
+   "distinct_values": 504,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 13,
+   "name": "minutes awake per night, mean, days 1 to 30 before T",
+   "missing_share": 0.027,
+   "distinct_values": 468,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 14,
+   "name": "bedtime of the main sleep, mean (hours after 18:00), days 1 to 30 before T",
+   "missing_share": 0.027,
+   "distinct_values": 504,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 15,
+   "name": "bedtime of the main sleep, SD, days 1 to 30 before T",
+   "missing_share": 0.0367,
+   "distinct_values": 499,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 16,
+   "name": "time out of bed of the main sleep, mean (hours after 00:00), days 1 to 30 before T",
+   "missing_share": 0.027,
+   "distinct_values": 502,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 17,
+   "name": "days with wear of 80% or more, days 31 to 60 before T",
+   "missing_share": 0.0,
+   "distinct_values": 34,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 18,
+   "name": "steps, mean, days 31 to 60 before T",
+   "missing_share": 0.0193,
+   "distinct_values": 508,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 19,
+   "name": "steps, SD, days 31 to 60 before T",
+   "missing_share": 0.0232,
+   "distinct_values": 506,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 20,
+   "name": "sedentary minutes, mean, days 31 to 60 before T",
+   "missing_share": 0.0193,
+   "distinct_values": 501,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 21,
+   "name": "lightly active minutes, mean, days 31 to 60 before T",
+   "missing_share": 0.0193,
+   "distinct_values": 497,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 22,
+   "name": "fairly active minutes, mean, days 31 to 60 before T",
+   "missing_share": 0.0193,
+   "distinct_values": 487,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 23,
+   "name": "very active minutes, mean, days 31 to 60 before T",
+   "missing_share": 0.0193,
+   "distinct_values": 482,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 24,
+   "name": "heart rate, mean, days 31 to 60 before T",
+   "missing_share": 0.0193,
+   "distinct_values": 508,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 25,
+   "name": "nights with a sleep record, days 31 to 60 before T",
+   "missing_share": 0.0,
+   "distinct_values": 31,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 26,
+   "name": "minutes asleep per night, mean, days 31 to 60 before T",
+   "missing_share": 0.0251,
+   "distinct_values": 498,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 27,
+   "name": "minutes asleep per night, SD, days 31 to 60 before T",
+   "missing_share": 0.029,
+   "distinct_values": 503,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 28,
+   "name": "time in bed of the main sleep, mean, days 31 to 60 before T",
+   "missing_share": 0.0251,
+   "distinct_values": 497,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 29,
+   "name": "sleep efficiency of the main sleep, mean, days 31 to 60 before T",
+   "missing_share": 0.0251,
+   "distinct_values": 505,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 30,
+   "name": "minutes awake per night, mean, days 31 to 60 before T",
+   "missing_share": 0.0251,
+   "distinct_values": 477,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 31,
+   "name": "bedtime of the main sleep, mean (hours after 18:00), days 31 to 60 before T",
+   "missing_share": 0.0251,
+   "distinct_values": 504,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 32,
+   "name": "bedtime of the main sleep, SD, days 31 to 60 before T",
+   "missing_share": 0.029,
+   "distinct_values": 503,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 33,
+   "name": "time out of bed of the main sleep, mean (hours after 00:00), days 31 to 60 before T",
+   "missing_share": 0.0251,
+   "distinct_values": 505,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 34,
+   "name": "days with wear of 80% or more, days 61 to 90 before T",
+   "missing_share": 0.0,
+   "distinct_values": 31,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 35,
+   "name": "steps, mean, days 61 to 90 before T",
+   "missing_share": 0.0251,
+   "distinct_values": 505,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 36,
+   "name": "steps, SD, days 61 to 90 before T",
+   "missing_share": 0.0309,
+   "distinct_values": 502,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 37,
+   "name": "sedentary minutes, mean, days 61 to 90 before T",
+   "missing_share": 0.0251,
+   "distinct_values": 503,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 38,
+   "name": "lightly active minutes, mean, days 61 to 90 before T",
+   "missing_share": 0.0251,
+   "distinct_values": 494,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 39,
+   "name": "fairly active minutes, mean, days 61 to 90 before T",
+   "missing_share": 0.0251,
+   "distinct_values": 483,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 40,
+   "name": "very active minutes, mean, days 61 to 90 before T",
+   "missing_share": 0.0251,
+   "distinct_values": 491,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 41,
+   "name": "heart rate, mean, days 61 to 90 before T",
+   "missing_share": 0.0251,
+   "distinct_values": 505,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 42,
+   "name": "nights with a sleep record, days 61 to 90 before T",
+   "missing_share": 0.0,
+   "distinct_values": 30,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 43,
+   "name": "minutes asleep per night, mean, days 61 to 90 before T",
+   "missing_share": 0.0251,
+   "distinct_values": 498,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 44,
+   "name": "minutes asleep per night, SD, days 61 to 90 before T",
+   "missing_share": 0.0309,
+   "distinct_values": 502,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 45,
+   "name": "time in bed of the main sleep, mean, days 61 to 90 before T",
+   "missing_share": 0.0251,
+   "distinct_values": 503,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 46,
+   "name": "sleep efficiency of the main sleep, mean, days 61 to 90 before T",
+   "missing_share": 0.0251,
+   "distinct_values": 505,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 47,
+   "name": "minutes awake per night, mean, days 61 to 90 before T",
+   "missing_share": 0.0251,
+   "distinct_values": 485,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 48,
+   "name": "bedtime of the main sleep, mean (hours after 18:00), days 61 to 90 before T",
+   "missing_share": 0.0251,
+   "distinct_values": 505,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 49,
+   "name": "bedtime of the main sleep, SD, days 61 to 90 before T",
+   "missing_share": 0.0309,
+   "distinct_values": 502,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 50,
+   "name": "time out of bed of the main sleep, mean (hours after 00:00), days 61 to 90 before T",
+   "missing_share": 0.0251,
+   "distinct_values": 501,
+   "client_fitting_sets_all_missing": 0
+  }
+ ],
+ "C": [
+  {
+   "position": 0,
+   "name": "female",
+   "missing_share": 0.0,
+   "distinct_values": 2,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 1,
+   "name": "parental income (1 to 8)",
+   "missing_share": 0.0444,
+   "distinct_values": 8,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 2,
+   "name": "mother's education (1 to 5)",
+   "missing_share": 0.0,
+   "distinct_values": 5,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 3,
+   "name": "father's education (1 to 5)",
+   "missing_share": 0.0019,
+   "distinct_values": 5,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 4,
+   "name": "parents living together",
+   "missing_share": 0.0019,
+   "distinct_values": 2,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 5,
+   "name": "number of siblings",
+   "missing_share": 0.0039,
+   "distinct_values": 8,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 6,
+   "name": "race: White",
+   "missing_share": 0.0,
+   "distinct_values": 2,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 7,
+   "name": "race: Latino/a",
+   "missing_share": 0.0,
+   "distinct_values": 2,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 8,
+   "name": "race: Asian-American",
+   "missing_share": 0.0,
+   "distinct_values": 2,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 9,
+   "name": "race: African-American",
+   "missing_share": 0.0,
+   "distinct_values": 2,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 10,
+   "name": "race: Foreign Student",
+   "missing_share": 0.0,
+   "distinct_values": 2,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 11,
+   "name": "English is first language",
+   "missing_share": 0.0,
+   "distinct_values": 2,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 12,
+   "name": "US citizen",
+   "missing_share": 0.0,
+   "distinct_values": 2,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 13,
+   "name": "tobacco, frequency (0 to 4) at T",
+   "missing_share": 0.0,
+   "distinct_values": 5,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 14,
+   "name": "beer, frequency (0 to 4) at T",
+   "missing_share": 0.0,
+   "distinct_values": 5,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 15,
+   "name": "wine or liquor, frequency (0 to 4) at T",
+   "missing_share": 0.0,
+   "distinct_values": 5,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 16,
+   "name": "recreational drugs, frequency (0 to 4) at T",
+   "missing_share": 0.0019,
+   "distinct_values": 5,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 17,
+   "name": "caffeine, frequency (0 to 4) at T",
+   "missing_share": 0.0,
+   "distinct_values": 5,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 18,
+   "name": "club or intramural sports, frequency (0 to 4) at T",
+   "missing_share": 0.0,
+   "distinct_values": 5,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 19,
+   "name": "exercise alone, frequency (0 to 4) at T",
+   "missing_share": 0.0,
+   "distinct_values": 5,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 20,
+   "name": "exercise with others, frequency (0 to 4) at T",
+   "missing_share": 0.0,
+   "distinct_values": 5,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 21,
+   "name": "volunteering, frequency (0 to 4) at T",
+   "missing_share": 0.0,
+   "distinct_values": 5,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 22,
+   "name": "self-rated health (1 to 4) at T",
+   "missing_share": 0.0,
+   "distinct_values": 4,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 23,
+   "name": "weight at T",
+   "missing_share": 0.0193,
+   "distinct_values": 92,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 24,
+   "name": "dieting at T",
+   "missing_share": 0.0039,
+   "distinct_values": 2,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 25,
+   "name": "major life event since last survey, at T",
+   "missing_share": 0.0,
+   "distinct_values": 2,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 26,
+   "name": "student athlete at T",
+   "missing_share": 0.0,
+   "distinct_values": 2,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 27,
+   "name": "homework time per day (0 to 7) at T",
+   "missing_share": 0.0,
+   "distinct_values": 6,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 28,
+   "name": "television time per day (0 to 7) at T",
+   "missing_share": 0.0,
+   "distinct_values": 8,
+   "client_fitting_sets_all_missing": 0
+  }
+ ],
+ "Q": [
+  {
+   "position": 0,
+   "name": "CES-D total at T",
+   "missing_share": 0.0,
+   "distinct_values": 47,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 1,
+   "name": "CES-D of 16 or higher at T",
+   "missing_share": 0.0,
+   "distinct_values": 2,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 2,
+   "name": "previous CES-D total (0 if none)",
+   "missing_share": 0.0,
+   "distinct_values": 43,
+   "client_fitting_sets_all_missing": 0
+  },
+  {
+   "position": 3,
+   "name": "previous CES-D total exists",
+   "missing_share": 0.0,
+   "distinct_values": 2,
+   "client_fitting_sets_all_missing": 0
+  }
+ ]
+}

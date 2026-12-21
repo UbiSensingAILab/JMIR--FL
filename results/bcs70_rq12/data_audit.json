@@ -1,0 +1,235 @@
+{
+ "written_before_training": true,
+ "test_participants_in_data_file": 0,
+ "final_participants_removed": 773,
+ "participants_in_data_file": 3641,
+ "rows_equal_existing_development_file": true,
+ "partitions": {
+  "fitting": {
+   "participants": 1987,
+   "assessments": 1987,
+   "positive": 298,
+   "prevalence": 0.14997483643683945
+  },
+  "internal_holdout": {
+   "participants": 662,
+   "assessments": 662,
+   "positive": 99,
+   "prevalence": 0.14954682779456194
+  },
+  "reference": {
+   "participants": 219,
+   "assessments": 219,
+   "positive": "not read",
+   "prevalence": "not read"
+  },
+  "validation": {
+   "participants": 773,
+   "assessments": 773,
+   "positive": 116,
+   "prevalence": 0.1500646830530401
+  }
+ },
+ "overlap_counts_participants": {
+  "fitting & internal_holdout": 0,
+  "fitting & reference": 0,
+  "fitting & validation": 0,
+  "internal_holdout & reference": 0,
+  "internal_holdout & validation": 0,
+  "reference & validation": 0
+ },
+ "note_overlap": "one row per participant and one partition code per row, so overlap is impossible by construction",
+ "n_inputs": {
+  "W": 15,
+  "C": 28,
+  "Q": 1
+ },
+ "clients_by_seed": {
+  "1": [
+   {
+    "client": 1,
+    "fitting": 396,
+    "fitting_events": 60,
+    "holdout": 134,
+    "holdout_events": 20
+   },
+   {
+    "client": 2,
+    "fitting": 398,
+    "fitting_events": 68,
+    "holdout": 132,
+    "holdout_events": 22
+   },
+   {
+    "client": 3,
+    "fitting": 400,
+    "fitting_events": 59,
+    "holdout": 130,
+    "holdout_events": 19
+   },
+   {
+    "client": 4,
+    "fitting": 395,
+    "fitting_events": 53,
+    "holdout": 135,
+    "holdout_events": 22
+   },
+   {
+    "client": 5,
+    "fitting": 398,
+    "fitting_events": 58,
+    "holdout": 131,
+    "holdout_events": 16
+   }
+  ],
+  "2": [
+   {
+    "client": 1,
+    "fitting": 386,
+    "fitting_events": 70,
+    "holdout": 144,
+    "holdout_events": 20
+   },
+   {
+    "client": 2,
+    "fitting": 407,
+    "fitting_events": 61,
+    "holdout": 123,
+    "holdout_events": 19
+   },
+   {
+    "client": 3,
+    "fitting": 389,
+    "fitting_events": 56,
+    "holdout": 141,
+    "holdout_events": 22
+   },
+   {
+    "client": 4,
+    "fitting": 405,
+    "fitting_events": 58,
+    "holdout": 125,
+    "holdout_events": 24
+   },
+   {
+    "client": 5,
+    "fitting": 400,
+    "fitting_events": 53,
+    "holdout": 129,
+    "holdout_events": 14
+   }
+  ],
+  "3": [
+   {
+    "client": 1,
+    "fitting": 405,
+    "fitting_events": 61,
+    "holdout": 125,
+    "holdout_events": 16
+   },
+   {
+    "client": 2,
+    "fitting": 391,
+    "fitting_events": 61,
+    "holdout": 139,
+    "holdout_events": 21
+   },
+   {
+    "client": 3,
+    "fitting": 389,
+    "fitting_events": 58,
+    "holdout": 141,
+    "holdout_events": 20
+   },
+   {
+    "client": 4,
+    "fitting": 401,
+    "fitting_events": 54,
+    "holdout": 129,
+    "holdout_events": 21
+   },
+   {
+    "client": 5,
+    "fitting": 401,
+    "fitting_events": 64,
+    "holdout": 128,
+    "holdout_events": 21
+   }
+  ],
+  "4": [
+   {
+    "client": 1,
+    "fitting": 401,
+    "fitting_events": 51,
+    "holdout": 129,
+    "holdout_events": 24
+   },
+   {
+    "client": 2,
+    "fitting": 403,
+    "fitting_events": 65,
+    "holdout": 127,
+    "holdout_events": 15
+   },
+   {
+    "client": 3,
+    "fitting": 389,
+    "fitting_events": 61,
+    "holdout": 141,
+    "holdout_events": 19
+   },
+   {
+    "client": 4,
+    "fitting": 396,
+    "fitting_events": 49,
+    "holdout": 134,
+    "holdout_events": 14
+   },
+   {
+    "client": 5,
+    "fitting": 398,
+    "fitting_events": 72,
+    "holdout": 131,
+    "holdout_events": 27
+   }
+  ],
+  "5": [
+   {
+    "client": 1,
+    "fitting": 416,
+    "fitting_events": 56,
+    "holdout": 114,
+    "holdout_events": 21
+   },
+   {
+    "client": 2,
+    "fitting": 409,
+    "fitting_events": 71,
+    "holdout": 121,
+    "holdout_events": 18
+   },
+   {
+    "client": 3,
+    "fitting": 383,
+    "fitting_events": 47,
+    "holdout": 147,
+    "holdout_events": 21
+   },
+   {
+    "client": 4,
+    "fitting": 383,
+    "fitting_events": 58,
+    "holdout": 147,
+    "holdout_events": 20
+   },
+   {
+    "client": 5,
+    "fitting": 396,
+    "fitting_events": 66,
+    "holdout": 133,
+    "holdout_events": 19
+   }
+  ]
+ },
+ "sha256_data_file": "6740749baafdc49f657a7e5b46e76f87c0164eec10100b18eb2df262d4b87342"
+}

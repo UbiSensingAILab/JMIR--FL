@@ -1,0 +1,10 @@
+{
+ "written_before_final_scoring": true,
+ "rebuilt_non_final_rows_equal_data_file": true,
+ "final_participants": 58,
+ "final_assessments": 111,
+ "final_events": "not read here",
+ "rows": 629,
+ "training_rows_unchanged": true,
+ "sha256_data_file": "fb96f869c58229dac4c86d8d8f1f4ba64c7dd23b7a2955b30dd1a35f986e0a66"
+}

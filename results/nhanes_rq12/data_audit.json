@@ -1,0 +1,118 @@
+{
+ "written_before_training": true,
+ "seed": 20261217,
+ "participants_with_wearable_and_PHQ9": 8317,
+ "events": 751,
+ "final_participants_removed": 1455,
+ "participants_in_data_file": 6862,
+ "partitions": {
+  "fitting": {
+   "participants": 3743,
+   "positive": 338
+  },
+  "internal_holdout": {
+   "participants": 1248,
+   "positive": 113
+  },
+  "reference": {
+   "participants": 415,
+   "positive": "not read"
+  },
+  "validation": {
+   "participants": 1456,
+   "positive": 132
+  }
+ },
+ "n_inputs": {
+  "W": 8,
+  "C": 15,
+  "Q": 0
+ },
+ "inputs": {
+  "W": [
+   "sleep_min",
+   "sedentary_min",
+   "light_min",
+   "brisk_min",
+   "sleep_min_sd",
+   "sedentary_min_sd",
+   "light_min_sd",
+   "brisk_min_sd"
+  ],
+  "C": [
+   "age",
+   "female",
+   "race or ethnicity: Mexican American",
+   "race or ethnicity: other Hispanic",
+   "race or ethnicity: non-Hispanic White",
+   "race or ethnicity: non-Hispanic Black",
+   "race or ethnicity: non-Hispanic Asian",
+   "race or ethnicity: other or multiracial",
+   "education level (1 to 5)",
+   "married or living with partner",
+   "income to poverty ratio",
+   "household size",
+   "born in the United States",
+   "US citizen",
+   "served in the armed forces"
+  ]
+ },
+ "missing_share": {
+  "W": 0.0,
+  "C": {
+   "age": 0.0,
+   "female": 0.0,
+   "race or ethnicity: Mexican American": 0.0,
+   "race or ethnicity: other Hispanic": 0.0,
+   "race or ethnicity: non-Hispanic White": 0.0,
+   "race or ethnicity: non-Hispanic Black": 0.0,
+   "race or ethnicity: non-Hispanic Asian": 0.0,
+   "race or ethnicity: other or multiracial": 0.0,
+   "education level (1 to 5)": 0.0533,
+   "married or living with partner": 0.0536,
+   "income to poverty ratio": 0.0716,
+   "household size": 0.0,
+   "born in the United States": 0.0006,
+   "US citizen": 0.002,
+   "served in the armed forces": 0.0001
+  }
+ },
+ "clients_seed_1": [
+  {
+   "client": 1,
+   "fitting": 751,
+   "fitting_events": 74,
+   "holdout": 248,
+   "holdout_events": 21
+  },
+  {
+   "client": 2,
+   "fitting": 737,
+   "fitting_events": 63,
+   "holdout": 261,
+   "holdout_events": 28
+  },
+  {
+   "client": 3,
+   "fitting": 772,
+   "fitting_events": 69,
+   "holdout": 226,
+   "holdout_events": 19
+  },
+  {
+   "client": 4,
+   "fitting": 719,
+   "fitting_events": 76,
+   "holdout": 279,
+   "holdout_events": 22
+  },
+  {
+   "client": 5,
+   "fitting": 764,
+   "fitting_events": 56,
+   "holdout": 234,
+   "holdout_events": 23
+  }
+ ],
+ "sha256_data_file": "20306e13e6721edc2cc163b9a6e40460a7f5faf6c4f7fc2e317da8070463ee25"
+}

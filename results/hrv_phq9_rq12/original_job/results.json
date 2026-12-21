@@ -1,0 +1,589 @@
+{
+ "analysis": "HRV and PHQ-9 data set, original job of the PSYCHE-D analysis inside one 5-fold cross-validation, client batch size = min(32, rows); 49 participants, all used in earlier analyses",
+ "participants": 49,
+ "events": 18,
+ "every_job_changed_the_weights": true,
+ "failed_jobs": [],
+ "selection_by_fold": {
+  "1": {
+   "W": {
+    "lr": 0.01,
+    "at_edge_of_grid": true,
+    "holdout_auroc": 0.8720000000000001,
+    "logistic_C": 1.0
+   },
+   "C": {
+    "lr": 0.01,
+    "at_edge_of_grid": true,
+    "holdout_auroc": 0.7440000000000001,
+    "logistic_C": 1.0
+   },
+   "Q": {
+    "lr": 0.0001,
+    "at_edge_of_grid": true,
+    "holdout_auroc": 0.96,
+    "logistic_C": 1e-07
+   },
+   "W+C": {
+    "lr": 0.01,
+    "at_edge_of_grid": true,
+    "holdout_auroc": 0.976,
+    "logistic_C": 10.0
+   },
+   "W+Q": {
+    "lr": 0.01,
+    "at_edge_of_grid": true,
+    "holdout_auroc": 0.984,
+    "logistic_C": 0.31622776601683794
+   },
+   "C+Q": {
+    "lr": 0.003,
+    "at_edge_of_grid": false,
+    "holdout_auroc": 1.0,
+    "logistic_C": 1e-07
+   },
+   "W+C+Q": {
+    "lr": 0.003,
+    "at_edge_of_grid": false,
+    "holdout_auroc": 1.0,
+    "logistic_C": 0.03162277660168379
+   }
+  },
+  "2": {
+   "W": {
+    "lr": 0.0001,
+    "at_edge_of_grid": true,
+    "holdout_auroc": 0.608,
+    "logistic_C": 0.03162277660168379
+   },
+   "C": {
+    "lr": 0.01,
+    "at_edge_of_grid": true,
+    "holdout_auroc": 0.8160000000000001,
+    "logistic_C": 31.622776601683793
+   },
+   "Q": {
+    "lr": 0.0001,
+    "at_edge_of_grid": true,
+    "holdout_auroc": 0.8320000000000001,
+    "logistic_C": 1e-07
+   },
+   "W+C": {
+    "lr": 0.01,
+    "at_edge_of_grid": true,
+    "holdout_auroc": 0.68,
+    "logistic_C": 1e-07
+   },
+   "W+Q": {
+    "lr": 0.01,
+    "at_edge_of_grid": true,
+    "holdout_auroc": 0.768,
+    "logistic_C": 1e-07
+   },
+   "C+Q": {
+    "lr": 0.003,
+    "at_edge_of_grid": false,
+    "holdout_auroc": 0.8640000000000001,
+    "logistic_C": 3.1622776601683795
+   },
+   "W+C+Q": {
+    "lr": 0.01,
+    "at_edge_of_grid": true,
+    "holdout_auroc": 0.8480000000000001,
+    "logistic_C": 1e-07
+   }
+  },
+  "3": {
+   "W": {
+    "lr": 0.001,
+    "at_edge_of_grid": false,
+    "holdout_auroc": 0.8,
+    "logistic_C": 1.0
+   },
+   "C": {
+    "lr": 0.01,
+    "at_edge_of_grid": true,
+    "holdout_auroc": 0.744,
+    "logistic_C": 0.31622776601683794
+   },
+   "Q": {
+    "lr": 0.0001,
+    "at_edge_of_grid": true,
+    "holdout_auroc": 0.8800000000000001,
+    "logistic_C": 1e-07
+   },
+   "W+C": {
+    "lr": 0.01,
+    "at_edge_of_grid": true,
+    "holdout_auroc": 0.808,
+    "logistic_C": 3.1622776601683795
+   },
+   "W+Q": {
+    "lr": 0.01,
+    "at_edge_of_grid": true,
+    "holdout_auroc": 0.8880000000000001,
+    "logistic_C": 1e-07
+   },
+   "C+Q": {
+    "lr": 0.01,
+    "at_edge_of_grid": true,
+    "holdout_auroc": 0.784,
+    "logistic_C": 1e-07
+   },
+   "W+C+Q": {
+    "lr": 0.01,
+    "at_edge_of_grid": true,
+    "holdout_auroc": 0.8560000000000001,
+    "logistic_C": 1e-07
+   }
+  },
+  "4": {
+   "W": {
+    "lr": 0.01,
+    "at_edge_of_grid": true,
+    "holdout_auroc": 0.68,
+    "logistic_C": 0.01
+   },
+   "C": {
+    "lr": 0.01,
+    "at_edge_of_grid": true,
+    "holdout_auroc": 0.784,
+    "logistic_C": 3.1622776601683795
+   },
+   "Q": {
+    "lr": 0.0003,
+    "at_edge_of_grid": false,
+    "holdout_auroc": 0.952,
+    "logistic_C": 1e-07
+   },
+   "W+C": {
+    "lr": 0.01,
+    "at_edge_of_grid": true,
+    "holdout_auroc": 0.8400000000000001,
+    "logistic_C": 0.1
+   },
+   "W+Q": {
+    "lr": 0.01,
+    "at_edge_of_grid": true,
+    "holdout_auroc": 0.944,
+    "logistic_C": 1e-07
+   },
+   "C+Q": {
+    "lr": 0.0003,
+    "at_edge_of_grid": false,
+    "holdout_auroc": 0.9039999999999999,
+    "logistic_C": 1e-07
+   },
+   "W+C+Q": {
+    "lr": 0.01,
+    "at_edge_of_grid": true,
+    "holdout_auroc": 0.9359999999999999,
+    "logistic_C": 0.1
+   }
+  },
+  "5": {
+   "W": {
+    "lr": 0.0001,
+    "at_edge_of_grid": true,
+    "holdout_auroc": 0.768,
+    "logistic_C": 10.0
+   },
+   "C": {
+    "lr": 0.01,
+    "at_edge_of_grid": true,
+    "holdout_auroc": 0.664,
+    "logistic_C": 1e-07
+   },
+   "Q": {
+    "lr": 0.0001,
+    "at_edge_of_grid": true,
+    "holdout_auroc": 0.8320000000000001,
+    "logistic_C": 1.0
+   },
+   "W+C": {
+    "lr": 0.003,
+    "at_edge_of_grid": false,
+    "holdout_auroc": 0.768,
+    "logistic_C": 31.622776601683793
+   },
+   "W+Q": {
+    "lr": 0.0001,
+    "at_edge_of_grid": true,
+    "holdout_auroc": 0.8640000000000001,
+    "logistic_C": 10.0
+   },
+   "C+Q": {
+    "lr": 0.01,
+    "at_edge_of_grid": true,
+    "holdout_auroc": 0.8,
+    "logistic_C": 31.622776601683793
+   },
+   "W+C+Q": {
+    "lr": 0.003,
+    "at_edge_of_grid": false,
+    "holdout_auroc": 0.768,
+    "logistic_C": 1e-07
+   }
+  }
+ },
+ "performance": {
+  "W": {
+   "fedavg": {
+    "auroc": {
+     "estimate": 0.46308243727598575,
+     "ci95": [
+      0.32815047155225724,
+      0.604218008255934
+     ]
+    },
+    "auprc": {
+     "estimate": 0.3780669059446871,
+     "ci95": [
+      0.2538694950787091,
+      0.5774201708874575
+     ]
+    }
+   },
+   "logistic": {
+    "auroc": {
+     "estimate": 0.496415770609319,
+     "ci95": [
+      0.33163265306122447,
+      0.6783362794612795
+     ]
+    },
+    "auprc": {
+     "estimate": 0.3862865454079286,
+     "ci95": [
+      0.2480773964317183,
+      0.6284089448077055
+     ]
+    }
+   }
+  },
+  "C": {
+   "fedavg": {
+    "auroc": {
+     "estimate": 0.6089605734767025,
+     "ci95": [
+      0.445133871483376,
+      0.7580595271601462
+     ]
+    },
+    "auprc": {
+     "estimate": 0.5604744314980008,
+     "ci95": [
+      0.3724794527294682,
+      0.7394045693692065
+     ]
+    }
+   },
+   "logistic": {
+    "auroc": {
+     "estimate": 0.5304659498207885,
+     "ci95": [
+      0.34657998251748257,
+      0.7122696578631451
+     ]
+    },
+    "auprc": {
+     "estimate": 0.4922758370975689,
+     "ci95": [
+      0.30199620846746167,
+      0.7075872670499648
+     ]
+    }
+   }
+  },
+  "Q": {
+   "fedavg": {
+    "auroc": {
+     "estimate": 0.7896057347670251,
+     "ci95": [
+      0.6698529411764705,
+      0.8964973147153596
+     ]
+    },
+    "auprc": {
+     "estimate": 0.7570047108682669,
+     "ci95": [
+      0.5967843591309525,
+      0.8808325576810392
+     ]
+    }
+   },
+   "logistic": {
+    "auroc": {
+     "estimate": 0.7992831541218638,
+     "ci95": [
+      0.6613990332975295,
+      0.9081632653061225
+     ]
+    },
+    "auprc": {
+     "estimate": 0.7033700948815083,
+     "ci95": [
+      0.49763007843283014,
+      0.8725436183868849
+     ]
+    }
+   }
+  },
+  "W+C": {
+   "fedavg": {
+    "auroc": {
+     "estimate": 0.5650537634408602,
+     "ci95": [
+      0.4176666666666667,
+      0.7156778961584633
+     ]
+    },
+    "auprc": {
+     "estimate": 0.46118169018600924,
+     "ci95": [
+      0.31046845677179097,
+      0.6801525890054404
+     ]
+    }
+   },
+   "logistic": {
+    "auroc": {
+     "estimate": 0.6523297491039427,
+     "ci95": [
+      0.49833189655172416,
+      0.8000490196078429
+     ]
+    },
+    "auprc": {
+     "estimate": 0.5357614726240691,
+     "ci95": [
+      0.3385733794035858,
+      0.7458781067008431
+     ]
+    }
+   }
+  },
+  "W+Q": {
+   "fedavg": {
+    "auroc": {
+     "estimate": 0.7279569892473119,
+     "ci95": [
+      0.5731843102073364,
+      0.870909714061888
+     ]
+    },
+    "auprc": {
+     "estimate": 0.718728935100638,
+     "ci95": [
+      0.5380577372453199,
+      0.8660013884230611
+     ]
+    }
+   },
+   "logistic": {
+    "auroc": {
+     "estimate": 0.7293906810035843,
+     "ci95": [
+      0.5723534482758621,
+      0.866685606060606
+     ]
+    },
+    "auprc": {
+     "estimate": 0.6554457131587296,
+     "ci95": [
+      0.4500528960252798,
+      0.8405554767367935
+     ]
+    }
+   }
+  },
+  "C+Q": {
+   "fedavg": {
+    "auroc": {
+     "estimate": 0.8102150537634408,
+     "ci95": [
+      0.692048386160455,
+      0.9066460482042279
+     ]
+    },
+    "auprc": {
+     "estimate": 0.6994189418755098,
+     "ci95": [
+      0.5020210824437463,
+      0.869595883883837
+     ]
+    }
+   },
+   "logistic": {
+    "auroc": {
+     "estimate": 0.7652329749103942,
+     "ci95": [
+      0.6220059251256196,
+      0.8855407011289362
+     ]
+    },
+    "auprc": {
+     "estimate": 0.6847988022880506,
+     "ci95": [
+      0.4896616035859424,
+      0.8519538687163876
+     ]
+    }
+   }
+  },
+  "W+C+Q": {
+   "fedavg": {
+    "auroc": {
+     "estimate": 0.7358422939068101,
+     "ci95": [
+      0.5811915391156464,
+      0.8706857142857142
+     ]
+    },
+    "auprc": {
+     "estimate": 0.7036830435214472,
+     "ci95": [
+      0.5158053599336926,
+      0.8593480898598318
+     ]
+    }
+   },
+   "logistic": {
+    "auroc": {
+     "estimate": 0.6559139784946236,
+     "ci95": [
+      0.494454242845787,
+      0.8143396278966132
+     ]
+    },
+    "auprc": {
+     "estimate": 0.5095394349258175,
+     "ci95": [
+      0.32486444176998164,
+      0.7542754503249919
+     ]
+    }
+   }
+  }
+ },
+ "benchmark_phq9_middle": {
+  "auroc": {
+   "estimate": 0.8709677419354839,
+   "ci95": [
+    0.7374499396532808,
+    0.9676874816912411
+   ]
+  },
+  "auprc": {
+   "estimate": 0.8262569286974049,
+   "ci95": [
+    0.6591551385122814,
+    0.9444857923091945
+   ]
+  }
+ },
+ "wearable_added": {
+  "W+C minus C": {
+   "fedavg": {
+    "auroc": {
+     "estimate": -0.04390681003584229,
+     "ci95": [
+      -0.1949179833223612,
+      0.11003699466056452
+     ]
+    },
+    "auprc": {
+     "estimate": -0.09929274131199156,
+     "ci95": [
+      -0.21895402786407064,
+      0.043333480151144396
+     ]
+    }
+   },
+   "logistic": {
+    "auroc": {
+     "estimate": 0.12186379928315416,
+     "ci95": [
+      -0.06989233193277308,
+      0.31635954381752684
+     ]
+    },
+    "auprc": {
+     "estimate": 0.043485635526500255,
+     "ci95": [
+      -0.16419141228112183,
+      0.2455030243409423
+     ]
+    }
+   }
+  },
+  "W+Q minus Q": {
+   "fedavg": {
+    "auroc": {
+     "estimate": -0.06164874551971322,
+     "ci95": [
+      -0.21727803190241612,
+      0.08655236033807444
+     ]
+    },
+    "auprc": {
+     "estimate": -0.03827577576762897,
+     "ci95": [
+      -0.18683722982705675,
+      0.10004725718993243
+     ]
+    }
+   },
+   "logistic": {
+    "auroc": {
+     "estimate": -0.06989247311827951,
+     "ci95": [
+      -0.25004310344827585,
+      0.1019619319299627
+     ]
+    },
+    "auprc": {
+     "estimate": -0.047924381722778686,
+     "ci95": [
+      -0.21665743968129064,
+      0.11031878929907968
+     ]
+    }
+   }
+  },
+  "W+C+Q minus C+Q": {
+   "fedavg": {
+    "auroc": {
+     "estimate": -0.07437275985663072,
+     "ci95": [
+      -0.20757934609250395,
+      0.05860287081339712
+     ]
+    },
+    "auprc": {
+     "estimate": 0.004264101645937379,
+     "ci95": [
+      -0.11787945209585762,
+      0.11808470381494895
+     ]
+    }
+   },
+   "logistic": {
+    "auroc": {
+     "estimate": -0.10931899641577059,
+     "ci95": [
+      -0.2759989002932551,
+      0.049641544117647055
+     ]
+    },
+    "auprc": {
+     "estimate": -0.17525936736223302,
+     "ci95": [
+      -0.35479169651277753,
+      0.05546998860691409
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "approved_by": "first author",
+ "date": "2026-12-15",
+ "plan_sha256": "8afadc67643774bf87d3b09c4e57b3cb88016fc67fd8393a3de63fad3513ac50",
+ "lock_sha256": "d6b9394d5b79554f15f66a2ac71b6be1f2192b28567226a0040795ac2abd0b5c",
+ "covers": "one run of ppn_final.py --final on the historical test partition",
+ "does_not_cover": "any rerun, any change of settings, manuscript edits"
+}

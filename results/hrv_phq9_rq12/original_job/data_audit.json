@@ -1,0 +1,86 @@
+{
+ "participants": 49,
+ "events": 18,
+ "folds": {
+  "1": {
+   "test": 10,
+   "test_events": 3,
+   "fitting": 26,
+   "fitting_events": 9,
+   "holdout": 10,
+   "reference": 3,
+   "fitting_participants_per_group_seed_1": [
+    5,
+    5,
+    5,
+    6,
+    5
+   ],
+   "sha256": "511d80378938e9ceb98c82ec79f86d6d1233fbe8741b970625953afdcf3c18f7"
+  },
+  "2": {
+   "test": 10,
+   "test_events": 4,
+   "fitting": 26,
+   "fitting_events": 8,
+   "holdout": 10,
+   "reference": 3,
+   "fitting_participants_per_group_seed_1": [
+    6,
+    5,
+    5,
+    5,
+    5
+   ],
+   "sha256": "2c2bb53305e41fc2812c30ae9a1fb29be1303eb6df1d7ec5d70cc9298d2dacf9"
+  },
+  "3": {
+   "test": 10,
+   "test_events": 4,
+   "fitting": 26,
+   "fitting_events": 8,
+   "holdout": 10,
+   "reference": 3,
+   "fitting_participants_per_group_seed_1": [
+    6,
+    6,
+    6,
+    4,
+    4
+   ],
+   "sha256": "cfdbf7688923ed5b8d74581ae3a1a903daab9cc448c8d30236a88e79f630ee34"
+  },
+  "4": {
+   "test": 10,
+   "test_events": 4,
+   "fitting": 26,
+   "fitting_events": 8,
+   "holdout": 10,
+   "reference": 3,
+   "fitting_participants_per_group_seed_1": [
+    6,
+    6,
+    5,
+    4,
+    5
+   ],
+   "sha256": "73783e4f0ebbef86b5d1d26bf00f36430c8d6da7735bd6c78936687ba2fb14cd"
+  },
+  "5": {
+   "test": 9,
+   "test_events": 3,
+   "fitting": 27,
+   "fitting_events": 9,
+   "holdout": 10,
+   "reference": 3,
+   "fitting_participants_per_group_seed_1": [
+    6,
+    6,
+    6,
+    5,
+    4
+   ],
+   "sha256": "3e1f5a18c89dcabfd73a043c662c07b8823db298a7a6f834f07483debad21707"
+  }
+ }
+}

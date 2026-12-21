@@ -1,0 +1,295 @@
+{
+ "written_before_training": true,
+ "test_participants_of_the_main_study": 489,
+ "test_participants_in_data_file": 0,
+ "participants_in_data_file": 2762,
+ "assessments_in_data_file": 6118,
+ "partitions": {
+  "fitting": {
+   "participants": 1637,
+   "assessments": 3631,
+   "positive": 1102,
+   "prevalence": 0.30349765904709447
+  },
+  "inner": {
+   "participants": 410,
+   "assessments": 920,
+   "positive": 280,
+   "prevalence": 0.30434782608695654
+  },
+  "reference": {
+   "participants": 228,
+   "assessments": 494,
+   "positive": 158,
+   "prevalence": 0.31983805668016196
+  },
+  "validation": {
+   "participants": 487,
+   "assessments": 1073,
+   "positive": 334,
+   "prevalence": 0.31127679403541475
+  }
+ },
+ "overlap_counts_participants": {
+  "fitting & inner": 0,
+  "fitting & reference": 0,
+  "fitting & validation": 0,
+  "inner & reference": 0,
+  "inner & validation": 0,
+  "reference & validation": 0
+ },
+ "overlap_counts_with_test": {
+  "fitting": 0,
+  "inner": 0,
+  "reference": 0,
+  "validation": 0
+ },
+ "participants_with_assessments_in_more_than_one_partition": 0,
+ "same_labelled_fitting_pool_for_both_methods": true,
+ "clients_by_seed": {
+  "1": [
+   {
+    "client": 1,
+    "fitting_participants": 334,
+    "fitting_assessments": 741,
+    "fitting_positive": 222,
+    "inner_participants": 76,
+    "inner_assessments": 169,
+    "inner_positive": 52
+   },
+   {
+    "client": 2,
+    "fitting_participants": 323,
+    "fitting_assessments": 711,
+    "fitting_positive": 231,
+    "inner_participants": 87,
+    "inner_assessments": 194,
+    "inner_positive": 66
+   },
+   {
+    "client": 3,
+    "fitting_participants": 320,
+    "fitting_assessments": 696,
+    "fitting_positive": 215,
+    "inner_participants": 89,
+    "inner_assessments": 207,
+    "inner_positive": 56
+   },
+   {
+    "client": 4,
+    "fitting_participants": 327,
+    "fitting_assessments": 727,
+    "fitting_positive": 220,
+    "inner_participants": 82,
+    "inner_assessments": 178,
+    "inner_positive": 57
+   },
+   {
+    "client": 5,
+    "fitting_participants": 333,
+    "fitting_assessments": 756,
+    "fitting_positive": 214,
+    "inner_participants": 76,
+    "inner_assessments": 172,
+    "inner_positive": 49
+   }
+  ],
+  "2": [
+   {
+    "client": 1,
+    "fitting_participants": 328,
+    "fitting_assessments": 701,
+    "fitting_positive": 211,
+    "inner_participants": 82,
+    "inner_assessments": 188,
+    "inner_positive": 58
+   },
+   {
+    "client": 2,
+    "fitting_participants": 331,
+    "fitting_assessments": 771,
+    "fitting_positive": 226,
+    "inner_participants": 79,
+    "inner_assessments": 172,
+    "inner_positive": 52
+   },
+   {
+    "client": 3,
+    "fitting_participants": 327,
+    "fitting_assessments": 721,
+    "fitting_positive": 232,
+    "inner_participants": 82,
+    "inner_assessments": 187,
+    "inner_positive": 49
+   },
+   {
+    "client": 4,
+    "fitting_participants": 328,
+    "fitting_assessments": 745,
+    "fitting_positive": 206,
+    "inner_participants": 81,
+    "inner_assessments": 179,
+    "inner_positive": 52
+   },
+   {
+    "client": 5,
+    "fitting_participants": 323,
+    "fitting_assessments": 693,
+    "fitting_positive": 227,
+    "inner_participants": 86,
+    "inner_assessments": 194,
+    "inner_positive": 69
+   }
+  ],
+  "3": [
+   {
+    "client": 1,
+    "fitting_participants": 322,
+    "fitting_assessments": 709,
+    "fitting_positive": 221,
+    "inner_participants": 88,
+    "inner_assessments": 201,
+    "inner_positive": 63
+   },
+   {
+    "client": 2,
+    "fitting_participants": 328,
+    "fitting_assessments": 700,
+    "fitting_positive": 205,
+    "inner_participants": 82,
+    "inner_assessments": 201,
+    "inner_positive": 68
+   },
+   {
+    "client": 3,
+    "fitting_participants": 331,
+    "fitting_assessments": 763,
+    "fitting_positive": 238,
+    "inner_participants": 78,
+    "inner_assessments": 174,
+    "inner_positive": 53
+   },
+   {
+    "client": 4,
+    "fitting_participants": 333,
+    "fitting_assessments": 739,
+    "fitting_positive": 253,
+    "inner_participants": 76,
+    "inner_assessments": 156,
+    "inner_positive": 51
+   },
+   {
+    "client": 5,
+    "fitting_participants": 323,
+    "fitting_assessments": 720,
+    "fitting_positive": 185,
+    "inner_participants": 86,
+    "inner_assessments": 188,
+    "inner_positive": 45
+   }
+  ],
+  "4": [
+   {
+    "client": 1,
+    "fitting_participants": 320,
+    "fitting_assessments": 731,
+    "fitting_positive": 206,
+    "inner_participants": 90,
+    "inner_assessments": 212,
+    "inner_positive": 65
+   },
+   {
+    "client": 2,
+    "fitting_participants": 322,
+    "fitting_assessments": 742,
+    "fitting_positive": 206,
+    "inner_participants": 88,
+    "inner_assessments": 202,
+    "inner_positive": 37
+   },
+   {
+    "client": 3,
+    "fitting_participants": 333,
+    "fitting_assessments": 728,
+    "fitting_positive": 252,
+    "inner_participants": 76,
+    "inner_assessments": 155,
+    "inner_positive": 58
+   },
+   {
+    "client": 4,
+    "fitting_participants": 329,
+    "fitting_assessments": 686,
+    "fitting_positive": 210,
+    "inner_participants": 80,
+    "inner_assessments": 174,
+    "inner_positive": 61
+   },
+   {
+    "client": 5,
+    "fitting_participants": 333,
+    "fitting_assessments": 744,
+    "fitting_positive": 228,
+    "inner_participants": 76,
+    "inner_assessments": 177,
+    "inner_positive": 59
+   }
+  ],
+  "5": [
+   {
+    "client": 1,
+    "fitting_participants": 331,
+    "fitting_assessments": 752,
+    "fitting_positive": 232,
+    "inner_participants": 79,
+    "inner_assessments": 177,
+    "inner_positive": 58
+   },
+   {
+    "client": 2,
+    "fitting_participants": 333,
+    "fitting_assessments": 726,
+    "fitting_positive": 206,
+    "inner_participants": 77,
+    "inner_assessments": 172,
+    "inner_positive": 63
+   },
+   {
+    "client": 3,
+    "fitting_participants": 323,
+    "fitting_assessments": 717,
+    "fitting_positive": 228,
+    "inner_participants": 86,
+    "inner_assessments": 200,
+    "inner_positive": 59
+   },
+   {
+    "client": 4,
+    "fitting_participants": 328,
+    "fitting_assessments": 732,
+    "fitting_positive": 236,
+    "inner_participants": 81,
+    "inner_assessments": 192,
+    "inner_positive": 54
+   },
+   {
+    "client": 5,
+    "fitting_participants": 322,
+    "fitting_assessments": 704,
+    "fitting_positive": 200,
+    "inner_participants": 87,
+    "inner_assessments": 179,
+    "inner_positive": 46
+   }
+  ]
+ },
+ "validation_hashes": {
+  "visits": "6e97565e77510dcf",
+  "labels": "cea875e533b5106a"
+ },
+ "matches_followups_2026_12_09": {
+  "fitting_and_inner_participants": true,
+  "wearable_matrix": true
+ },
+ "sha256_data_file": "4982885ae68bb8fe10c6e99854328859625c0bd71243acbcc017029bbb0f4e1d"
+}

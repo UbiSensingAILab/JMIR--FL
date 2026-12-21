@@ -1,0 +1,49 @@
+{
+ "lr_grid": [
+  0.0001,
+  0.0003,
+  0.001,
+  0.003,
+  0.01
+ ],
+ "rounds": 50,
+ "epochs_per_round": 2,
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "configurations": [
+  "W",
+  "C",
+  "Q",
+  "W+C",
+  "W+Q",
+  "C+Q",
+  "W+C+Q"
+ ],
+ "hyperparameters": {
+  "num_layers": 4,
+  "hidden_size": 128,
+  "activation": "relu",
+  "dropout_prob": 0.1,
+  "use_batchnorm": false,
+  "optimizer": "adam",
+  "learning_rate": 0.0003,
+  "weight_decay": 1e-06,
+  "batch_size": 32,
+  "proc.impute_strategy": "mean",
+  "proc.skew_threshold": 1e+30,
+  "num_epochs": 0,
+  "ag_args_fit": {
+   "drop_unique": false
+  }
+ },
+ "n_clients": 5,
+ "autogluon": "1.6.3",
+ "torch": "2.10.0",
+ "job_code": "scripts/psyche_fl/agp_run.py::job, unchanged",
+ "agp_run_sha256": "ba6c685f2c7e4483fb5ab09f7893063a85ae35430f9887758911853f0b7fc23f"
+}
