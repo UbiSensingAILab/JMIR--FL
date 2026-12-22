@@ -1,0 +1,448 @@
+{
+ "fitting": {
+  "participants": 1243,
+  "assessments": 2506,
+  "assessments_by_T": {
+   "3": 915,
+   "6": 872,
+   "9": 719
+  },
+  "missing": {
+   "aggregate_27_cells_missing": 0.08637048860512547,
+   "regression_84_cells_missing": 0.11428286398358226,
+   "assessments_with_any_missing_wearable_input": 1944,
+   "assessments_with_all_wearable_inputs_missing": 0,
+   "assessments_with_all_27_aggregates_present": 562,
+   "assessments_with_all_84_regression_inputs_missing": 0,
+   "history_27_cells_missing": 0.240075670243268,
+   "assessments_without_any_history_feature": 296,
+   "assessments_with_all_history_features": 200,
+   "history_cells_missing_by_T": {
+    "3": 0.39502125075895567,
+    "6": 0.17732755691471289,
+    "9": 0.11899242775459744
+   },
+   "earlier_phq9_score_missing": 246,
+   "phq9_at_T_missing": 0,
+   "months_with_a_step_record": {
+    "0": 0,
+    "1": 204,
+    "2": 448,
+    "3": 1854
+   },
+   "months_with_a_sleep_record": {
+    "0": 0,
+    "1": 204,
+    "2": 448,
+    "3": 1854
+   },
+   "months_with_any_wearable_record": {
+    "0": 0,
+    "1": 204,
+    "2": 448,
+    "3": 1854
+   }
+  },
+  "participants_by_number_of_assessments": {
+   "1": 438,
+   "2": 347,
+   "3": 458
+  },
+  "events": 306,
+  "events_by_T": {
+   "3": 120,
+   "6": 99,
+   "9": 87
+  },
+  "participants_all_negative": 946,
+  "participants_all_positive": 178,
+  "participants_both_classes": 119,
+  "participants_single_class": 1124,
+  "with_earlier_labels": {
+   "assessments": 1263,
+   "participants": 805,
+   "events": 101,
+   "by_T": {
+    "3": 0,
+    "6": 643,
+    "9": 620
+   },
+   "events_by_T": {
+    "3": 0,
+    "6": 48,
+    "9": 53
+   },
+   "one_earlier_label": 805,
+   "two_earlier_labels": 458,
+   "history_all_negative_one_label": 769,
+   "history_all_negative_two_labels": 458,
+   "history_one_positive_one_label": 36,
+   "history_mixed_two_labels": 0,
+   "history_two_positive": 0,
+   "histories_of_a_single_class": 1263,
+   "events_after_all_negative_history": 92,
+   "events_after_a_positive_history": 9,
+   "assessments_after_a_positive_history_by_T": {
+    "3": 0,
+    "6": 0,
+    "9": 36
+   }
+  }
+ },
+ "internal_holdout": {
+  "participants": 318,
+  "assessments": 627,
+  "assessments_by_T": {
+   "3": 229,
+   "6": 230,
+   "9": 168
+  },
+  "missing": {
+   "aggregate_27_cells_missing": 0.09185421466123221,
+   "regression_84_cells_missing": 0.1266233766233766,
+   "assessments_with_any_missing_wearable_input": 498,
+   "assessments_with_all_wearable_inputs_missing": 0,
+   "assessments_with_all_27_aggregates_present": 129,
+   "assessments_with_all_84_regression_inputs_missing": 0,
+   "history_27_cells_missing": 0.2562466772993089,
+   "assessments_without_any_history_feature": 80,
+   "assessments_with_all_history_features": 49,
+   "history_cells_missing_by_T": {
+    "3": 0.4428271065825651,
+    "6": 0.17214170692431563,
+    "9": 0.11706349206349206
+   },
+   "earlier_phq9_score_missing": 60,
+   "phq9_at_T_missing": 0,
+   "months_with_a_step_record": {
+    "0": 0,
+    "1": 47,
+    "2": 123,
+    "3": 457
+   },
+   "months_with_a_sleep_record": {
+    "0": 0,
+    "1": 47,
+    "2": 123,
+    "3": 457
+   },
+   "months_with_any_wearable_record": {
+    "0": 0,
+    "1": 47,
+    "2": 123,
+    "3": 457
+   }
+  },
+  "participants_by_number_of_assessments": {
+   "1": 108,
+   "2": 111,
+   "3": 99
+  },
+  "events": 88,
+  "events_by_T": {
+   "3": 30,
+   "6": 31,
+   "9": 27
+  },
+  "participants_all_negative": 236,
+  "participants_all_positive": 48,
+  "participants_both_classes": 34,
+  "participants_single_class": 284,
+  "with_earlier_labels": {
+   "assessments": 309,
+   "participants": 210,
+   "events": 35,
+   "by_T": {
+    "3": 0,
+    "6": 163,
+    "9": 146
+   },
+   "events_by_T": {
+    "3": 0,
+    "6": 15,
+    "9": 20
+   },
+   "one_earlier_label": 210,
+   "two_earlier_labels": 99,
+   "history_all_negative_one_label": 199,
+   "history_all_negative_two_labels": 99,
+   "history_one_positive_one_label": 11,
+   "history_mixed_two_labels": 0,
+   "history_two_positive": 0,
+   "histories_of_a_single_class": 309,
+   "events_after_all_negative_history": 29,
+   "events_after_a_positive_history": 6,
+   "assessments_after_a_positive_history_by_T": {
+    "3": 0,
+    "6": 0,
+    "9": 11
+   }
+  }
+ },
+ "reference": {
+  "participants": 167,
+  "assessments": 334,
+  "assessments_by_T": {
+   "3": 122,
+   "6": 115,
+   "9": 97
+  },
+  "missing": {
+   "aggregate_27_cells_missing": 0.09259259259259259,
+   "regression_84_cells_missing": 0.12446535500427716,
+   "assessments_with_any_missing_wearable_input": 259,
+   "assessments_with_all_wearable_inputs_missing": 0,
+   "assessments_with_all_27_aggregates_present": 75,
+   "assessments_with_all_84_regression_inputs_missing": 0,
+   "history_27_cells_missing": 0.2516078953204702,
+   "assessments_without_any_history_feature": 40,
+   "assessments_with_all_history_features": 26,
+   "history_cells_missing_by_T": {
+    "3": 0.36460230722525805,
+    "6": 0.2064412238325282,
+    "9": 0.1630393279877816
+   },
+   "earlier_phq9_score_missing": 39,
+   "phq9_at_T_missing": 0,
+   "months_with_a_step_record": {
+    "0": 0,
+    "1": 39,
+    "2": 54,
+    "3": 241
+   },
+   "months_with_a_sleep_record": {
+    "0": 0,
+    "1": 39,
+    "2": 54,
+    "3": 241
+   },
+   "months_with_any_wearable_record": {
+    "0": 0,
+    "1": 39,
+    "2": 54,
+    "3": 241
+   }
+  },
+  "participants_by_number_of_assessments": {
+   "1": 60,
+   "2": 47,
+   "3": 60
+  }
+ },
+ "validation": {
+  "participants": 361,
+  "assessments": 729,
+  "assessments_by_T": {
+   "3": 264,
+   "6": 259,
+   "9": 206
+  },
+  "missing": {
+   "aggregate_27_cells_missing": 0.07595386882080983,
+   "regression_84_cells_missing": 0.09347442680776014,
+   "assessments_with_any_missing_wearable_input": 551,
+   "assessments_with_all_wearable_inputs_missing": 0,
+   "assessments_with_all_27_aggregates_present": 178,
+   "assessments_with_all_84_regression_inputs_missing": 0,
+   "history_27_cells_missing": 0.23309454859523446,
+   "assessments_without_any_history_feature": 85,
+   "assessments_with_all_history_features": 69,
+   "history_cells_missing_by_T": {
+    "3": 0.38818742985409654,
+    "6": 0.18246818246818247,
+    "9": 0.09798633585041353
+   },
+   "earlier_phq9_score_missing": 70,
+   "phq9_at_T_missing": 0,
+   "months_with_a_step_record": {
+    "0": 0,
+    "1": 55,
+    "2": 102,
+    "3": 572
+   },
+   "months_with_a_sleep_record": {
+    "0": 0,
+    "1": 55,
+    "2": 102,
+    "3": 572
+   },
+   "months_with_any_wearable_record": {
+    "0": 0,
+    "1": 55,
+    "2": 102,
+    "3": 572
+   }
+  },
+  "participants_by_number_of_assessments": {
+   "1": 118,
+   "2": 118,
+   "3": 125
+  },
+  "events": 94,
+  "events_by_T": {
+   "3": 41,
+   "6": 30,
+   "9": 23
+  },
+  "participants_all_negative": 271,
+  "participants_all_positive": 58,
+  "participants_both_classes": 32,
+  "participants_single_class": 329,
+  "with_earlier_labels": {
+   "assessments": 368,
+   "participants": 243,
+   "events": 29,
+   "by_T": {
+    "3": 0,
+    "6": 190,
+    "9": 178
+   },
+   "events_by_T": {
+    "3": 0,
+    "6": 17,
+    "9": 12
+   },
+   "one_earlier_label": 243,
+   "two_earlier_labels": 125,
+   "history_all_negative_one_label": 232,
+   "history_all_negative_two_labels": 125,
+   "history_one_positive_one_label": 11,
+   "history_mixed_two_labels": 0,
+   "history_two_positive": 0,
+   "histories_of_a_single_class": 368,
+   "events_after_all_negative_history": 25,
+   "events_after_a_positive_history": 4,
+   "assessments_after_a_positive_history_by_T": {
+    "3": 0,
+    "6": 0,
+    "9": 11
+   }
+  }
+ },
+ "test_previously_evaluated": {
+  "participants": 389,
+  "assessments": 776,
+  "assessments_by_T": {
+   "3": 284,
+   "6": 276,
+   "9": 216
+  },
+  "missing": {
+   "aggregate_27_cells_missing": 0.09106529209621993,
+   "regression_84_cells_missing": 0.1174981590574374,
+   "assessments_with_any_missing_wearable_input": 608,
+   "assessments_with_all_wearable_inputs_missing": 0,
+   "assessments_with_all_27_aggregates_present": 168,
+   "assessments_with_all_84_regression_inputs_missing": 0,
+   "history_27_cells_missing": 0.22747231767850323,
+   "assessments_without_any_history_feature": 77,
+   "assessments_with_all_history_features": 65,
+   "history_cells_missing_by_T": {
+    "3": 0.36528429838288995,
+    "6": 0.15552871712292002,
+    "9": 0.13820301783264746
+   },
+   "earlier_phq9_score_missing": 66,
+   "phq9_at_T_missing": 0,
+   "months_with_a_step_record": {
+    "0": 0,
+    "1": 58,
+    "2": 116,
+    "3": 602
+   },
+   "months_with_a_sleep_record": {
+    "0": 0,
+    "1": 58,
+    "2": 116,
+    "3": 602
+   },
+   "months_with_any_wearable_record": {
+    "0": 0,
+    "1": 58,
+    "2": 116,
+    "3": 602
+   }
+  },
+  "participants_by_number_of_assessments": {
+   "1": 135,
+   "2": 121,
+   "3": 133
+  },
+  "events": 109,
+  "events_by_T": {
+   "3": 41,
+   "6": 34,
+   "9": 34
+  },
+  "participants_all_negative": 283,
+  "participants_all_positive": 68,
+  "participants_both_classes": 38,
+  "participants_single_class": 351,
+  "with_earlier_labels": {
+   "assessments": 387,
+   "participants": 254,
+   "events": 36,
+   "by_T": {
+    "3": 0,
+    "6": 205,
+    "9": 182
+   },
+   "events_by_T": {
+    "3": 0,
+    "6": 17,
+    "9": 19
+   },
+   "one_earlier_label": 254,
+   "two_earlier_labels": 133,
+   "history_all_negative_one_label": 246,
+   "history_all_negative_two_labels": 133,
+   "history_one_positive_one_label": 8,
+   "history_mixed_two_labels": 0,
+   "history_two_positive": 0,
+   "histories_of_a_single_class": 387,
+   "events_after_all_negative_history": 33,
+   "events_after_a_positive_history": 3,
+   "assessments_after_a_positive_history_by_T": {
+    "3": 0,
+    "6": 0,
+    "9": 8
+   }
+  }
+ },
+ "scaling_in_reference_participants": {
+  "W": {
+   "inputs": 111,
+   "inputs_entirely_missing": 0,
+   "inputs_with_zero_variance": 0,
+   "rule_in_code": "an input that is entirely missing gets mean 0, and an input with zero variance gets SD 1 (ppn_fl.scaler)"
+  },
+  "W+H": {
+   "inputs": 140,
+   "inputs_entirely_missing": 0,
+   "inputs_with_zero_variance": 0,
+   "rule_in_code": "an input that is entirely missing gets mean 0, and an input with zero variance gets SD 1 (ppn_fl.scaler)"
+  },
+  "W+Q": {
+   "inputs": 115,
+   "inputs_entirely_missing": 0,
+   "inputs_with_zero_variance": 0,
+   "rule_in_code": "an input that is entirely missing gets mean 0, and an input with zero variance gets SD 1 (ppn_fl.scaler)"
+  },
+  "W+H+Q": {
+   "inputs": 144,
+   "inputs_entirely_missing": 0,
+   "inputs_with_zero_variance": 0,
+   "rule_in_code": "an input that is entirely missing gets mean 0, and an input with zero variance gets SD 1 (ppn_fl.scaler)"
+  }
+ },
+ "lagged_arms": {
+  "L_cells_missing_among_eligible": 0.13485506478833456,
+  "eligible_assessments_without_any_L_input": 170,
+  "LH_cells_defined_by_T": {
+   "3": 0.0,
+   "6": 0.7649804275820536,
+   "9": 0.8368191721132897
+  }
+ },
+ "note": "descriptive counts; no model output read. The outcomes of the reference participants were not read."
+}

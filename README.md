@@ -29,6 +29,7 @@ data from `research_datasets/` and writes aggregates to `results/`.
 | Primary study, development evaluation (validation participants) | `results/psyche_fl/per_person_newly/results.json` | `ppn_prepare.py`, `ppn_fl.py --run`, `ppn_eval.py`, `ppn_support.py` |
 | Primary study, final internal evaluation (previously evaluated test partition, scored once) | `results/psyche_fl/per_person_final/results.json` | `ppn_final.py --dry-run`, `--lock`, `--final` |
 | Reduced sets of wearable inputs (exploratory, development data) | `results/psyche_fl/per_person_feature_reduction/results.json` | `ppn_fewfeat.py` |
+| Post hoc analyses (development data; label structure and missing inputs in every partition, without model output) | `results/psyche_fl/per_person_review/results.json`, `counts.json` | `ppn_review.py --counts`, `--train`, `--evaluate` |
 | Supplementary comparison, PSYCHE-D | `results/psyche_fl/autogluon_primary/results.json`, `results/psyche_fl/early_awareness/baselines/results.json` | `agp_prepare.py`, `agp_run.py`, `agp_eval.py`, `ea_baselines.py` |
 | Supplementary comparison, BCS70 | `results/bcs70_rq12/results.json` | `bcs_rq12_prepare.py`, `bcs_rq12_run.py`, `bcs_rq12_eval.py` |
 | Supplementary comparison, NetHealth | `results/nethealth_rq12/results.json`, `final_results.json` | `nh_prepare.py`, `nh_run.py`, `nh_eval.py`, `nh_final_*.py` |
