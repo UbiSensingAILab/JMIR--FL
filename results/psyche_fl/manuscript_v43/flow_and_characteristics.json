@@ -1,0 +1,468 @@
+{
+ "note": "descriptive counts only; no model output read",
+ "value_codes": {
+  "sex": [
+   0,
+   1,
+   2
+  ],
+  "race_white": [
+   false,
+   true
+  ],
+  "educ": [
+   0.0,
+   1.0,
+   2.0,
+   3.0,
+   4.0,
+   5.0,
+   6.0
+  ],
+  "insurance": [
+   0.0,
+   1.0
+  ]
+ },
+ "flow": {
+  "released": {
+   "participant_months": 35694,
+   "participants": 4948
+  },
+  "rows_at_study_months_6_9_12": {
+   "participant_months": 7622,
+   "participants": 3470
+  },
+  "with_phq9_score_at_the_target_month": {
+   "assessments": 7622,
+   "participants": 3470
+  },
+  "of_these_phq9_at_T_missing": 0,
+  "with_a_wearable_record_in_months_T-2_to_T": {
+   "assessments": 7215,
+   "participants": 3251
+  },
+  "phq9_10_or_higher_at_T_excluded": {
+   "assessments": 2243,
+   "participants_left_without_an_eligible_assessment": 773
+  },
+  "eligible": {
+   "assessments": 4972,
+   "participants": 2478
+  },
+  "by_partition": {
+   "fitting": {
+    "all": {
+     "assessments": 3631,
+     "participants": 1637
+    },
+    "eligible": {
+     "assessments": 2506,
+     "participants": 1243
+    }
+   },
+   "internal_holdout": {
+    "all": {
+     "assessments": 920,
+     "participants": 410
+    },
+    "eligible": {
+     "assessments": 627,
+     "participants": 318
+    }
+   },
+   "reference": {
+    "all": {
+     "assessments": 494,
+     "participants": 228
+    },
+    "eligible": {
+     "assessments": 334,
+     "participants": 167
+    }
+   },
+   "validation": {
+    "all": {
+     "assessments": 1073,
+     "participants": 487
+    },
+    "eligible": {
+     "assessments": 729,
+     "participants": 361
+    }
+   },
+   "test": {
+    "all": {
+     "assessments": 1097,
+     "participants": 489
+    },
+    "eligible": {
+     "assessments": 776,
+     "participants": 389
+    }
+   }
+  }
+ },
+ "characteristics_of_eligible_participants": {
+  "fitting": {
+   "participants": 1243,
+   "eligible_assessments": 2506,
+   "participants_with_a_newly_elevated_score": 297,
+   "sex_counts": {
+    "0": 894,
+    "1": 347,
+    "2": 2
+   },
+   "birthyear_median_iqr": [
+    1982.0,
+    1974.0,
+    1988.0
+   ],
+   "bmi_median_iqr": [
+    29.28985057970116,
+    25.102162269390995,
+    34.943221627338225
+   ],
+   "phq9_at_first_eligible_T_mean_sd": [
+    4.436846339501207,
+    2.9017447743777707
+   ],
+   "phq9_at_first_eligible_T_median_iqr": [
+    4.0,
+    2.0,
+    7.0
+   ],
+   "race_white_positive": 1084,
+   "race_black_positive": 70,
+   "race_hispanic_positive": 72,
+   "race_asian_positive": 44,
+   "race_other_positive": 31,
+   "pregnant_positive": 11,
+   "insurance_positive": 1171,
+   "comorbid_cancer_positive": 40,
+   "comorbid_diabetes_typ1_positive": 9,
+   "comorbid_diabetes_typ2_positive": 67,
+   "comorbid_gout_positive": 18,
+   "comorbid_migraines_positive": 378,
+   "comorbid_ms_positive": 12,
+   "comorbid_osteoporosis_positive": 28,
+   "comorbid_neuropathic_positive": 232,
+   "comorbid_arthritis_positive": 288,
+   "meds_migraine_positive": 67,
+   "missing": {
+    "height": 1,
+    "weight": 1,
+    "bmi": 2,
+    "pregnant": 6,
+    "birth": 2,
+    "insurance": 6,
+    "money": 3,
+    "money_assistance": 8
+   }
+  },
+  "internal_holdout": {
+   "participants": 318,
+   "eligible_assessments": 627,
+   "participants_with_a_newly_elevated_score": 82,
+   "sex_counts": {
+    "0": 219,
+    "1": 97,
+    "2": 2
+   },
+   "birthyear_median_iqr": [
+    1982.0,
+    1975.0,
+    1987.0
+   ],
+   "bmi_median_iqr": [
+    29.284264203330213,
+    25.429929545160675,
+    34.36796336417144
+   ],
+   "phq9_at_first_eligible_T_mean_sd": [
+    4.6069182389937104,
+    2.871520541529067
+   ],
+   "phq9_at_first_eligible_T_median_iqr": [
+    5.0,
+    2.0,
+    7.0
+   ],
+   "race_white_positive": 271,
+   "race_black_positive": 18,
+   "race_hispanic_positive": 14,
+   "race_asian_positive": 16,
+   "race_other_positive": 13,
+   "pregnant_positive": 2,
+   "insurance_positive": 301,
+   "comorbid_cancer_positive": 7,
+   "comorbid_diabetes_typ1_positive": 3,
+   "comorbid_diabetes_typ2_positive": 15,
+   "comorbid_gout_positive": 11,
+   "comorbid_migraines_positive": 90,
+   "comorbid_ms_positive": 5,
+   "comorbid_osteoporosis_positive": 5,
+   "comorbid_neuropathic_positive": 51,
+   "comorbid_arthritis_positive": 70,
+   "meds_migraine_positive": 14,
+   "missing": {
+    "pregnant": 1,
+    "insurance": 3,
+    "money": 1,
+    "money_assistance": 3
+   }
+  },
+  "reference": {
+   "participants": 167,
+   "eligible_assessments": 334,
+   "sex_counts": {
+    "0": 131,
+    "1": 36
+   },
+   "birthyear_median_iqr": [
+    1982.0,
+    1972.0,
+    1988.0
+   ],
+   "bmi_median_iqr": [
+    30.26990128124344,
+    25.450224456927224,
+    36.524926447332085
+   ],
+   "phq9_at_first_eligible_T_mean_sd": [
+    4.437125748502994,
+    3.0230936643394237
+   ],
+   "phq9_at_first_eligible_T_median_iqr": [
+    4.0,
+    2.0,
+    7.0
+   ],
+   "race_white_positive": 147,
+   "race_black_positive": 12,
+   "race_hispanic_positive": 9,
+   "race_asian_positive": 3,
+   "race_other_positive": 2,
+   "pregnant_positive": 2,
+   "insurance_positive": 161,
+   "comorbid_cancer_positive": 6,
+   "comorbid_diabetes_typ1_positive": 0,
+   "comorbid_diabetes_typ2_positive": 19,
+   "comorbid_gout_positive": 4,
+   "comorbid_migraines_positive": 53,
+   "comorbid_ms_positive": 1,
+   "comorbid_osteoporosis_positive": 1,
+   "comorbid_neuropathic_positive": 27,
+   "comorbid_arthritis_positive": 46,
+   "meds_migraine_positive": 4,
+   "missing": {
+    "educ": 2,
+    "insurance": 1,
+    "money_assistance": 1
+   }
+  },
+  "validation": {
+   "participants": 361,
+   "eligible_assessments": 729,
+   "participants_with_a_newly_elevated_score": 90,
+   "sex_counts": {
+    "0": 259,
+    "1": 102
+   },
+   "birthyear_median_iqr": [
+    1981.0,
+    1974.0,
+    1987.0
+   ],
+   "bmi_median_iqr": [
+    28.61917159763313,
+    24.974300831443685,
+    33.6108875739645
+   ],
+   "phq9_at_first_eligible_T_mean_sd": [
+    4.556786703601108,
+    2.818138605817764
+   ],
+   "phq9_at_first_eligible_T_median_iqr": [
+    5.0,
+    2.0,
+    7.0
+   ],
+   "race_white_positive": 319,
+   "race_black_positive": 22,
+   "race_hispanic_positive": 21,
+   "race_asian_positive": 14,
+   "race_other_positive": 8,
+   "pregnant_positive": 2,
+   "insurance_positive": 346,
+   "comorbid_cancer_positive": 16,
+   "comorbid_diabetes_typ1_positive": 1,
+   "comorbid_diabetes_typ2_positive": 19,
+   "comorbid_gout_positive": 9,
+   "comorbid_migraines_positive": 99,
+   "comorbid_ms_positive": 4,
+   "comorbid_osteoporosis_positive": 4,
+   "comorbid_neuropathic_positive": 66,
+   "comorbid_arthritis_positive": 91,
+   "meds_migraine_positive": 21,
+   "missing": {
+    "pregnant": 1,
+    "money_assistance": 3
+   }
+  },
+  "test": {
+   "participants": 389,
+   "eligible_assessments": 776,
+   "participants_with_a_newly_elevated_score": 106,
+   "sex_counts": {
+    "0": 279,
+    "1": 110
+   },
+   "birthyear_median_iqr": [
+    1981.0,
+    1974.0,
+    1987.0
+   ],
+   "bmi_median_iqr": [
+    29.28585598095616,
+    25.469696185497643,
+    36.03179065743944
+   ],
+   "phq9_at_first_eligible_T_mean_sd": [
+    4.791773778920309,
+    2.911996904069557
+   ],
+   "phq9_at_first_eligible_T_median_iqr": [
+    5.0,
+    2.0,
+    7.0
+   ],
+   "race_white_positive": 351,
+   "race_black_positive": 23,
+   "race_hispanic_positive": 15,
+   "race_asian_positive": 15,
+   "race_other_positive": 5,
+   "pregnant_positive": 4,
+   "insurance_positive": 365,
+   "comorbid_cancer_positive": 12,
+   "comorbid_diabetes_typ1_positive": 4,
+   "comorbid_diabetes_typ2_positive": 17,
+   "comorbid_gout_positive": 13,
+   "comorbid_migraines_positive": 126,
+   "comorbid_ms_positive": 3,
+   "comorbid_osteoporosis_positive": 3,
+   "comorbid_neuropathic_positive": 78,
+   "comorbid_arthritis_positive": 100,
+   "meds_migraine_positive": 29,
+   "missing": {
+    "educ": 1,
+    "pregnant": 1,
+    "insurance": 5,
+    "money": 3,
+    "money_assistance": 2
+   }
+  },
+  "all_eligible": {
+   "participants": 2478,
+   "eligible_assessments": 4972,
+   "sex_counts": {
+    "0": 1782,
+    "1": 692,
+    "2": 4
+   },
+   "birthyear_median_iqr": [
+    1982.0,
+    1974.0,
+    1988.0
+   ],
+   "bmi_median_iqr": [
+    29.284733727810654,
+    25.229736328125,
+    34.924827300704294
+   ],
+   "phq9_at_first_eligible_T_mean_sd": [
+    4.531880548829702,
+    2.896337213062957
+   ],
+   "phq9_at_first_eligible_T_median_iqr": [
+    4.0,
+    2.0,
+    7.0
+   ],
+   "race_white_positive": 2172,
+   "race_black_positive": 145,
+   "race_hispanic_positive": 131,
+   "race_asian_positive": 92,
+   "race_other_positive": 59,
+   "pregnant_positive": 21,
+   "insurance_positive": 2344,
+   "comorbid_cancer_positive": 81,
+   "comorbid_diabetes_typ1_positive": 17,
+   "comorbid_diabetes_typ2_positive": 137,
+   "comorbid_gout_positive": 55,
+   "comorbid_migraines_positive": 746,
+   "comorbid_ms_positive": 25,
+   "comorbid_osteoporosis_positive": 41,
+   "comorbid_neuropathic_positive": 454,
+   "comorbid_arthritis_positive": 595,
+   "meds_migraine_positive": 135,
+   "missing": {
+    "educ": 3,
+    "height": 1,
+    "weight": 1,
+    "bmi": 2,
+    "pregnant": 9,
+    "birth": 2,
+    "insurance": 15,
+    "money": 7,
+    "money_assistance": 17
+   }
+  },
+  "all_released": {
+   "participants": 4948,
+   "sex_counts": {
+    "0": 3744,
+    "1": 1189,
+    "2": 15
+   },
+   "birthyear_median_iqr": [
+    1982.0,
+    1974.0,
+    1988.0
+   ],
+   "bmi_median_iqr": [
+    30.12259472326919,
+    25.52662062820228,
+    35.95716340774682
+   ],
+   "race_white_positive": 4323,
+   "race_black_positive": 286,
+   "race_hispanic_positive": 305,
+   "race_asian_positive": 193,
+   "race_other_positive": 143,
+   "pregnant_positive": 46,
+   "insurance_positive": 4626,
+   "comorbid_cancer_positive": 183,
+   "comorbid_diabetes_typ1_positive": 39,
+   "comorbid_diabetes_typ2_positive": 322,
+   "comorbid_gout_positive": 136,
+   "comorbid_migraines_positive": 1882,
+   "comorbid_ms_positive": 55,
+   "comorbid_osteoporosis_positive": 111,
+   "comorbid_neuropathic_positive": 1271,
+   "comorbid_arthritis_positive": 1352,
+   "meds_migraine_positive": 422,
+   "missing": {
+    "educ": 4,
+    "height": 2,
+    "weight": 1,
+    "bmi": 3,
+    "pregnant": 29,
+    "birth": 18,
+    "insurance": 46,
+    "money": 18,
+    "money_assistance": 39
+   }
+  }
+ }
+}

@@ -14,7 +14,8 @@ A PHQ-9 score of 10 or higher is a questionnaire result, not a diagnosis.
 | Path | Content |
 |---|---|
 | `scripts/psyche_fl/ppn_*.py`, `test_ppn.py` | Primary study: one simulated client per participant (PyTorch network; shared FedAvg, per-person fine-tuning, local-only training; benchmarks; bootstrap; calibration). |
-| `scripts/psyche_fl/fig*.py` | Figure code. It reads the saved result files only. |
+| `scripts/psyche_fl/fig*.py`, `ppn_flow.py` | Figure code and the participant flow counts. Most figures read the saved result files only. `fig_performance.py` and `fig_forest_datasets.py` take their values from tables in the manuscript file, `fig6_v44_recolour.py` recolours a figure stored in it, and `fig_calibration_pr.py` and `ppn_flow.py` need the participant-level files; the manuscript file and the participant-level files are not in this repository. |
+| `references/` | The reference list of the manuscript as BibTeX and RIS (bibliographic records only, no article files). |
 | `scripts/psyche_fl/agp_*.py`, `ea_*.py`, and the modules they import | PSYCHE-D part of the supplementary comparison (AutoGluon tabular network, FedAvg with 5 simulated groups; pooled logistic regression and the current PHQ-9 score as benchmarks). |
 | `scripts/bcs70_fl/`, `scripts/nethealth_fl/`, `scripts/more_datasets_fl/`, `scripts/hrv_phq9_fl/` | The same supplementary analysis in BCS70, NetHealth, NHANES, and the HRV and PHQ-9 data set. |
 | `results/` | Aggregate results only: JSON result files, tables, protocols, data audits, and per-job training logs. |

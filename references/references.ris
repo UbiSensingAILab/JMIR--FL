@@ -1,0 +1,838 @@
+TY  - JOUR
+AU  - Kroenke, Kurt
+AU  - Spitzer, Robert L.
+AU  - Williams, Janet B. W.
+TI  - The PHQ-9: validity of a brief depression severity measure
+JO  - Journal of General Internal Medicine
+J2  - J Gen Intern Med
+PY  - 2001
+DA  - 2001/09
+VL  - 16
+IS  - 9
+SP  - 606
+EP  - 613
+DO  - 10.1046/j.1525-1497.2001.016009606.x
+AN  - PMID:11556941
+N1  - Reference 1 in the manuscript
+ER  - 
+
+TY  - JOUR
+AU  - Makhmutova, Mariko
+AU  - Kainkaryam, Raghu
+AU  - Ferreira, Marta
+AU  - Min, Jae
+AU  - Jaggi, Martin
+AU  - Clay, Ieuan
+TI  - Predicting changes in depression severity using the PSYCHE-D (Prediction of Severity Change-Depression) model involving person-generated health data: longitudinal case-control observational study
+JO  - JMIR mHealth and uHealth
+J2  - JMIR Mhealth Uhealth
+PY  - 2022
+DA  - 2022/03/25
+VL  - 10
+IS  - 3
+SP  - e34148
+DO  - 10.2196/34148
+AN  - PMID:35333186
+N1  - Reference 2 in the manuscript
+ER  - 
+
+TY  - JOUR
+AU  - Rykov, Yuri
+AU  - Thach, Thuan-Quoc
+AU  - Bojic, Iva
+AU  - Christopoulos, George
+AU  - Car, Josip
+TI  - Digital biomarkers for depression screening with wearable devices: cross-sectional study with machine learning modeling
+JO  - JMIR mHealth and uHealth
+J2  - JMIR Mhealth Uhealth
+PY  - 2021
+DA  - 2021/10/25
+VL  - 9
+IS  - 10
+SP  - e24872
+DO  - 10.2196/24872
+AN  - PMID:34694233
+N1  - Reference 3 in the manuscript
+ER  - 
+
+TY  - JOUR
+AU  - Price, George D.
+AU  - Heinz, Michael V.
+AU  - Collins, Amanda C.
+AU  - Jacobson, Nicholas C.
+TI  - Detecting major depressive disorder presence using passively-collected wearable movement data in a nationally-representative sample
+JO  - Psychiatry Research
+J2  - Psychiatry Res
+PY  - 2024
+DA  - 2024/02
+VL  - 332
+SP  - 115693
+DO  - 10.1016/j.psychres.2023.115693
+AN  - PMID:38194801
+N1  - Reference 4 in the manuscript
+ER  - 
+
+TY  - CPAPER
+AU  - Dai, Ruixuan
+AU  - Kannampallil, Thomas
+AU  - Kim, Seunghwan
+AU  - Thornton, Vera
+AU  - Bierut, Laura
+AU  - Lu, Chenyang
+TI  - Detecting mental disorders with wearables: a large cohort study
+T2  - Proceedings of the 8th ACM/IEEE Conference on Internet of Things Design and Implementation
+PY  - 2023
+DA  - 2023/05/09
+SP  - 39
+EP  - 51
+PB  - ACM
+DO  - 10.1145/3576842.3582389
+N1  - Reference 5 in the manuscript
+ER  - 
+
+TY  - JOUR
+AU  - Mullick, Tahsin
+AU  - Radovic, Ana
+AU  - Shaaban, Sam
+AU  - Doryab, Afsaneh
+TI  - Predicting depression in adolescents using mobile and wearable sensors: multimodal machine learning-based exploratory study
+JO  - JMIR Formative Research
+J2  - JMIR Form Res
+PY  - 2022
+DA  - 2022/06/24
+VL  - 6
+IS  - 6
+SP  - e35807
+DO  - 10.2196/35807
+AN  - PMID:35749157
+N1  - Reference 6 in the manuscript
+ER  - 
+
+TY  - JOUR
+AU  - Rieke, Nicola
+AU  - Hancox, Jonny
+AU  - Li, Wenqi
+AU  - Milletarì, Fausto
+AU  - Roth, Holger R.
+AU  - Albarqouni, Shadi
+AU  - Bakas, Spyridon
+AU  - Galtier, Mathieu N.
+AU  - Landman, Bennett A.
+AU  - Maier-Hein, Klaus
+AU  - Ourselin, Sébastien
+AU  - Sheller, Micah
+AU  - Summers, Ronald M.
+AU  - Trask, Andrew
+AU  - Xu, Daguang
+AU  - Baust, Maximilian
+AU  - Cardoso, M. Jorge
+TI  - The future of digital health with federated learning
+JO  - npj Digital Medicine
+J2  - NPJ Digit Med
+PY  - 2020
+DA  - 2020/09/14
+VL  - 3
+IS  - 1
+SP  - 119
+DO  - 10.1038/s41746-020-00323-1
+AN  - PMID:33015372
+N1  - Reference 7 in the manuscript
+ER  - 
+
+TY  - CPAPER
+AU  - McMahan, H. Brendan
+AU  - Moore, Eider
+AU  - Ramage, Daniel
+AU  - Hampson, Seth
+AU  - Agüera y Arcas, Blaise
+TI  - Communication-efficient learning of deep networks from decentralized data
+T2  - Proceedings of the 20th International Conference on Artificial Intelligence and Statistics
+T3  - Proceedings of Machine Learning Research
+PY  - 2017
+DA  - 2017/04/10
+VL  - 54
+SP  - 1273
+EP  - 1282
+PB  - PMLR
+UR  - https://proceedings.mlr.press/v54/mcmahan17a.html
+Y2  - 2026-12-10
+N1  - Reference 8 in the manuscript
+ER  - 
+
+TY  - CPAPER
+AU  - Fallah, Alireza
+AU  - Mokhtari, Aryan
+AU  - Ozdaglar, Asuman
+TI  - Personalized federated learning with theoretical guarantees: a model-agnostic meta-learning approach
+T2  - Advances in Neural Information Processing Systems 33
+PY  - 2020
+DA  - 2020
+VL  - 33
+SP  - 3557
+EP  - 3568
+PB  - Curran Associates, Inc.
+UR  - https://proceedings.neurips.cc/paper/2020/hash/24389bfe4fe2eba8bf9aa9203a44cdad-Abstract.html
+Y2  - 2026-12-15
+N1  - Reference 9 in the manuscript
+ER  - 
+
+TY  - GEN
+AU  - Yu, Tao
+AU  - Bagdasaryan, Eugene
+AU  - Shmatikov, Vitaly
+TI  - Salvaging federated learning by local adaptation
+PY  - 2020
+DA  - 2020/02/12
+PB  - arXiv
+DO  - 10.48550/arXiv.2002.04758
+UR  - https://arxiv.org/abs/2002.04758
+AN  - arXiv:2002.04758
+N1  - Reference 10 in the manuscript
+ER  - 
+
+TY  - GEN
+AU  - Wang, Kangkang
+AU  - Mathews, Rajiv
+AU  - Kiddon, Chloé
+AU  - Eichner, Hubert
+AU  - Beaufays, Françoise
+AU  - Ramage, Daniel
+TI  - Federated evaluation of on-device personalization
+PY  - 2019
+DA  - 2019/10/22
+PB  - arXiv
+DO  - 10.48550/arXiv.1910.10252
+UR  - https://arxiv.org/abs/1910.10252
+AN  - arXiv:1910.10252
+N1  - Reference 11 in the manuscript
+ER  - 
+
+TY  - JOUR
+AU  - Wang, Rui
+AU  - Wang, Weichen
+AU  - daSilva, Alex
+AU  - Huckins, Jeremy F.
+AU  - Kelley, William M.
+AU  - Heatherton, Todd F.
+AU  - Campbell, Andrew T.
+TI  - Tracking depression dynamics in college students using mobile phone and wearable sensing
+JO  - Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies
+J2  - Proc ACM Interact Mob Wearable Ubiquitous Technol
+PY  - 2018
+DA  - 2018/03/26
+VL  - 2
+IS  - 1
+SP  - 1
+EP  - 26
+DO  - 10.1145/3191775
+AN  - PMID:39449996
+N1  - Reference 12 in the manuscript
+ER  - 
+
+TY  - JOUR
+AU  - Jacobson, Nicholas C.
+AU  - Chung, Yeon Joo
+TI  - Passive sensing of prediction of moment-to-moment depressed mood among undergraduates with clinical levels of depression sample using smartphones
+JO  - Sensors
+J2  - Sensors (Basel)
+PY  - 2020
+DA  - 2020/06/24
+VL  - 20
+IS  - 12
+SP  - 3572
+DO  - 10.3390/s20123572
+AN  - PMID:32599801
+N1  - Reference 13 in the manuscript
+ER  - 
+
+TY  - JOUR
+AU  - Taylor, Sara
+AU  - Jaques, Natasha
+AU  - Nosakhare, Ehimwenma
+AU  - Sano, Akane
+AU  - Picard, Rosalind
+TI  - Personalized multitask learning for predicting tomorrow’s mood, stress, and health
+JO  - IEEE Transactions on Affective Computing
+J2  - IEEE Trans Affect Comput
+PY  - 2020
+DA  - 2020/04/01
+VL  - 11
+IS  - 2
+SP  - 200
+EP  - 213
+DO  - 10.1109/TAFFC.2017.2784832
+AN  - PMID:32489521
+N1  - Reference 14 in the manuscript
+ER  - 
+
+TY  - JOUR
+AU  - Xu, Xiaohang
+AU  - Peng, Hao
+AU  - Bhuiyan, Md Zakirul Alam
+AU  - Hao, Zhifeng
+AU  - Liu, Lianzhong
+AU  - Sun, Lichao
+AU  - He, Lifang
+TI  - Privacy-preserving federated depression detection from multisource mobile health data
+JO  - IEEE Transactions on Industrial Informatics
+J2  - IEEE Trans Ind Inform
+PY  - 2022
+DA  - 2022/07
+VL  - 18
+IS  - 7
+SP  - 4788
+EP  - 4797
+DO  - 10.1109/TII.2021.3113708
+N1  - Reference 15 in the manuscript
+ER  - 
+
+TY  - JOUR
+AU  - Tabassum, Nawrin
+AU  - Ahmed, Mustofa
+AU  - Shorna, Nushrat Jahan
+AU  - Sowad, MD Mejbah Ur Rahman
+AU  - Haque, H M Zabir
+TI  - Depression detection through smartphone sensing: a federated learning approach
+JO  - International Journal of Interactive Mobile Technologies
+J2  - Int J Interact Mob Technol
+PY  - 2023
+DA  - 2023/01/10
+VL  - 17
+IS  - 1
+SP  - 40
+EP  - 56
+DO  - 10.3991/ijim.v17i01.35131
+N1  - Reference 16 in the manuscript
+ER  - 
+
+TY  - CPAPER
+AU  - Suhas, B. N.
+AU  - Abdullah, Saeed
+TI  - Privacy sensitive speech analysis using federated learning to assess depression
+T2  - ICASSP 2022 - 2022 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
+PY  - 2022
+DA  - 2022/05/23
+SP  - 6272
+EP  - 6276
+PB  - IEEE
+DO  - 10.1109/ICASSP43922.2022.9746827
+N1  - Reference 17 in the manuscript
+ER  - 
+
+TY  - JOUR
+AU  - Chen, Yiqiang
+AU  - Qin, Xin
+AU  - Wang, Jindong
+AU  - Yu, Chaohui
+AU  - Gao, Wen
+TI  - FedHealth: a federated transfer learning framework for wearable healthcare
+JO  - IEEE Intelligent Systems
+J2  - IEEE Intell Syst
+PY  - 2020
+DA  - 2020/07/01
+VL  - 35
+IS  - 4
+SP  - 83
+EP  - 93
+DO  - 10.1109/MIS.2020.2988604
+N1  - Reference 18 in the manuscript
+ER  - 
+
+TY  - CPAPER
+AU  - Li, Tian
+AU  - Sahu, Anit Kumar
+AU  - Zaheer, Manzil
+AU  - Sanjabi, Maziar
+AU  - Talwalkar, Ameet
+AU  - Smith, Virginia
+TI  - Federated optimization in heterogeneous networks
+T2  - Proceedings of Machine Learning and Systems 2
+PY  - 2020
+DA  - 2020/03/15
+VL  - 2
+SP  - 429
+EP  - 450
+UR  - https://proceedings.mlsys.org/paper_files/paper/2020/hash/1f5fe83998a09396ebe6477d9475ba0c-Abstract.html
+Y2  - 2026-12-18
+N1  - Reference 19 in the manuscript
+ER  - 
+
+TY  - CPAPER
+AU  - Li, Tian
+AU  - Hu, Shengyuan
+AU  - Beirami, Ahmad
+AU  - Smith, Virginia
+TI  - Ditto: fair and robust federated learning through personalization
+T2  - Proceedings of the 38th International Conference on Machine Learning
+T3  - Proceedings of Machine Learning Research
+PY  - 2021
+DA  - 2021/07/01
+VL  - 139
+SP  - 6357
+EP  - 6368
+PB  - PMLR
+UR  - https://proceedings.mlr.press/v139/li21h.html
+Y2  - 2026-12-18
+N1  - Reference 20 in the manuscript
+ER  - 
+
+TY  - CPAPER
+AU  - Dinh, Canh T.
+AU  - Tran, Nguyen H.
+AU  - Nguyen, Tuan Dung
+TI  - Personalized federated learning with Moreau envelopes
+T2  - Advances in Neural Information Processing Systems 33
+PY  - 2020
+DA  - 2020
+VL  - 33
+SP  - 21394
+EP  - 21405
+PB  - Curran Associates, Inc.
+UR  - https://proceedings.neurips.cc/paper/2020/hash/f4f1f13c8289ac1b1ee0ff176b56fc60-Abstract.html
+Y2  - 2026-12-18
+N1  - Reference 21 in the manuscript
+ER  - 
+
+TY  - GEN
+AU  - Arivazhagan, Manoj Ghuhan
+AU  - Aggarwal, Vinay
+AU  - Singh, Aaditya Kumar
+AU  - Choudhary, Sunav
+TI  - Federated learning with personalization layers
+PY  - 2019
+DA  - 2019/12/02
+PB  - arXiv
+DO  - 10.48550/arXiv.1912.00818
+UR  - https://arxiv.org/abs/1912.00818
+AN  - arXiv:1912.00818
+N1  - Reference 22 in the manuscript
+ER  - 
+
+TY  - DATA
+AU  - Makhmutova, Mariko
+AU  - Kainkaryam, Raghu
+AU  - Ferreira, Marta
+AU  - Min, Jae
+AU  - Jaggi, Martin
+AU  - Clay, Ieuan
+TI  - PSYCHE-D: predicting change in depression severity using person-generated health data
+PY  - 2021
+DA  - 2021/07/09
+PB  - Zenodo
+ET  - 0.1
+DO  - 10.5281/zenodo.5085146
+UR  - https://zenodo.org/records/5085146
+Y2  - 2026-12-10
+N1  - Reference 23 in the manuscript
+ER  - 
+
+TY  - JOUR
+AU  - Elliott, Jane
+AU  - Shepherd, Peter
+TI  - Cohort profile: 1970 British Birth Cohort (BCS70)
+JO  - International Journal of Epidemiology
+J2  - Int J Epidemiol
+PY  - 2006
+DA  - 2006/08/01
+VL  - 35
+IS  - 4
+SP  - 836
+EP  - 843
+DO  - 10.1093/ije/dyl174
+AN  - PMID:16931528
+N1  - Reference 24 in the manuscript
+ER  - 
+
+TY  - CPAPER
+AU  - Purta, Rachael
+AU  - Mattingly, Stephen
+AU  - Song, Lixing
+AU  - Lizardo, Omar
+AU  - Hachen, David
+AU  - Poellabauer, Christian
+AU  - Striegel, Aaron
+TI  - Experiences measuring sleep and physical activity patterns across a large college cohort with Fitbits
+T2  - Proceedings of the 2016 ACM International Symposium on Wearable Computers
+PY  - 2016
+DA  - 2016/09/12
+SP  - 28
+EP  - 35
+PB  - ACM
+DO  - 10.1145/2971763.2971767
+N1  - Reference 25 in the manuscript
+ER  - 
+
+TY  - ELEC
+AU  - Centers for Disease Control and Prevention, National Center for Health Statistics
+TI  - National Health and Nutrition Examination Survey
+T2  - Centers for Disease Control and Prevention
+UR  - https://www.cdc.gov/nchs/nhanes/
+Y2  - 2026-12-18
+N1  - Reference 26 in the manuscript
+ER  - 
+
+TY  - JOUR
+AU  - Baigutanova, Aitolkyn
+AU  - Park, Sungkyu
+AU  - Constantinides, Marios
+AU  - Lee, Sang Won
+AU  - Quercia, Daniele
+AU  - Cha, Meeyoung
+TI  - A continuous real-world dataset comprising wearable-based heart rate variability alongside sleep diaries
+JO  - Scientific Data
+J2  - Sci Data
+PY  - 2025
+DA  - 2025/08/23
+VL  - 12
+IS  - 1
+SP  - 1474
+DO  - 10.1038/s41597-025-05801-3
+AN  - PMID:40849317
+N1  - Reference 27 in the manuscript
+ER  - 
+
+TY  - CPAPER
+AU  - Ke, Guolin
+AU  - Meng, Qi
+AU  - Finley, Thomas
+AU  - Wang, Taifeng
+AU  - Chen, Wei
+AU  - Ma, Weidong
+AU  - Ye, Qiwei
+AU  - Liu, Tie-Yan
+TI  - LightGBM: a highly efficient gradient boosting decision tree
+T2  - Advances in Neural Information Processing Systems 30
+PY  - 2017
+DA  - 2017
+VL  - 30
+PB  - Curran Associates, Inc.
+UR  - https://proceedings.neurips.cc/paper_files/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html
+Y2  - 2026-12-09
+N1  - Reference 28 in the manuscript
+ER  - 
+
+TY  - JOUR
+AU  - Collins, Gary S
+AU  - Moons, Karel G M
+AU  - Dhiman, Paula
+AU  - Riley, Richard D
+AU  - Beam, Andrew L
+AU  - Van Calster, Ben
+AU  - Ghassemi, Marzyeh
+AU  - Liu, Xiaoxuan
+AU  - Reitsma, Johannes B
+AU  - van Smeden, Maarten
+AU  - Boulesteix, Anne-Laure
+AU  - Camaradou, Jennifer Catherine
+AU  - Celi, Leo Anthony
+AU  - Denaxas, Spiros
+AU  - Denniston, Alastair K
+AU  - Glocker, Ben
+AU  - Golub, Robert M
+AU  - Harvey, Hugh
+AU  - Heinze, Georg
+AU  - Hoffman, Michael M
+AU  - Kengne, André Pascal
+AU  - Lam, Emily
+AU  - Lee, Naomi
+AU  - Loder, Elizabeth W
+AU  - Maier-Hein, Lena
+AU  - Mateen, Bilal A
+AU  - McCradden, Melissa D
+AU  - Oakden-Rayner, Lauren
+AU  - Ordish, Johan
+AU  - Parnell, Richard
+AU  - Rose, Sherri
+AU  - Singh, Karandeep
+AU  - Wynants, Laure
+AU  - Logullo, Patricia
+TI  - TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods
+JO  - BMJ
+J2  - BMJ
+PY  - 2024
+DA  - 2024/04/16
+VL  - 385
+SP  - e078378
+DO  - 10.1136/bmj-2023-078378
+AN  - PMID:38626948
+N1  - Reference 29 in the manuscript
+ER  - 
+
+TY  - JOUR
+AU  - Sun, Shaoxiong
+AU  - Folarin, Amos A
+AU  - Zhang, Yuezhou
+AU  - Cummins, Nicholas
+AU  - Garcia-Dias, Rafael
+AU  - Stewart, Callum
+AU  - Ranjan, Yatharth
+AU  - Rashid, Zulqarnain
+AU  - Conde, Pauline
+AU  - Laiou, Petroula
+AU  - Sankesara, Heet
+AU  - Matcham, Faith
+AU  - Leightley, Daniel
+AU  - White, Katie M
+AU  - Oetzmann, Carolin
+AU  - Ivan, Alina
+AU  - Lamers, Femke
+AU  - Siddi, Sara
+AU  - Simblett, Sara
+AU  - Nica, Raluca
+AU  - Rintala, Aki
+AU  - Mohr, David C
+AU  - Myin-Germeys, Inez
+AU  - Wykes, Til
+AU  - Haro, Josep Maria
+AU  - Penninx, Brenda W J H
+AU  - Vairavan, Srinivasan
+AU  - Narayan, Vaibhav A
+AU  - Annas, Peter
+AU  - Hotopf, Matthew
+AU  - Dobson, Richard J B
+AU  - RADAR-CNS Consortium
+TI  - Challenges in using mHealth data from smartphones and wearable devices to predict depression symptom severity: retrospective analysis
+JO  - Journal of Medical Internet Research
+J2  - J Med Internet Res
+PY  - 2023
+DA  - 2023/08/14
+VL  - 25
+SP  - e45233
+DO  - 10.2196/45233
+AN  - PMID:37578823
+N1  - Reference 30 in the manuscript
+ER  - 
+
+TY  - JOUR
+AU  - Horwitz, Adam G.
+AU  - Kentopp, Shane D.
+AU  - Cleary, Jennifer
+AU  - Ross, Katherine
+AU  - Wu, Zhenke
+AU  - Sen, Srijan
+AU  - Czyz, Ewa K.
+TI  - Using machine learning with intensive longitudinal data to predict depression and suicidal ideation among medical interns over time
+JO  - Psychological Medicine
+J2  - Psychol Med
+PY  - 2023
+DA  - 2023/09
+VL  - 53
+IS  - 12
+SP  - 5778
+EP  - 5785
+DO  - 10.1017/S0033291722003014
+AN  - PMID:36177889
+N1  - Reference 31 in the manuscript
+ER  - 
+
+TY  - JOUR
+AU  - Price, George D.
+AU  - Heinz, Michael V.
+AU  - Song, Seo Ho
+AU  - Nemesure, Matthew D.
+AU  - Jacobson, Nicholas C.
+TI  - Using digital phenotyping to capture depression symptom variability: detecting naturalistic variability in depression symptoms across one year using passively collected wearable movement and sleep data
+JO  - Translational Psychiatry
+J2  - Transl Psychiatry
+PY  - 2023
+DA  - 2023/12/09
+VL  - 13
+IS  - 1
+SP  - 381
+DO  - 10.1038/s41398-023-02669-y
+AN  - PMID:38071317
+N1  - Reference 32 in the manuscript
+ER  - 
+
+TY  - JOUR
+AU  - Tan, Alysa Ziying
+AU  - Yu, Han
+AU  - Cui, Lizhen
+AU  - Yang, Qiang
+TI  - Towards personalized federated learning
+JO  - IEEE Transactions on Neural Networks and Learning Systems
+J2  - IEEE Trans Neural Netw Learn Syst
+PY  - 2023
+DA  - 2023/12
+VL  - 34
+IS  - 12
+SP  - 9587
+EP  - 9603
+DO  - 10.1109/TNNLS.2022.3160699
+AN  - PMID:35344498
+N1  - Reference 33 in the manuscript
+ER  - 
+
+TY  - JOUR
+AU  - Lu, Wang
+AU  - Wang, Jindong
+AU  - Chen, Yiqiang
+AU  - Qin, Xin
+AU  - Xu, Renjun
+AU  - Dimitriadis, Dimitrios
+AU  - Qin, Tao
+TI  - Personalized federated learning with adaptive batchnorm for healthcare
+JO  - IEEE Transactions on Big Data
+J2  - IEEE Trans Big Data
+PY  - 2024
+DA  - 2024/12
+VL  - 10
+IS  - 6
+SP  - 915
+EP  - 925
+DO  - 10.1109/TBDATA.2022.3177197
+N1  - Reference 34 in the manuscript
+ER  - 
+
+TY  - CPAPER
+AU  - Wang, Song
+AU  - Fu, Xingbo
+AU  - Ding, Kaize
+AU  - Chen, Chen
+AU  - Chen, Huiyuan
+AU  - Li, Jundong
+TI  - Federated few-shot learning
+T2  - Proceedings of the 29th ACM SIGKDD Conference on Knowledge Discovery and Data Mining
+PY  - 2023
+DA  - 2023/08/06
+SP  - 2374
+EP  - 2385
+PB  - ACM
+DO  - 10.1145/3580305.3599347
+N1  - Reference 35 in the manuscript
+ER  - 
+
+TY  - CPAPER
+AU  - Zhang, Jie
+AU  - Li, Zhiqi
+AU  - Li, Bo
+AU  - Xu, Jianghe
+AU  - Wu, Shuang
+AU  - Ding, Shouhong
+AU  - Wu, Chao
+TI  - Federated learning with label distribution skew via logits calibration
+T2  - Proceedings of the 39th International Conference on Machine Learning
+T3  - Proceedings of Machine Learning Research
+PY  - 2022
+DA  - 2022/06/28
+VL  - 162
+SP  - 26311
+EP  - 26329
+PB  - PMLR
+UR  - https://proceedings.mlr.press/v162/zhang22p.html
+Y2  - 2026-12-22
+N1  - Reference 36 in the manuscript
+ER  - 
+
+TY  - CPAPER
+AU  - Li, Qinbin
+AU  - Diao, Yiqun
+AU  - Chen, Quan
+AU  - He, Bingsheng
+TI  - Federated learning on non-IID data silos: an experimental study
+T2  - 2022 IEEE 38th International Conference on Data Engineering (ICDE)
+PY  - 2022
+DA  - 2022/05
+SP  - 965
+EP  - 978
+PB  - IEEE
+DO  - 10.1109/ICDE53745.2022.00077
+N1  - Reference 37 in the manuscript
+ER  - 
+
+TY  - JOUR
+AU  - Ye, Mang
+AU  - Fang, Xiuwen
+AU  - Du, Bo
+AU  - Yuen, Pong C.
+AU  - Tao, Dacheng
+TI  - Heterogeneous federated learning: state-of-the-art and research challenges
+JO  - ACM Computing Surveys
+J2  - ACM Comput Surv
+PY  - 2024
+DA  - 2024/03/31
+VL  - 56
+IS  - 3
+SP  - 1
+EP  - 44
+DO  - 10.1145/3625558
+N1  - Reference 38 in the manuscript
+ER  - 
+
+TY  - CPAPER
+AU  - Gao, Liang
+AU  - Fu, Huazhu
+AU  - Li, Li
+AU  - Chen, Yingwen
+AU  - Xu, Ming
+AU  - Xu, Cheng-Zhong
+TI  - FedDC: federated learning with non-IID data via local drift decoupling and correction
+T2  - 2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+PY  - 2022
+DA  - 2022/06
+SP  - 10102
+EP  - 10111
+PB  - IEEE
+DO  - 10.1109/CVPR52688.2022.00987
+N1  - Reference 39 in the manuscript
+ER  - 
+
+TY  - CPAPER
+AU  - Liang, Xiaoxiao
+AU  - Lin, Yiqun
+AU  - Fu, Huazhu
+AU  - Zhu, Lei
+AU  - Li, Xiaomeng
+TI  - RSCFed: random sampling consensus federated semi-supervised learning
+T2  - 2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+PY  - 2022
+DA  - 2022/06
+SP  - 10144
+EP  - 10153
+PB  - IEEE
+DO  - 10.1109/CVPR52688.2022.00991
+N1  - Reference 40 in the manuscript
+ER  - 
+
+TY  - CPAPER
+AU  - Zhang, Rui
+AU  - Guo, Song
+AU  - Wang, Junxiao
+AU  - Xie, Xin
+AU  - Tao, Dacheng
+TI  - A survey on gradient inversion: attacks, defenses and future directions
+T2  - Proceedings of the Thirty-First International Joint Conference on Artificial Intelligence
+PY  - 2022
+DA  - 2022/07
+SP  - 5678
+EP  - 5685
+PB  - International Joint Conferences on Artificial Intelligence Organization
+DO  - 10.24963/ijcai.2022/791
+N1  - Reference 41 in the manuscript
+ER  - 
+
+TY  - JOUR
+AU  - Hatamizadeh, Ali
+AU  - Yin, Hongxu
+AU  - Molchanov, Pavlo
+AU  - Myronenko, Andriy
+AU  - Li, Wenqi
+AU  - Dogra, Prerna
+AU  - Feng, Andrew
+AU  - Flores, Mona G
+AU  - Kautz, Jan
+AU  - Xu, Daguang
+AU  - Roth, Holger R.
+TI  - Do gradient inversion attacks make federated learning unsafe?
+JO  - IEEE Transactions on Medical Imaging
+J2  - IEEE Trans Med Imaging
+PY  - 2023
+DA  - 2023/07
+VL  - 42
+IS  - 7
+SP  - 2044
+EP  - 2056
+DO  - 10.1109/TMI.2023.3239391
+AN  - PMID:37021996
+N1  - Reference 42 in the manuscript
+ER  - 
