@@ -18,7 +18,8 @@ A PHQ-9 score of 10 or higher is a questionnaire result, not a diagnosis.
 | `references/` | The reference list of the manuscript as BibTeX and RIS (bibliographic records only, no article files). |
 | `scripts/psyche_fl/agp_*.py`, `ea_*.py`, and the modules they import | PSYCHE-D part of the supplementary comparison (AutoGluon tabular network, FedAvg with 5 simulated groups; pooled logistic regression and the current PHQ-9 score as benchmarks). |
 | `scripts/bcs70_fl/`, `scripts/nethealth_fl/`, `scripts/more_datasets_fl/`, `scripts/hrv_phq9_fl/` | The same supplementary analysis in BCS70, NetHealth, NHANES, and the HRV and PHQ-9 data set. |
-| `results/` | Aggregate results only: JSON result files, tables, protocols, data audits, and per-job training logs. |
+| `results/` | Aggregate results only: JSON result files, tables, protocols, and data audits. The per-job training logs are not kept here; the training scripts write them again under `results/<analysis>/logs` when they are rerun, and the evaluation scripts read them from there. |
+| `run.py` | One command to print the saved results, or to run the primary pipeline on made-up data. |
 
 The folder layout is the one the scripts expect: every script finds the project root 2 levels above its own folder, reads
 data from `research_datasets/` and writes aggregates to `results/`.
@@ -70,12 +71,23 @@ Two Python environments were used; the first lines of each script name the one i
 
 ## Running
 
-Without any participant data, the primary pipeline can be exercised on made-up data:
+Two commands work without any participant data:
+
+```
+python run.py            # prints the saved results of the study
+python run.py --demo     # runs the primary pipeline on made-up data (about 4 minutes) and prints its tables
+```
+
+The first prints the main comparison and the paired differences from the saved result files. The second trains and
+evaluates every method on made-up data; its numbers show that the code runs and mean nothing else. It needs the packages
+of `requirements-study.txt`. The same demo can be run on GitHub without installing anything: open the Actions tab, choose
+"Demo on made-up data", and press "Run workflow"; the tables appear on the page of the run.
+
+The tests of the primary pipeline:
 
 ```
 cd scripts/psyche_fl
 python -m pytest test_ppn.py
-python ppn_fl.py --synthetic && python ppn_eval.py --synthetic
 ```
 
 With the data in place, run the scripts of one analysis in the order of the table above. Three safeguards are part of the

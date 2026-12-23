@@ -1,0 +1,28 @@
+# Runs the primary pipeline on made-up data and shows the tables on the run page.
+# No participant data are used; the numbers show that the code runs and mean nothing else.
+name: Demo on made-up data
+on:
+  workflow_dispatch:
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install packages
+        run: |
+          pip install torch==2.12.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements-study.txt
+      - name: Tests
+        run: cd scripts/psyche_fl && python -m pytest -q test_ppn.py
+      - name: Saved results of the study
+        run: |
+          python run.py | tee saved.txt
+          { echo '## Saved results of the study'; echo '```'; cat saved.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Pipeline on made-up data
+        run: |
+          python run.py --demo | tee demo.txt
+          { echo '## Demo on made-up data'; echo '```'; sed -n '/^=====/,$p' demo.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"

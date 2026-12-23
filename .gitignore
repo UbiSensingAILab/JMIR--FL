@@ -11,3 +11,5 @@ __pycache__/
 *.csv
 *.xlsx
 *.docx
+# output of `python run.py --demo` (made-up data)
+results/psyche_fl/per_person_newly/synthetic/
